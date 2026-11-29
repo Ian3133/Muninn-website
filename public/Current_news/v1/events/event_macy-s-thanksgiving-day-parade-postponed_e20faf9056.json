@@ -15,7 +15,7 @@
     "summary": "The 100th edition of the Macy's Thanksgiving Day Parade in New York City has been postponed until Saturday due to a coastal storm. This decision was made as a nor'easter approaches the area, prompting concerns for safety and logistics.",
     "status": "active",
     "first_seen_at": "2026-11-25",
-    "last_seen_at": "2026-11-28",
+    "last_seen_at": "2026-11-29",
     "timeline": [
       {
         "development_id": "story_71116a298f5b0e3f",
@@ -210,6 +210,78 @@
           "story_7efea1e3b139d2f8"
         ],
         "revision_count": 1
+      },
+      {
+        "development_id": "story_c0e3449d7d18f25c",
+        "daily_story_id": "story_c0e3449d7d18f25c",
+        "date": "2026-11-29",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Golfers Return to East Potomac Course After Storm Despite Trump's Claims",
+        "summary": "Golfers resumed play at East Potomac Park in Washington, D.C., following a powerful storm that caused some flooding on the course. This return comes despite President Trump's assertion that the course was 'totally wiped out' and his ongoing efforts to secure renovation plans for the public course, which have faced legal challenges.",
+        "topic_label": "",
+        "development_type": "development",
+        "key_facts": [
+          "Golfers returned to East Potomac Park after a storm.",
+          "President Trump claimed the course was 'totally wiped out' by the storm.",
+          "The course experienced some flooding but remained open for play."
+        ],
+        "source_count": 2,
+        "sources": [
+          "CBS News",
+          "NBC News"
+        ],
+        "source_urls": [
+          "https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm",
+          "https://www.nbcnews.com/politics/donald-trump/trump-says-flooding-east-potomac-golf-course-push-courts-allow-renovat-rcna611736"
+        ],
+        "source_details": [
+          {
+            "title": "Golfers return to East Potomac after storm despite Trump comments",
+            "source": "CBS News",
+            "link": "https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Trump says flooding at East Potomac golf course should push courts to allow renovations",
+            "source": "NBC News",
+            "link": "https://www.nbcnews.com/politics/donald-trump/trump-says-flooding-east-potomac-golf-course-push-courts-allow-renovat-rcna611736",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "storm"
+          ],
+          "shared_incident_anchors": [
+            "east"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "caused",
+            "east",
+            "effort",
+            "flooding",
+            "some",
+            "storm"
+          ],
+          "shared_entities": [
+            "east"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_57c120b61d450756",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-11-29",
+        "last_seen_at": "2026-11-29",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -228,12 +300,12 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 2,
+      "public_development_count": 3,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Thanksgiving Storm Causes Widespread Power Outages and Flooding on East Coast",
-    "latest_summary": "A powerful storm impacted the East Coast during Thanksgiving, knocking out power for nearly 1 million customers and causing significant flooding in various areas. As cleanup efforts began, power was gradually restored to hundreds of thousands of affected residents.",
+    "latest_title": "Golfers Return to East Potomac Course After Storm Despite Trump's Claims",
+    "latest_summary": "Golfers resumed play at East Potomac Park in Washington, D.C., following a powerful storm that caused some flooding on the course. This return comes despite President Trump's assertion that the course was 'totally wiped out' and his ongoing efforts to secure renovation plans for the public course, which have faced legal challenges.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": false,
@@ -243,28 +315,29 @@
       "display_title": "Day Storm",
       "milestone_development_ids": [
         "story_71116a298f5b0e3f",
-        "story_f7b0bb31992fbfce"
+        "story_f7b0bb31992fbfce",
+        "story_c0e3449d7d18f25c"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-11-27",
-      "development_count": 2,
-      "coverage_packet_count": 3,
-      "date_count": 2,
-      "source_count": 10,
+      "summary_updated_at": "2026-11-29",
+      "development_count": 3,
+      "coverage_packet_count": 4,
+      "date_count": 3,
+      "source_count": 12,
       "independent_source_count": 7,
       "first_date": "2026-11-25",
-      "latest_date": "2026-11-27",
-      "latest_update_title": "Thanksgiving Storm Causes Widespread Power Outages and Flooding on East Coast",
-      "coverage_score": 0.584,
-      "recency_score": 0.875,
-      "rank_score": 0.753,
-      "context_summary": "Muninn first tracked this thread on 2026-11-25: Macy's Thanksgiving Day Parade postponed. The latest development is Thanksgiving Storm Causes Widespread Power Outages and Flooding on East Coast.",
+      "latest_date": "2026-11-29",
+      "latest_update_title": "Golfers Return to East Potomac Course After Storm Despite Trump's Claims",
+      "coverage_score": 0.708,
+      "recency_score": 1.0,
+      "rank_score": 0.877,
+      "context_summary": "Muninn first tracked this thread on 2026-11-25: Macy's Thanksgiving Day Parade postponed. The latest development is Golfers Return to East Potomac Course After Storm Despite Trump's Claims.",
       "cta_label": ""
     },
     "event_summary": {
       "available": true,
-      "summary": "The 100th edition of the Macy's Thanksgiving Day Parade in New York City has been postponed until Saturday due to a coastal storm. Most recently, a powerful storm impacted the East Coast during Thanksgiving, knocking out power for nearly 1 million customers and causing significant flooding in various areas.",
+      "summary": "The 100th edition of the Macy's Thanksgiving Day Parade in New York City has been postponed until Saturday due to a coastal storm. A later development was Thanksgiving Storm Causes Widespread Power Outages and Flooding on East Coast. Most recently, golfers resumed play at East Potomac Park in Washington, D.C., following a powerful storm that caused some flooding on the course.",
       "key_developments": [
         {
           "development_id": "story_71116a298f5b0e3f",
@@ -275,6 +348,11 @@
           "development_id": "story_f7b0bb31992fbfce",
           "date": "2026-11-27",
           "title": "Thanksgiving Storm Causes Widespread Power Outages and Flooding on East Coast"
+        },
+        {
+          "development_id": "story_c0e3449d7d18f25c",
+          "date": "2026-11-29",
+          "title": "Golfers Return to East Potomac Course After Storm Despite Trump's Claims"
         }
       ],
       "sources": [
@@ -337,21 +415,69 @@
           "source": "CBS News",
           "link": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "Golfers return to East Potomac after storm despite Trump comments",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Trump says flooding at East Potomac golf course should push courts to allow renovations",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/politics/donald-trump/trump-says-flooding-east-potomac-golf-course-push-courts-allow-renovat-rcna611736",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-11-29",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "developing_event",
     "related_events": [
       {
-        "event_id": "event_sudan-faces-widespread-power-outages-followi_cc7b30bce4",
-        "title": "Sudan Faces Widespread Power Outages Following RSF Drone Attacks",
+        "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+        "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
         "relationship": "related_topic",
-        "confidence": 0.668,
+        "confidence": 0.812,
         "shared_entities": [
+          "d.c.",
           "power_outage",
-          "widespread_power"
+          "washington",
+          "washington_d.c."
+        ]
+      },
+      {
+        "event_id": "event_judge-extends-block-on-trump-s-golf-course-r_b0edaed524",
+        "title": "Judge Extends Block on Trump's Golf Course Renovation Plans",
+        "relationship": "related_topic",
+        "confidence": 0.8,
+        "shared_entities": [
+          "d.c.",
+          "east_potomac",
+          "potomac_park",
+          "washington",
+          "washington_d.c."
+        ]
+      },
+      {
+        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+        "relationship": "related_topic",
+        "confidence": 0.696,
+        "shared_entities": [
+          "despite_trump",
+          "trump_claim"
+        ]
+      },
+      {
+        "event_id": "event_shooting-in-krakow-s-main-market-square-leav_d97003fcaf",
+        "title": "Shooting in Krakow's Main Market Square Leaves Six Dead and Over a Dozen Injured",
+        "relationship": "related_topic",
+        "confidence": 0.684,
+        "shared_entities": [
+          "d.c.",
+          "washington",
+          "washington_d.c."
         ]
       }
     ],
@@ -486,75 +612,113 @@
       "approache",
       "area",
       "areas",
+      "assertion",
       "began",
       "cause",
+      "caused",
       "causing",
+      "challenge",
+      "claim",
       "cleanup",
       "coast",
       "coastal",
+      "comes",
       "concern",
+      "course",
       "customer",
       "decision",
+      "despite",
       "east",
       "edition",
       "effort",
+      "faced",
       "flooding",
+      "golfer",
       "gradually",
       "hundred",
       "impacted",
       "knocking",
+      "legal",
       "logistic",
       "macy",
       "made",
       "million",
       "nearly",
       "nor'easter",
+      "ongoing",
       "outage",
       "parade",
+      "park",
+      "plans",
+      "play",
       "postponed",
+      "potomac",
       "power",
       "powerful",
       "prompting",
+      "public",
+      "renovation",
       "resident",
       "restored",
+      "resumed",
+      "return",
       "safety",
       "saturday",
+      "secure",
       "significant",
+      "some",
       "storm",
       "thanksgiving",
       "thousand",
+      "totally",
+      "trump",
       "until",
       "variou",
+      "washington",
+      "which",
       "widespread",
+      "wiped",
       "york"
     ],
     "entities": [
       "cause_widespread",
+      "claim_golfer",
+      "d.c.",
+      "despite_trump",
+      "east",
       "east_coast",
+      "east_potomac",
+      "golfer_return",
       "macy_thanksgiving",
+      "potomac_course",
+      "potomac_park",
       "power_outage",
       "storm_cause",
+      "storm_despite",
       "thanksgiving_storm",
+      "trump_claim",
+      "washington",
+      "washington_d.c.",
       "widespread_power"
     ],
-    "search_text": "100th affected approache area areas began cause cause_widespread causing cleanup coast coastal concern customer decision east east_coast edition effort flooding gradually hundred impacted knocking logistic macy macy_thanksgiving made million nearly nor'easter outage parade postponed power power_outage powerful prompting resident restored safety saturday significant storm storm_cause thanksgiving thanksgiving_storm thousand until variou widespread widespread_power york"
+    "search_text": "100th affected approache area areas assertion began cause cause_widespread caused causing challenge claim claim_golfer cleanup coast coastal comes concern course customer d.c. decision despite despite_trump east east_coast east_potomac edition effort faced flooding golfer golfer_return gradually hundred impacted knocking legal logistic macy macy_thanksgiving made million nearly nor'easter ongoing outage parade park plans play postponed potomac potomac_course potomac_park power power_outage powerful prompting public renovation resident restored resumed return safety saturday secure significant some storm storm_cause storm_despite thanksgiving thanksgiving_storm thousand totally trump trump_claim until variou washington washington_d.c. which widespread widespread_power wiped york"
   },
   "related_events": [
     {
-      "event_id": "event_sudan-faces-widespread-power-outages-followi_cc7b30bce4",
-      "title": "Sudan Faces Widespread Power Outages Following RSF Drone Attacks",
-      "summary": "Muninn first tracked this thread on 2026-10-26: Ukrainian Drone Attack in Voronezh Region Results in Casualties and Damage. The latest development is Civilians Evacuated from Oleshky Return to Ukraine Following Ceasefire.",
+      "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+      "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Pakistan Deploys Troops to Saudi Arabia Amid Houthi Attacks.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
-      "first_seen_at": "2026-10-26",
-      "last_seen_at": "2026-10-31",
-      "development_count": 7,
-      "latest_title": "Civilians Evacuated from Oleshky Return to Ukraine Following Ceasefire",
-      "topic_label": "Sudan Conflict",
+      "first_seen_at": "2026-07-22",
+      "last_seen_at": "2026-11-29",
+      "development_count": 140,
+      "latest_title": "Pakistan Deploys Troops to Saudi Arabia Amid Houthi Attacks",
+      "topic_label": "Iran War",
       "hero_image": {
-        "url": "/Current_news/generated/events/event_sudan-faces-widespread-power-outages-followi_cc7b30bce4.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_sudan-faces-widespread-power-outages-followi_cc7b30bce4.jpg",
+        "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
         "source": "Muninn AI illustration",
         "author": "OpenAI GPT Image 2",
         "license": "AI-generated content",
@@ -572,7 +736,109 @@
         "focal_tall_x": 0.5,
         "focal_tall_y": 0.48
       },
-      "href": "/timeline.html?event=event_sudan-faces-widespread-power-outages-followi_cc7b30bce4"
+      "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
+    },
+    {
+      "event_id": "event_judge-extends-block-on-trump-s-golf-course-r_b0edaed524",
+      "title": "Judge Extends Block on Trump's Golf Course Renovation Plans",
+      "summary": "Muninn first tracked this thread on 2026-10-27: Judge Extends Block on Trump's Golf Course Renovation Plans. The latest development is Judge Issues Temporary Block on Trump's Golf Course Redevelopment in Washington, D.C..",
+      "activity_status": "active",
+      "stage": "developing_event",
+      "stage_label": "Developing event",
+      "first_seen_at": "2026-10-27",
+      "last_seen_at": "2026-11-15",
+      "development_count": 2,
+      "latest_title": "Judge Issues Temporary Block on Trump's Golf Course Redevelopment in Washington, D.C.",
+      "topic_label": "Trump Golf Course",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_judge-extends-block-on-trump-s-golf-course-r_b0edaed524.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_judge-extends-block-on-trump-s-golf-course-r_b0edaed524.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_judge-extends-block-on-trump-s-golf-course-r_b0edaed524"
+    },
+    {
+      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is USS Theodore Roosevelt Arrives in Middle East with Additional Troops.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-09-11",
+      "last_seen_at": "2026-11-16",
+      "development_count": 39,
+      "latest_title": "USS Theodore Roosevelt Arrives in Middle East with Additional Troops",
+      "topic_label": "9/11 Victim Compensation",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
+    },
+    {
+      "event_id": "event_shooting-in-krakow-s-main-market-square-leav_d97003fcaf",
+      "title": "Shooting in Krakow's Main Market Square Leaves Six Dead and Over a Dozen Injured",
+      "summary": "Muninn first tracked this thread on 2026-11-07: Shooting in Krakow Leaves Six Dead and Many Injured. The latest development is Confession Revealed in DC Gym Shooting Incident Involving Dispute Over Living Conditions.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-11-07",
+      "last_seen_at": "2026-11-13",
+      "development_count": 8,
+      "latest_title": "Confession Revealed in DC Gym Shooting Incident Involving Dispute Over Living Conditions",
+      "topic_label": "Krakow Shooting",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_shooting-in-krakow-s-main-market-square-leav_d97003fcaf.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_shooting-in-krakow-s-main-market-square-leav_d97003fcaf.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_shooting-in-krakow-s-main-market-square-leav_d97003fcaf"
     }
   ]
 }

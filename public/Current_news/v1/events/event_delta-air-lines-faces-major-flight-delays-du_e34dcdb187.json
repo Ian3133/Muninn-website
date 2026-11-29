@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "resource_type": "event",
+  "event_id": "event_delta-air-lines-faces-major-flight-delays-du_e34dcdb187",
+  "publication": {
+    "status": "published",
+    "permalink": "/timeline.html?event=event_delta-air-lines-faces-major-flight-delays-du_e34dcdb187",
+    "share_expires_at": null
+  },
+  "event": {
+    "event_id": "event_delta-air-lines-faces-major-flight-delays-du_e34dcdb187",
+    "title": "Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving",
+    "canonical_title": "Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving",
+    "topic_label": "Thanksgiving Travel",
+    "summary": "Delta Air Lines experienced significant flight delays on Sunday due to a technical issue with its automation system, primarily affecting operations at Hartsfield-Jackson Atlanta International Airport. The problem led to over 1,300 flight delays nationwide as travelers began their Thanksgiving journeys.",
+    "status": "active",
+    "first_seen_at": "2026-11-22",
+    "last_seen_at": "2026-11-29",
+    "timeline": [
+      {
+        "development_id": "story_249c3c12e0804079",
+        "daily_story_id": "story_249c3c12e0804079",
+        "date": "2026-11-22",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving",
+        "summary": "Delta Air Lines experienced significant flight delays on Sunday due to a technical issue with its automation system, primarily affecting operations at Hartsfield-Jackson Atlanta International Airport. The problem led to over 1,300 flight delays nationwide as travelers began their Thanksgiving journeys.",
+        "topic_label": "Thanksgiving Travel",
+        "development_type": "development",
+        "key_facts": [
+          "Technical issue with Delta's automation system caused delays.",
+          "Over 1,300 flights were delayed nationwide.",
+          "Delays primarily impacted flights in and out of Atlanta."
+        ],
+        "source_count": 3,
+        "sources": [
+          "ABC News",
+          "CBS News",
+          "NBC News"
+        ],
+        "source_urls": [
+          "https://www.nbcnews.com/news/us-news/delta-tech-issues-thanksgiving-travel-rcna610685",
+          "https://abcnews.com/US/equipment-outage-atlanta-causes-1300-delta-flight-delays/story?id=138360900",
+          "https://www.cbsnews.com/news/delta-air-lines-nationwide-delays-amid-baggage-network-system-issue"
+        ],
+        "source_details": [
+          {
+            "title": "Delta tech issue delays hundreds of flights in and out of Atlanta ahead of Thanksgiving",
+            "source": "NBC News",
+            "link": "https://www.nbcnews.com/news/us-news/delta-tech-issues-thanksgiving-travel-rcna610685",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Equipment outage in Atlanta causes over 1,300 Delta flight delays",
+            "source": "ABC News",
+            "link": "https://abcnews.com/US/equipment-outage-atlanta-causes-1300-delta-flight-delays/story?id=138360900",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Delta Air Lines hit with delays amid baggage network system issue",
+            "source": "CBS News",
+            "link": "https://www.cbsnews.com/news/delta-air-lines-nationwide-delays-amid-baggage-network-system-issue",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 1.0,
+        "match_evidence": {
+          "score": 1.0,
+          "method": "new_event",
+          "shared_tokens": [],
+          "shared_entities": []
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-11-22",
+        "last_seen_at": "2026-11-22",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_31fa32f2850b26cf",
+        "daily_story_id": "story_31fa32f2850b26cf",
+        "date": "2026-11-29",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Severe Weather Disrupts Thanksgiving Travel Across the US",
+        "summary": "Millions of people in the United States faced weather alerts on Sunday as severe conditions threatened to disrupt the final day of Thanksgiving travel. Strong winds and thunderstorms were forecasted, particularly affecting the Midwest and Southern states, complicating the return journey for many holiday travelers.",
+        "topic_label": "Thanksgiving Travel",
+        "development_type": "development",
+        "key_facts": [
+          "Millions under weather alerts across the US",
+          "Severe weather includes strong winds and thunderstorms.",
+          "Travel complications reported in the Midwest and Southern states."
+        ],
+        "source_count": 2,
+        "sources": [
+          "CBS News",
+          "NBC News"
+        ],
+        "source_urls": [
+          "https://www.cbsnews.com/news/post-thanksgiving-travel-weather-wind-alerts",
+          "https://www.nbcnews.com/weather/storms/severe-weather-snarl-busiest-day-thanksgiving-travel-rcna611777"
+        ],
+        "source_details": [
+          {
+            "title": "Millions under alerts as harsh weather impacts last of Thanksgiving travel",
+            "source": "CBS News",
+            "link": "https://www.cbsnews.com/news/post-thanksgiving-travel-weather-wind-alerts",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Severe weather could snarl busiest day of Thanksgiving travel as wind alerts affect Midwest and South",
+            "source": "NBC News",
+            "link": "https://www.nbcnews.com/weather/storms/severe-weather-snarl-busiest-day-thanksgiving-travel-rcna611777",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_249c3c12e0804079",
+          "shared_tokens": [
+            "affecting",
+            "journey",
+            "sunday",
+            "thanksgiving",
+            "travel",
+            "traveler"
+          ],
+          "shared_entities": [
+            "thanksgiving_travel"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-11-29",
+        "last_seen_at": "2026-11-29",
+        "integrity_status": "trusted"
+      }
+    ],
+    "integrity": {
+      "public_development_count": 2,
+      "questionable_development_count": 0,
+      "review_required": false
+    },
+    "latest_title": "Severe Weather Disrupts Thanksgiving Travel Across the US",
+    "latest_summary": "Millions of people in the United States faced weather alerts on Sunday as severe conditions threatened to disrupt the final day of Thanksgiving travel. Strong winds and thunderstorms were forecasted, particularly affecting the Midwest and Southern states, complicating the return journey for many holiday travelers.",
+    "presentation": {
+      "has_context": true,
+      "has_full_timeline": false,
+      "stage": "developing_event",
+      "stage_label": "Developing event",
+      "base_title": "Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving",
+      "display_title": "Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving",
+      "milestone_development_ids": [
+        "story_249c3c12e0804079",
+        "story_31fa32f2850b26cf"
+      ],
+      "summary_available": true,
+      "summary_label": "Read the story so far",
+      "summary_updated_at": "2026-11-29",
+      "development_count": 2,
+      "coverage_packet_count": 2,
+      "date_count": 2,
+      "source_count": 5,
+      "independent_source_count": 3,
+      "first_date": "2026-11-22",
+      "latest_date": "2026-11-29",
+      "latest_update_title": "Severe Weather Disrupts Thanksgiving Travel Across the US",
+      "coverage_score": 0.372,
+      "recency_score": 1.0,
+      "rank_score": 0.736,
+      "context_summary": "Muninn first tracked this thread on 2026-11-22: Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving. The latest development is Severe Weather Disrupts Thanksgiving Travel Across the US.",
+      "cta_label": ""
+    },
+    "event_summary": {
+      "available": true,
+      "summary": "Delta Air Lines experienced significant flight delays on Sunday due to a technical issue with its automation system, primarily affecting operations at Hartsfield-Jackson Atlanta International Airport. Most recently, millions of people in the United States faced weather alerts on Sunday as severe conditions threatened to disrupt the final day of Thanksgiving travel.",
+      "key_developments": [
+        {
+          "development_id": "story_249c3c12e0804079",
+          "date": "2026-11-22",
+          "title": "Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving"
+        },
+        {
+          "development_id": "story_31fa32f2850b26cf",
+          "date": "2026-11-29",
+          "title": "Severe Weather Disrupts Thanksgiving Travel Across the US"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Delta tech issue delays hundreds of flights in and out of Atlanta ahead of Thanksgiving",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/news/us-news/delta-tech-issues-thanksgiving-travel-rcna610685",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Equipment outage in Atlanta causes over 1,300 Delta flight delays",
+          "source": "ABC News",
+          "link": "https://abcnews.com/US/equipment-outage-atlanta-causes-1300-delta-flight-delays/story?id=138360900",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Delta Air Lines hit with delays amid baggage network system issue",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/delta-air-lines-nationwide-delays-amid-baggage-network-system-issue",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Millions under alerts as harsh weather impacts last of Thanksgiving travel",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/post-thanksgiving-travel-weather-wind-alerts",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Severe weather could snarl busiest day of Thanksgiving travel as wind alerts affect Midwest and South",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/weather/storms/severe-weather-snarl-busiest-day-thanksgiving-travel-rcna611777",
+          "source_bias": "lean-left"
+        }
+      ],
+      "updated_at": "2026-11-29",
+      "provenance": "source_grounded_event_memory"
+    },
+    "event_stage": "developing_event",
+    "related_events": [
+      {
+        "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+        "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+        "relationship": "related_topic",
+        "confidence": 0.733,
+        "shared_entities": [
+          "united",
+          "us"
+        ]
+      },
+      {
+        "event_id": "event_severe-weather-disrupts-election-day-across_0a3873b983",
+        "title": "Severe Weather Disrupts Election Day Across Multiple US States",
+        "relationship": "related_topic",
+        "confidence": 0.715,
+        "shared_entities": [
+          "severe_weather",
+          "us",
+          "weather_disrupt"
+        ]
+      },
+      {
+        "event_id": "event_faa-resumes-flights-after-nationwide-ground_1bf329bc1f",
+        "title": "FAA Resumes Flights After Nationwide Ground Stop Due to System Overload",
+        "relationship": "related_topic",
+        "confidence": 0.683,
+        "shared_entities": [
+          "united",
+          "us"
+        ]
+      },
+      {
+        "event_id": "event_trump-delays-iran-strikes-to-pursue-diplomat_16b5722d7a",
+        "title": "Trump Delays Iran Strikes to Pursue Diplomatic Deal",
+        "relationship": "related_topic",
+        "confidence": 0.671,
+        "shared_entities": [
+          "united",
+          "us"
+        ]
+      }
+    ],
+    "search_tokens": [
+      "300",
+      "across",
+      "affecting",
+      "ahead",
+      "airport",
+      "alert",
+      "atlanta",
+      "automation",
+      "began",
+      "complicating",
+      "condition",
+      "delay",
+      "delta",
+      "disrupt",
+      "experienced",
+      "faced",
+      "faces",
+      "final",
+      "flight",
+      "forecasted",
+      "hartsfield-jackson",
+      "holiday",
+      "international",
+      "issue",
+      "journey",
+      "lines",
+      "many",
+      "midwest",
+      "million",
+      "nationwide",
+      "operation",
+      "particularly",
+      "primarily",
+      "problem",
+      "return",
+      "severe",
+      "significant",
+      "southern",
+      "strong",
+      "sunday",
+      "system",
+      "technical",
+      "thanksgiving",
+      "threatened",
+      "thunderstorm",
+      "travel",
+      "traveler",
+      "united",
+      "weather",
+      "winds"
+    ],
+    "entities": [
+      "air_lines",
+      "atlanta_international",
+      "delay_due",
+      "delta_air",
+      "disrupt_thanksgiving",
+      "flight_delay",
+      "hartsfield-jackson",
+      "hartsfield-jackson_atlanta",
+      "international_airport.",
+      "issue_ahead",
+      "lines_faces",
+      "severe_weather",
+      "technical",
+      "technical_issue",
+      "thanksgiving_delta",
+      "thanksgiving_travel",
+      "travel_across",
+      "united",
+      "us",
+      "weather_disrupt"
+    ],
+    "search_text": "300 across affecting ahead air_lines airport alert atlanta atlanta_international automation began complicating condition delay delay_due delta delta_air disrupt disrupt_thanksgiving experienced faced faces final flight flight_delay forecasted hartsfield-jackson hartsfield-jackson_atlanta holiday international international_airport. issue issue_ahead journey lines lines_faces many midwest million nationwide operation particularly primarily problem return severe severe_weather significant southern strong sunday system technical technical_issue thanksgiving thanksgiving_delta thanksgiving_travel threatened thunderstorm travel travel_across traveler united us weather weather_disrupt winds",
+    "hero_image": {
+      "url": "/Current_news/generated/events/event_delta-air-lines-faces-major-flight-delays-du_e34dcdb187.jpg",
+      "thumbnail_url": "/Current_news/generated/events/event_delta-air-lines-faces-major-flight-delays-du_e34dcdb187.jpg",
+      "source": "Muninn AI illustration",
+      "author": "OpenAI GPT Image 2",
+      "license": "AI-generated content",
+      "image_role": "illustrative",
+      "image_role_label": "AI illustration",
+      "is_ai_generated": true,
+      "generation_model": "gpt-image-2",
+      "generation_quality": "low",
+      "safe_to_crop": true,
+      "allows_crop": true,
+      "focal_x": 0.5,
+      "focal_y": 0.48,
+      "focal_wide_x": 0.5,
+      "focal_wide_y": 0.48,
+      "focal_tall_x": 0.5,
+      "focal_tall_y": 0.48
+    }
+  },
+  "related_events": [
+    {
+      "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+      "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Pakistan Deploys Troops to Saudi Arabia Amid Houthi Attacks.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-07-22",
+      "last_seen_at": "2026-11-29",
+      "development_count": 140,
+      "latest_title": "Pakistan Deploys Troops to Saudi Arabia Amid Houthi Attacks",
+      "topic_label": "Iran War",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
+    },
+    {
+      "event_id": "event_faa-resumes-flights-after-nationwide-ground_1bf329bc1f",
+      "title": "FAA Resumes Flights After Nationwide Ground Stop Due to System Overload",
+      "summary": "Muninn first tracked this thread on 2026-11-14: FAA Resumes Flights After Nationwide Ground Stop Due to System Overload. The latest development is Nationwide Ground Stop Affects US Air Travel Due to Safety Issues.",
+      "activity_status": "active",
+      "stage": "developing_event",
+      "stage_label": "Developing event",
+      "first_seen_at": "2026-11-14",
+      "last_seen_at": "2026-11-14",
+      "development_count": 2,
+      "latest_title": "Nationwide Ground Stop Affects US Air Travel Due to Safety Issues",
+      "topic_label": "",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_faa-resumes-flights-after-nationwide-ground_1bf329bc1f.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_faa-resumes-flights-after-nationwide-ground_1bf329bc1f.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_faa-resumes-flights-after-nationwide-ground_1bf329bc1f"
+    },
+    {
+      "event_id": "event_trump-delays-iran-strikes-to-pursue-diplomat_16b5722d7a",
+      "title": "Trump Delays Iran Strikes to Pursue Diplomatic Deal",
+      "summary": "Muninn first tracked this thread on 2026-08-02: Trump Delays Iran Strikes to Pursue Diplomatic Deal. The latest development is Iran Proposes Two-Day Plan to Reopen Strait of Hormuz Amid Ongoing Negotiations.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-08-02",
+      "last_seen_at": "2026-11-02",
+      "development_count": 13,
+      "latest_title": "Iran Proposes Two-Day Plan to Reopen Strait of Hormuz Amid Ongoing Negotiations",
+      "topic_label": "Iran Relations",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_trump-delays-iran-strikes-to-pursue-diplomat_16b5722d7a.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_trump-delays-iran-strikes-to-pursue-diplomat_16b5722d7a.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_trump-delays-iran-strikes-to-pursue-diplomat_16b5722d7a"
+    }
+  ]
+}
