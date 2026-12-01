@@ -15,7 +15,7 @@
     "summary": "A 5.0 magnitude earthquake struck Los Angeles at 9:30 a.m. The Los Angeles Fire Department reported that no significant damage or injuries occurred, with personnel deployed from 106 neighborhood fire stations to assess the situation.",
     "status": "active",
     "first_seen_at": "2026-11-28",
-    "last_seen_at": "2026-11-28",
+    "last_seen_at": "2026-12-01",
     "timeline": [
       {
         "development_id": "story_72f4736f935a476e",
@@ -109,6 +109,79 @@
           "story_72b5e28431e94365"
         ],
         "revision_count": 1
+      },
+      {
+        "development_id": "story_306edeaa6d50824f",
+        "daily_story_id": "story_306edeaa6d50824f",
+        "date": "2026-12-01",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Over 100 Aftershocks Recorded Following Los Angeles Earthquake",
+        "summary": "Following a 5.0-magnitude earthquake in Los Angeles on Saturday, more than 100 aftershocks have been recorded. Experts indicate that these aftershocks could continue for a week or two, gradually weakening over time. Additionally, residents are preparing for potential flooding as treacherous weather conditions follow the seismic activity.",
+        "topic_label": "",
+        "development_type": "development",
+        "key_facts": [
+          "A 5.0-magnitude earthquake struck Los Angeles on Saturday.",
+          "More than 100 aftershocks have been recorded since the initial quake.",
+          "Experts predict aftershocks may last for one to two weeks.",
+          "Residents are bracing for flooding due to adverse weather conditions."
+        ],
+        "source_count": 2,
+        "sources": [
+          "BBC",
+          "NewsNation"
+        ],
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+          "https://www.newsnationnow.com/weather/la-area-residents-brace-for-flooding-aftershocks"
+        ],
+        "source_details": [
+          {
+            "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+            "source": "BBC",
+            "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+            "source_bias": "center"
+          },
+          {
+            "title": "LA-area residents brace for flooding after weekend of quake aftershocks",
+            "source": "NewsNation",
+            "link": "https://www.newsnationnow.com/weather/la-area-residents-brace-for-flooding-aftershocks",
+            "source_bias": "center"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "earthquake"
+          ],
+          "shared_incident_anchors": [
+            "los_angele"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "aftershock",
+            "angele",
+            "earthquake",
+            "recorded",
+            "saturday",
+            "struck"
+          ],
+          "shared_entities": [
+            "los_angele"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_72f4736f935a476e",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-01",
+        "last_seen_at": "2026-12-01",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -130,12 +203,12 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 1,
+      "public_development_count": 2,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Magnitude 5 Earthquake Strikes Los Angeles Area with Aftershocks",
-    "latest_summary": "A magnitude-5 earthquake struck near Manhattan Beach, California, on Saturday, accompanied by a series of strong aftershocks. A second earthquake with a magnitude of 4.6 was also reported in the same region, according to federal officials.",
+    "latest_title": "Over 100 Aftershocks Recorded Following Los Angeles Earthquake",
+    "latest_summary": "Following a 5.0-magnitude earthquake in Los Angeles on Saturday, more than 100 aftershocks have been recorded. Experts indicate that these aftershocks could continue for a week or two, gradually weakening over time. Additionally, residents are preparing for potential flooding as treacherous weather conditions follow the seismic activity.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": false,
@@ -144,33 +217,39 @@
       "base_title": "Angele Time Earthquake",
       "display_title": "Angele Time Earthquake",
       "milestone_development_ids": [
-        "story_72f4736f935a476e"
+        "story_72f4736f935a476e",
+        "story_306edeaa6d50824f"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-11-28",
-      "development_count": 1,
-      "coverage_packet_count": 2,
-      "date_count": 1,
-      "source_count": 4,
-      "independent_source_count": 4,
+      "summary_updated_at": "2026-12-01",
+      "development_count": 2,
+      "coverage_packet_count": 3,
+      "date_count": 2,
+      "source_count": 6,
+      "independent_source_count": 6,
       "first_date": "2026-11-28",
-      "latest_date": "2026-11-28",
-      "latest_update_title": "Magnitude 5 Earthquake Strikes Los Angeles Area with Aftershocks",
-      "coverage_score": 0.298,
-      "recency_score": 0.875,
-      "rank_score": 0.633,
-      "context_summary": "A magnitude-5 earthquake struck near Manhattan Beach, California, on Saturday, accompanied by a series of strong aftershocks. A second earthquake with a magnitude of 4.6 was also reported in the same region, according to federal officials.",
+      "latest_date": "2026-12-01",
+      "latest_update_title": "Over 100 Aftershocks Recorded Following Los Angeles Earthquake",
+      "coverage_score": 0.497,
+      "recency_score": 1.0,
+      "rank_score": 0.789,
+      "context_summary": "Muninn first tracked this thread on 2026-11-28: Magnitude 5 Earthquake Strikes Los Angeles Area with Aftershocks. The latest development is Over 100 Aftershocks Recorded Following Los Angeles Earthquake.",
       "cta_label": ""
     },
     "event_summary": {
       "available": true,
-      "summary": "A magnitude-5 earthquake struck near Manhattan Beach, California, on Saturday, accompanied by a series of strong aftershocks.",
+      "summary": "A magnitude-5 earthquake struck near Manhattan Beach, California, on Saturday, accompanied by a series of strong aftershocks. Most recently, following a 5.0-magnitude earthquake in Los Angeles on Saturday, more than 100 aftershocks have been recorded.",
       "key_developments": [
         {
           "development_id": "story_72f4736f935a476e",
           "date": "2026-11-28",
           "title": "Magnitude 5 Earthquake Strikes Los Angeles Area with Aftershocks"
+        },
+        {
+          "development_id": "story_306edeaa6d50824f",
+          "date": "2026-12-01",
+          "title": "Over 100 Aftershocks Recorded Following Los Angeles Earthquake"
         }
       ],
       "sources": [
@@ -197,13 +276,36 @@
           "source": "ABC News",
           "link": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+          "source_bias": "center"
+        },
+        {
+          "title": "LA-area residents brace for flooding after weekend of quake aftershocks",
+          "source": "NewsNation",
+          "link": "https://www.newsnationnow.com/weather/la-area-residents-brace-for-flooding-aftershocks",
+          "source_bias": "center"
         }
       ],
-      "updated_at": "2026-11-28",
+      "updated_at": "2026-12-01",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "developing_event",
-    "related_events": [],
+    "related_events": [
+      {
+        "event_id": "event_evacuation-warnings-issued-for-los-angeles-a_4ef47e7a29",
+        "title": "Angele Ahead Storm",
+        "relationship": "related_topic",
+        "confidence": 0.655,
+        "shared_entities": [
+          "los",
+          "los_angele"
+        ]
+      }
+    ],
     "hero_image": {
       "url": "/Current_news/generated/events/event_5-0-magnitude-earthquake-strikes-los-angeles_4406209d77.jpg",
       "thumbnail_url": "/Current_news/generated/events/event_5-0-magnitude-earthquake-strikes-los-angeles_4406209d77.jpg",
@@ -225,38 +327,64 @@
       "focal_tall_y": 0.48
     },
     "search_tokens": [
+      "0-magnitude",
+      "100",
       "accompanied",
+      "activity",
+      "additionally",
       "aftershock",
       "also",
       "angele",
       "area",
       "beach",
       "california",
+      "condition",
+      "continue",
       "earthquake",
+      "expert",
       "federal",
+      "flooding",
+      "follow",
+      "gradually",
+      "indicate",
       "magnitude",
       "magnitude-5",
       "manhattan",
       "near",
+      "potential",
+      "preparing",
+      "recorded",
       "region",
       "reported",
+      "resident",
       "same",
       "saturday",
       "second",
+      "seismic",
       "serie",
       "strike",
       "strong",
-      "struck"
+      "struck",
+      "than",
+      "these",
+      "time",
+      "treacherou",
+      "weakening",
+      "weather",
+      "week"
     ],
     "entities": [
+      "aftershock_recorded",
       "angele_area",
+      "angele_earthquake",
       "beach_california",
+      "los",
       "los_angele",
       "magnitude_earthquake",
       "manhattan",
       "manhattan_beach"
     ],
-    "search_text": "accompanied aftershock also angele angele_area area beach beach_california california earthquake federal los_angele magnitude magnitude-5 magnitude_earthquake manhattan manhattan_beach near region reported same saturday second serie strike strong struck"
+    "search_text": "0-magnitude 100 accompanied activity additionally aftershock aftershock_recorded also angele angele_area angele_earthquake area beach beach_california california condition continue earthquake expert federal flooding follow gradually indicate los los_angele magnitude magnitude-5 magnitude_earthquake manhattan manhattan_beach near potential preparing recorded region reported resident same saturday second seismic serie strike strong struck than these time treacherou weakening weather week"
   },
   "related_events": []
 }
