@@ -15,7 +15,7 @@
     "summary": "Israeli opposition leader Gadi Eisenkot has condemned a series of arson attacks on Palestinian villages in the occupied West Bank, labeling them as 'Jewish terrorism.' The attacks involved Israeli settlers setting fire to vehicles and properties in multiple locations. In response, Israeli authorities have initiated an investigation into the incidents.",
     "status": "active",
     "first_seen_at": "2026-11-22",
-    "last_seen_at": "2026-11-24",
+    "last_seen_at": "2026-12-02",
     "timeline": [
       {
         "development_id": "story_807be846acbc1f16",
@@ -235,6 +235,84 @@
         "first_seen_at": "2026-11-24",
         "last_seen_at": "2026-11-24",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_d642fbb3ecefa3d7",
+        "daily_story_id": "story_d642fbb3ecefa3d7",
+        "date": "2026-12-02",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Attacks on Churches and Monastery in West Bank Amid Rising Settler Violence",
+        "summary": "Two churches and a monastery in the West Bank were attacked by Israeli settlers, who vandalized property and destroyed Christmas decorations. This incident has prompted international condemnation and coincides with a surge in settler violence in the region. In response, Israeli forces have launched operations targeting settlements identified as 'flashpoints of violence.'",
+        "topic_label": "West Bank Violence",
+        "development_type": "military_action",
+        "key_facts": [
+          "Two churches and a monastery were attacked by Israeli settlers.",
+          "Vandalism included destruction of Christmas decorations and anti-Christian slogans.",
+          "Israeli forces initiated operations in response to the attacks."
+        ],
+        "source_count": 3,
+        "sources": [
+          "AP",
+          "Al Jazeera English",
+          "RTE News"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHl6SXVzOGFSOWhPQmNfNHVLZlpTcE4wOHZVR1VyTmNVODFvaF91eDVncG5FZ3lWd0xNaGpaS1Y2aHlJSzh6aFhMZ1ZkSU5RNnVxUUZaSlJiVjJUVG1CcG4zcVNTN0xNNDUxaDFRT1ZuX25JOEhURDladlBqVWRrU1JjcW5vV2pvUmhwcEdSbEFoaFlVNFI4TEZ6ejVmU1JCNGc?oc=5",
+          "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
+          "https://www.rte.ie/news/middle-east/2026/1201/1601242-middle-east"
+        ],
+        "source_details": [
+          {
+            "title": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges",
+            "source": "AP",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHl6SXVzOGFSOWhPQmNfNHVLZlpTcE4wOHZVR1VyTmNVODFvaF91eDVncG5FZ3lWd0xNaGpaS1Y2aHlJSzh6aFhMZ1ZkSU5RNnVxUUZaSlJiVjJUVG1CcG4zcVNTN0xNNDUxaDFRT1ZuX25JOEhURDladlBqVWRrU1JjcW5vV2pvUmhwcEdSbEFoaFlVNFI4TEZ6ejVmU1JCNGc?oc=5",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Israeli forces launch West Bank settlements operation after church attacks",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "International outcry over West Bank church attacks",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/middle-east/2026/1201/1601242-middle-east",
+            "source_bias": "center"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_dbd9f19eb58e6dc3",
+          "shared_tokens": [
+            "attack",
+            "bank",
+            "incident",
+            "initiated",
+            "israel",
+            "response",
+            "settler",
+            "violence",
+            "west"
+          ],
+          "shared_entities": [
+            "israel",
+            "west"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-02",
+        "last_seen_at": "2026-12-02",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -265,44 +343,45 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 3,
+      "public_development_count": 4,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Cameroon Separatist Leader Denies War Crimes Charges in Norway",
-    "latest_summary": "Lucas Cho Ayaba, a leader of the Cameroon separatist movement, pleaded not guilty in a Norwegian court to charges of being an accessory to war crimes and terrorism. He is accused of orchestrating attacks that resulted in civilian casualties.",
+    "latest_title": "Attacks on Churches and Monastery in West Bank Amid Rising Settler Violence",
+    "latest_summary": "Two churches and a monastery in the West Bank were attacked by Israeli settlers, who vandalized property and destroyed Christmas decorations. This incident has prompted international condemnation and coincides with a surge in settler violence in the region. In response, Israeli forces have launched operations targeting settlements identified as 'flashpoints of violence.'",
     "presentation": {
       "has_context": true,
-      "has_full_timeline": false,
-      "stage": "developing_event",
-      "stage_label": "Developing event",
+      "has_full_timeline": true,
+      "stage": "timeline",
+      "stage_label": "Timeline",
       "base_title": "Israeli Opposition Leader Condemns Attacks on Palestinian Villages as 'Jewish Terrorism'",
-      "display_title": "Israeli Opposition Leader Condemns Attacks on Palestinian Villages as 'Jewish Terrorism'",
+      "display_title": "Israeli Opposition Leader Condemns Attacks on Palestinian Villages as 'Jewish Terrorism' Timeline",
       "milestone_development_ids": [
         "story_807be846acbc1f16",
         "story_dbd9f19eb58e6dc3",
-        "story_42680db72dd335e1"
+        "story_42680db72dd335e1",
+        "story_d642fbb3ecefa3d7"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-11-24",
-      "development_count": 3,
-      "coverage_packet_count": 3,
-      "date_count": 2,
-      "source_count": 8,
-      "independent_source_count": 7,
+      "summary_updated_at": "2026-12-02",
+      "development_count": 4,
+      "coverage_packet_count": 4,
+      "date_count": 3,
+      "source_count": 11,
+      "independent_source_count": 8,
       "first_date": "2026-11-22",
-      "latest_date": "2026-11-24",
-      "latest_update_title": "Cameroon Separatist Leader Denies War Crimes Charges in Norway",
-      "coverage_score": 0.618,
-      "recency_score": 0.5,
-      "rank_score": 0.549,
-      "context_summary": "Muninn first tracked this thread on 2026-11-22: Attacks on Four Palestinian Villages in West Bank Attributed to Settlers. The latest development is Cameroon Separatist Leader Denies War Crimes Charges in Norway.",
-      "cta_label": ""
+      "latest_date": "2026-12-02",
+      "latest_update_title": "Attacks on Churches and Monastery in West Bank Amid Rising Settler Violence",
+      "coverage_score": 0.791,
+      "recency_score": 1.0,
+      "rank_score": 0.912,
+      "context_summary": "Muninn first tracked this thread on 2026-11-22: Attacks on Four Palestinian Villages in West Bank Attributed to Settlers. The latest development is Attacks on Churches and Monastery in West Bank Amid Rising Settler Violence.",
+      "cta_label": "Explore 4 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "On November 22, 2026, four Palestinian villages in the Israeli-occupied West Bank experienced attacks that resulted in burnt-out cars, damaged trucks, and anti-Arab graffiti. A later development was Israeli Opposition Leader Condemns Attacks on Palestinian Villages as 'Jewish Terrorism'. Most recently, lucas Cho Ayaba, a leader of the Cameroon separatist movement, pleaded not guilty in a Norwegian court to charges of being an accessory to war crimes and terrorism.",
+      "summary": "On November 22, 2026, four Palestinian villages in the Israeli-occupied West Bank experienced attacks that resulted in burnt-out cars, damaged trucks, and anti-Arab graffiti. A later development was Cameroon Separatist Leader Denies War Crimes Charges in Norway. Most recently, two churches and a monastery in the West Bank were attacked by Israeli settlers, who vandalized property and destroyed Christmas decorations.",
       "key_developments": [
         {
           "development_id": "story_807be846acbc1f16",
@@ -318,6 +397,11 @@
           "development_id": "story_42680db72dd335e1",
           "date": "2026-11-24",
           "title": "Cameroon Separatist Leader Denies War Crimes Charges in Norway"
+        },
+        {
+          "development_id": "story_d642fbb3ecefa3d7",
+          "date": "2026-12-02",
+          "title": "Attacks on Churches and Monastery in West Bank Amid Rising Settler Violence"
         }
       ],
       "sources": [
@@ -368,18 +452,36 @@
           "source": "Al Jazeera English",
           "link": "https://www.aljazeera.com/news/2026/11/24/cameroon-separatist-leader-pleads-not-guilty-in-war-crimes-trial?traffic_source=rss",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges",
+          "source": "AP",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHl6SXVzOGFSOWhPQmNfNHVLZlpTcE4wOHZVR1VyTmNVODFvaF91eDVncG5FZ3lWd0xNaGpaS1Y2aHlJSzh6aFhMZ1ZkSU5RNnVxUUZaSlJiVjJUVG1CcG4zcVNTN0xNNDUxaDFRT1ZuX25JOEhURDladlBqVWRrU1JjcW5vV2pvUmhwcEdSbEFoaFlVNFI4TEZ6ejVmU1JCNGc?oc=5",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Israeli forces launch West Bank settlements operation after church attacks",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "International outcry over West Bank church attacks",
+          "source": "RTE News",
+          "link": "https://www.rte.ie/news/middle-east/2026/1201/1601242-middle-east",
+          "source_bias": "center"
         }
       ],
-      "updated_at": "2026-11-24",
+      "updated_at": "2026-12-02",
       "provenance": "source_grounded_event_memory"
     },
-    "event_stage": "developing_event",
+    "event_stage": "timeline",
     "related_events": [
       {
         "event_id": "event_israeli-opposition-leaders-accuse-netanyahu_4f49b18f52",
         "title": "Israeli Opposition Leaders Accuse Netanyahu of Attempted Coup",
         "relationship": "related_topic",
-        "confidence": 0.755,
+        "confidence": 0.754,
         "shared_entities": [
           "gadi_eisenkot",
           "israel",
@@ -391,7 +493,7 @@
         "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
         "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
         "relationship": "related_topic",
-        "confidence": 0.703,
+        "confidence": 0.701,
         "shared_entities": [
           "israel",
           "war_crime"
@@ -401,7 +503,7 @@
         "event_id": "event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae",
         "title": "Protests Erupt in India Demanding Resignation of Election Chief",
         "relationship": "related_topic",
-        "confidence": 0.675,
+        "confidence": 0.674,
         "shared_entities": [
           "israel",
           "west"
@@ -411,7 +513,7 @@
         "event_id": "event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593",
         "title": "Gadi Eisenkot Emerges as Frontrunner to Form Israeli Government",
         "relationship": "related_topic",
-        "confidence": 0.657,
+        "confidence": 0.65,
         "shared_entities": [
           "gadi_eisenkot",
           "israel"
@@ -422,102 +524,78 @@
       "available": true,
       "title": "About West Bank Violence",
       "subject": "West Bank Violence",
-      "summary": "West Bank violence refers to recurring attacks, confrontations and other coercive incidents affecting Palestinians, Israeli settlers and Israeli forces across the West Bank, including damage to people, homes, farmland, livestock and essential infrastructure. The November 2026 developments concern alleged settler attacks on Palestinian communities within a wider pattern that UN humanitarian monitors document separately from other forms of violence in the territory.",
+      "summary": "West Bank violence refers to recurrent attacks, raids, clashes, intimidation and property destruction affecting Palestinians, Israeli settlers and security forces in the West Bank, including East Jerusalem. The developments in this timeline center particularly on alleged or documented settler attacks on Palestinian communities and religious sites, within the wider context of Israeli settlement activity, military occupation and unresolved Israeli-Palestinian governance and security arrangements.",
       "facts": [
         {
-          "label": "Location and context",
-          "value": "The West Bank, including East Jerusalem, is treated by the United Nations and the International Court of Justice as part of the Occupied Palestinian Territory; the ICJ’s July 19, 2024 advisory opinion addressed Israeli policies and practices there, including settlements and settler violence.",
+          "label": "Location and status",
+          "value": "The West Bank, including East Jerusalem, has been under Israeli occupation since 1967 in the terminology used by the United Nations; violence occurs across Palestinian towns, villages, roads, agricultural land and areas near Israeli settlements and outposts.",
           "source_ids": [
-            "o1",
+            "o1"
+          ]
+        },
+        {
+          "label": "Administrative and security framework",
+          "value": "The 1995 Israeli-Palestinian Interim Agreement (Oslo II) established interim Areas A, B and C in the West Bank and assigned differing Palestinian and Israeli civil and security responsibilities; its permanent-status issues were left for negotiations.",
+          "source_ids": [
             "o2"
           ]
         },
         {
-          "label": "Legal framework",
-          "value": "UN Security Council Resolution 2334, adopted in 2016, states that Israeli settlements in Palestinian territory occupied since 1967, including East Jerusalem, have no legal validity under international law. Israel disputes this characterization and maintains claims and security positions concerning the territory.",
+          "label": "What is counted as settler-related viole",
+          "value": "OCHA's settler-related-violence dashboard records incidents in the occupied West Bank, including East Jerusalem, involving Israeli settlers or other Israeli civilians as perpetrators or victims. Its monitoring is intended to identify humanitarian and protection needs, rather than to serve as a criminal adjudication of individual incidents.",
+          "source_ids": [
+            "o1"
+          ]
+        },
+        {
+          "label": "Humanitarian effects",
+          "value": "OCHA documents that settler attacks can cause deaths and injuries as well as damage to homes, vehicles, crops, livestock, water and other livelihood assets; it also tracks displacement linked to settler attacks and related access restrictions.",
           "source_ids": [
             "o3"
           ]
         },
         {
-          "label": "How incidents are tracked",
-          "value": "OCHA has documented West Bank casualties since 2005 and settler violence since 2006, counting settler attacks that result in Palestinian casualties, property damage, or both.",
+          "label": "International legal context",
+          "value": "UN Security Council Resolution 2334, adopted on December 23, 2016, states that Israeli settlements in Palestinian territory occupied since 1967, including East Jerusalem, have no legal validity. In its July 19, 2024 advisory opinion, the International Court of Justice reaffirmed that the settlements and their associated regime in the West Bank and East Jerusalem are maintained in violation of international law.",
           "source_ids": [
-            "o4",
-            "o5"
-          ]
-        },
-        {
-          "label": "Recent pattern",
-          "value": "OCHA recorded more than 1,600 settler attacks causing Palestinian casualties and/or property damage from January through mid-September 2026, affecting 275 Palestinian communities; reported effects included injuries, arson and damage to homes, crops, water systems and other infrastructure.",
-          "source_ids": [
-            "o5",
-            "o6"
-          ]
-        },
-        {
-          "label": "Displacement impact",
-          "value": "OCHA reported that settler attacks and related access restrictions displaced more than 6,500 Palestinians between January 2023 and August 2026, alongside damage to livelihoods and essential services.",
-          "source_ids": [
-            "o7"
+            "o4"
           ]
         }
       ],
-      "scope_note": "This Muninn timeline follows the selected November 22, 2026 attacks and related Israeli political reaction; it does not attempt to catalogue all West Bank violence, settlement activity, military operations, legal claims or wider Israeli-Palestinian conflict developments.",
+      "scope_note": "The selected Muninn timeline highlights a limited set of reported attacks on Palestinian communities and religious sites and associated political responses; it does not constitute a complete record of all West Bank violence, legal investigations, security operations or Israeli-Palestinian conflict developments.",
       "sources": [
         {
-          "title": "Un Icc",
-          "publisher": "Un Icc",
-          "url": "https://icj-web.leman.un-icc.cloud/case/186",
+          "title": "Ochaopt",
+          "publisher": "Ochaopt",
+          "url": "https://www.ochaopt.org/page/settler-related-violence",
           "source_type": "reporting",
           "id": "o1"
         },
         {
           "title": "UN",
           "publisher": "UN",
-          "url": "https://www.un.org/unispal/document/summary-of-the-icj-order-icj-19jul24/",
+          "url": "https://peacemaker.un.org/es/node/9434",
           "source_type": "reporting",
           "id": "o2"
         },
         {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2Fres%2F2334%282016%29&t=pdf",
+          "title": "Ochaopt",
+          "publisher": "Ochaopt",
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-2-april-2026",
           "source_type": "reporting",
           "id": "o3"
         },
         {
-          "title": "Ochaopt",
-          "publisher": "Ochaopt",
-          "url": "https://www.ochaopt.org/sites/default/files/West%20Bank_info-graphic_21_November_2026_version_3_Forreview.pdf",
+          "title": "UN",
+          "publisher": "UN",
+          "url": "https://digitallibrary.un.org/record/853446?v=%5B%22%5B%27pdf%27%5D%22%5D",
           "source_type": "reporting",
           "id": "o4"
-        },
-        {
-          "title": "Ochaopt",
-          "publisher": "Ochaopt",
-          "url": "https://container.ochaopt.org/content/humanitarian-situation-report-18-september-2026",
-          "source_type": "reporting",
-          "id": "o5"
-        },
-        {
-          "title": "Ochaopt",
-          "publisher": "Ochaopt",
-          "url": "https://container.ochaopt.org/content/humanitarian-situation-report-11-september-2026",
-          "source_type": "reporting",
-          "id": "o6"
-        },
-        {
-          "title": "Ochaopt",
-          "publisher": "Ochaopt",
-          "url": "https://container.ochaopt.org/sites/default/files/WB_SV_Displacement_Sep_2026.pdf",
-          "source_type": "reporting",
-          "id": "o7"
         }
       ],
-      "publisher_count": 3,
-      "generated_at": "2026-11-22T20:12:10.125854+00:00",
-      "expires_at": "2026-11-29T20:12:10.125854+00:00",
+      "publisher_count": 2,
+      "generated_at": "2026-12-02T11:38:02.541952+00:00",
+      "expires_at": "2026-12-09T11:38:02.541952+00:00",
       "model": "gpt-5.6-terra",
       "provenance": "openai_web_search_source_grounded_event_overview_v1"
     },
@@ -549,6 +627,7 @@
       "anti-arab",
       "arson",
       "attack",
+      "attacked",
       "attributed",
       "authoritie",
       "ayaba",
@@ -558,55 +637,77 @@
       "cars",
       "casualtie",
       "charge",
+      "christma",
+      "churche",
       "civilian",
+      "coincide",
       "condemn",
+      "condemnation",
       "condemned",
       "court",
       "crime",
       "damaged",
+      "decoration",
       "denie",
+      "destroyed",
       "eisenkot",
       "experienced",
       "fire",
+      "flashpoint",
+      "force",
       "four",
       "gadi",
       "graffiti",
       "guilty",
+      "identified",
       "incident",
       "initiated",
+      "international",
       "investigation",
       "involved",
       "israel",
       "israeli-occupied",
       "jewish",
       "labeling",
+      "launched",
       "leader",
       "local",
       "location",
       "lucas",
+      "monastery",
       "movement",
       "multiple",
       "norway",
       "norwegian",
       "november",
       "occupied",
+      "operation",
       "opposition",
       "orchestrating",
       "palestinian",
       "pleaded",
+      "prompted",
       "propertie",
+      "property",
+      "region",
       "response",
       "resulted",
+      "rising",
       "separatist",
       "serie",
       "setting",
+      "settlement",
       "settler",
+      "surge",
+      "targeting",
       "terrorism",
       "them",
       "these",
       "truck",
+      "vandalized",
       "vehicle",
       "village",
+      "violence",
       "war",
       "west"
     ],
@@ -630,26 +731,28 @@
       "norwegian",
       "opposition_leader",
       "palestinian_village",
+      "rising_settler",
       "separatist_leader",
       "settler",
+      "settler_violence",
       "terrorism_israel",
       "war_crime",
       "west"
     ],
-    "search_text": "2026 accessory accused activist anti-arab arson attack attributed authoritie ayaba bank burnt-out cameroon cameroon_separatist cars casualtie charge cho_ayaba civilian condemn condemned court crime crime_charge damaged denie denie_war eisenkot experienced fire four gadi gadi_eisenkot graffiti guilty incident initiated investigation involved israel israel_opposition israeli-occupied israeli-occupied_west jewish jewish_terrorism labeling leader leader_condemn leader_denie local location lucas lucas_cho movement multiple norway norway_lucas norwegian november occupied opposition opposition_leader orchestrating palestinian palestinian_village pleaded propertie response resulted separatist separatist_leader serie setting settler terrorism terrorism_israel them these truck vehicle village war war_crime west"
+    "search_text": "2026 accessory accused activist anti-arab arson attack attacked attributed authoritie ayaba bank burnt-out cameroon cameroon_separatist cars casualtie charge cho_ayaba christma churche civilian coincide condemn condemnation condemned court crime crime_charge damaged decoration denie denie_war destroyed eisenkot experienced fire flashpoint force four gadi gadi_eisenkot graffiti guilty identified incident initiated international investigation involved israel israel_opposition israeli-occupied israeli-occupied_west jewish jewish_terrorism labeling launched leader leader_condemn leader_denie local location lucas lucas_cho monastery movement multiple norway norway_lucas norwegian november occupied operation opposition opposition_leader orchestrating palestinian palestinian_village pleaded prompted propertie property region response resulted rising rising_settler separatist separatist_leader serie setting settlement settler settler_violence surge targeting terrorism terrorism_israel them these truck vandalized vehicle village violence war war_crime west"
   },
   "related_events": [
     {
       "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
       "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is USS Theodore Roosevelt Arrives in Middle East with Additional Troops.",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is UN Reports Possible War Crimes by Israel and Hezbollah in Lebanon Conflict.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-09-11",
-      "last_seen_at": "2026-11-16",
-      "development_count": 39,
-      "latest_title": "USS Theodore Roosevelt Arrives in Middle East with Additional Troops",
+      "last_seen_at": "2026-12-02",
+      "development_count": 40,
+      "latest_title": "UN Reports Possible War Crimes by Israel and Hezbollah in Lebanon Conflict",
       "topic_label": "9/11 Victim Compensation",
       "hero_image": {
         "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",

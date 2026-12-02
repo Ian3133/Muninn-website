@@ -15,7 +15,7 @@
     "summary": "Nvidia has launched an investigation into CEO Jensen Huang's relationship with Alice Huang, a Chinese businesswoman suspected of being a spy for China. Reports indicate that Jensen Huang's affair with Alice Huang may have made him a target of foreign intelligence efforts. Following the announcement of the investigation, Nvidia's stock price experienced a significant drop, and US intelligence officials have raised concerns about the implications of this relationship.",
     "status": "active",
     "first_seen_at": "2026-11-09",
-    "last_seen_at": "2026-11-17",
+    "last_seen_at": "2026-12-02",
     "timeline": [
       {
         "development_id": "story_a7bc7d671a1555ec",
@@ -335,15 +335,89 @@
         "first_seen_at": "2026-11-17",
         "last_seen_at": "2026-11-17",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_01b363653677e845",
+        "daily_story_id": "story_01b363653677e845",
+        "date": "2026-12-02",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Nvidia CEO Jensen Huang Faces Lawmakers Over Alleged Chinese Intelligence Links",
+        "summary": "Jensen Huang, CEO of Nvidia, was questioned by US lawmakers for nearly 12 hours regarding allegations of connections to a suspected Chinese intelligence asset. During the testimony, it was revealed that Huang's electronic devices were left unattended with the individual in question. The inquiry also touched on concerns about the potential diversion of advanced AI chips to China.",
+        "topic_label": "China Espionage",
+        "development_type": "policy",
+        "key_facts": [
+          "Jensen Huang was questioned for nearly 12 hours by US lawmakers.",
+          "His devices were reportedly left alone with a suspected Chinese intelligence asset.",
+          "The inquiry included discussions about advanced AI chip diversion to China."
+        ],
+        "source_count": 2,
+        "sources": [
+          "DW",
+          "NBC News"
+        ],
+        "source_urls": [
+          "https://www.nbcnews.com/video/lawmakers-say-jensen-huang-s-devices-were-left-alone-with-alleged-chinese-asset-274478661976",
+          "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf"
+        ],
+        "source_details": [
+          {
+            "title": "Lawmakers say Jensen Huang’s devices were ‘left alone’ with alleged Chinese asset",
+            "source": "NBC News",
+            "link": "https://www.nbcnews.com/video/lawmakers-say-jensen-huang-s-devices-were-left-alone-with-alleged-chinese-asset-274478661976",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
+            "source": "DW",
+            "link": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_459b954220f38e84",
+          "shared_tokens": [
+            "alleged",
+            "china",
+            "espionage",
+            "huang",
+            "jensen",
+            "nvidia",
+            "regarding",
+            "suspected"
+          ],
+          "shared_entities": [
+            "ceo",
+            "ceo_jensen",
+            "china",
+            "china_espionage",
+            "jensen_huang",
+            "nvidia_ceo",
+            "us"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-02",
+        "last_seen_at": "2026-12-02",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 4,
+      "public_development_count": 5,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Jensen Huang to Testify Before Congress on Nvidia's National Security Concerns",
-    "latest_summary": "Jensen Huang, former CEO of Nvidia, has agreed to testify before several congressional committees on December 1 regarding the company's sales to China and potential national security risks. This hearing follows his resignation amid allegations of an affair with a suspected Chinese intelligence asset. Nvidia has also established a national security committee in response to these issues.",
+    "latest_title": "Nvidia CEO Jensen Huang Faces Lawmakers Over Alleged Chinese Intelligence Links",
+    "latest_summary": "Jensen Huang, CEO of Nvidia, was questioned by US lawmakers for nearly 12 hours regarding allegations of connections to a suspected Chinese intelligence asset. During the testimony, it was revealed that Huang's electronic devices were left unattended with the individual in question. The inquiry also touched on concerns about the potential diversion of advanced AI chips to China.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -355,28 +429,29 @@
         "story_a7bc7d671a1555ec",
         "story_459b954220f38e84",
         "story_eb3a541653ca47bd",
-        "story_85f0e4013e6b0377"
+        "story_85f0e4013e6b0377",
+        "story_01b363653677e845"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-11-17",
-      "development_count": 4,
-      "coverage_packet_count": 4,
-      "date_count": 4,
-      "source_count": 12,
-      "independent_source_count": 10,
+      "summary_updated_at": "2026-12-02",
+      "development_count": 5,
+      "coverage_packet_count": 5,
+      "date_count": 5,
+      "source_count": 14,
+      "independent_source_count": 11,
       "first_date": "2026-11-09",
-      "latest_date": "2026-11-17",
-      "latest_update_title": "Jensen Huang to Testify Before Congress on Nvidia's National Security Concerns",
-      "coverage_score": 0.843,
-      "recency_score": 0.333,
-      "rank_score": 0.548,
-      "context_summary": "Muninn first tracked this thread on 2026-11-09: Nvidia Investigates CEO's Relationship with Alleged Chinese Spy Alice Huang. The latest development is Jensen Huang to Testify Before Congress on Nvidia's National Security Concerns.",
-      "cta_label": "Explore 4 developments"
+      "latest_date": "2026-12-02",
+      "latest_update_title": "Nvidia CEO Jensen Huang Faces Lawmakers Over Alleged Chinese Intelligence Links",
+      "coverage_score": 0.942,
+      "recency_score": 1.0,
+      "rank_score": 0.976,
+      "context_summary": "Muninn first tracked this thread on 2026-11-09: Nvidia Investigates CEO's Relationship with Alleged Chinese Spy Alice Huang. The latest development is Nvidia CEO Jensen Huang Faces Lawmakers Over Alleged Chinese Intelligence Links.",
+      "cta_label": "Explore 5 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Nvidia has launched an investigation into CEO Jensen Huang's relationship with Alice Huang, a Chinese businesswoman suspected of being a spy for China. A later development was Nvidia CEO Jensen Huang Resigns Amid Allegations of Affair with Chinese Spy. Most recently, jensen Huang, former CEO of Nvidia, has agreed to testify before several congressional committees on December 1 regarding the company's sales to China and potential national security risks.",
+      "summary": "Nvidia has launched an investigation into CEO Jensen Huang's relationship with Alice Huang, a Chinese businesswoman suspected of being a spy for China. A later development was Nvidia CEO Jensen Huang Resigns Amid Allegations of Affair with Chinese Spy. Most recently, jensen Huang, CEO of Nvidia, was questioned by US lawmakers for nearly 12 hours regarding allegations of connections to a suspected Chinese intelligence asset.",
       "key_developments": [
         {
           "development_id": "story_a7bc7d671a1555ec",
@@ -397,6 +472,11 @@
           "development_id": "story_85f0e4013e6b0377",
           "date": "2026-11-17",
           "title": "Jensen Huang to Testify Before Congress on Nvidia's National Security Concerns"
+        },
+        {
+          "development_id": "story_01b363653677e845",
+          "date": "2026-12-02",
+          "title": "Nvidia CEO Jensen Huang Faces Lawmakers Over Alleged Chinese Intelligence Links"
         }
       ],
       "sources": [
@@ -471,18 +551,48 @@
           "source": "The Guardian",
           "link": "https://www.theguardian.com/technology/2026/nov/17/jensen-huang-testify-congress-nvidia-affair-spy",
           "source_bias": "left"
+        },
+        {
+          "title": "Lawmakers say Jensen Huang’s devices were ‘left alone’ with alleged Chinese asset",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/video/lawmakers-say-jensen-huang-s-devices-were-left-alone-with-alleged-chinese-asset-274478661976",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
+          "source": "DW",
+          "link": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-11-17",
+      "updated_at": "2026-12-02",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
     "related_events": [
       {
+        "event_id": "event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14",
+        "title": "Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China",
+        "relationship": "related_topic",
+        "confidence": 0.95,
+        "shared_entities": [
+          "ceo",
+          "ceo_jensen",
+          "china",
+          "china.",
+          "donald_trump",
+          "jensen_huang",
+          "national_security",
+          "nvidia_ceo",
+          "security_concern",
+          "us"
+        ]
+      },
+      {
         "event_id": "event_bessent-criticizes-lutnick-s-department-for_3901438518",
         "title": "Bessent Criticizes Lutnick's Department for Nvidia Chip Export Oversight",
         "relationship": "related_topic",
-        "confidence": 0.911,
+        "confidence": 0.95,
         "shared_entities": [
           "alice_huang",
           "ceo",
@@ -490,6 +600,7 @@
           "huang_resign",
           "jensen_huang",
           "spy_jensen",
+          "testify",
           "us"
         ]
       },
@@ -497,7 +608,7 @@
         "event_id": "event_nvidia-board-uninterested-in-jensen-huang-s_6ccd9adb23",
         "title": "Nvidia Board Uninterested in Jensen Huang's Return Amid Support from Trump",
         "relationship": "related_topic",
-        "confidence": 0.855,
+        "confidence": 0.858,
         "shared_entities": [
           "ceo",
           "china",
@@ -511,25 +622,13 @@
         "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
         "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
         "relationship": "related_topic",
-        "confidence": 0.824,
+        "confidence": 0.857,
         "shared_entities": [
           "china",
+          "china.",
           "donald_trump",
           "security_concern",
           "us"
-        ]
-      },
-      {
-        "event_id": "event_jensen-huang-resigns-leaving-nvidia-s-future_d9e7c4bccf",
-        "title": "Jensen Huang Resigns, Leaving Nvidia's Future Uncertain",
-        "relationship": "related_topic",
-        "confidence": 0.81,
-        "shared_entities": [
-          "ceo",
-          "china",
-          "huang_resign",
-          "jensen_huang",
-          "nvidia_ceo"
         ]
       }
     ],
@@ -657,6 +756,7 @@
     },
     "search_tokens": [
       "activitie",
+      "advanced",
       "affair",
       "agreed",
       "alice",
@@ -668,6 +768,7 @@
       "beijing",
       "businesswoman",
       "china",
+      "chips",
       "claiming",
       "colette",
       "comes",
@@ -676,23 +777,31 @@
       "concern",
       "congress",
       "congressional",
+      "connection",
       "december",
       "denied",
       "development",
+      "device",
+      "diversion",
       "donald",
       "drop",
       "effort",
+      "electronic",
       "espionage",
       "established",
       "experienced",
+      "faces",
       "facing",
       "follow",
       "foreign",
       "growing",
       "hearing",
+      "hours",
       "huang",
       "implication",
       "indicate",
+      "individual",
+      "inquiry",
       "intelligence",
       "interim",
       "investigate",
@@ -705,13 +814,18 @@
       "kress",
       "launched",
       "lawsuit",
+      "left",
       "linked",
+      "links",
       "made",
       "misled",
       "national",
+      "nearly",
       "nvidia",
       "potential",
       "price",
+      "question",
+      "questioned",
       "raised",
       "regarding",
       "relationship",
@@ -719,6 +833,7 @@
       "resignation",
       "resigned",
       "response",
+      "revealed",
       "risks",
       "sales",
       "scrutiny",
@@ -734,12 +849,16 @@
       "suspected",
       "target",
       "testify",
+      "testimony",
       "these",
+      "touched",
       "trump",
+      "unattended",
       "under",
       "which"
     ],
     "entities": [
+      "ai",
       "alice_huang",
       "alleged_affair",
       "alleged_china",
@@ -751,15 +870,21 @@
       "cfo",
       "cfo_colette",
       "china",
+      "china.",
+      "china_intelligence",
       "china_spy",
       "colette_kress",
       "concern_jensen",
       "donald_trump",
       "fbi",
+      "huang_ceo",
+      "huang_faces",
       "huang_nvidia",
       "huang_resign",
+      "intelligence_links",
       "investigate_ceo",
       "jensen_huang",
+      "links_jensen",
       "national_security",
       "nvidia_ceo",
       "nvidia_investigate",
@@ -771,20 +896,54 @@
       "testify",
       "us"
     ],
-    "search_text": "activitie affair agreed alice alice_huang allegation alleged alleged_affair alleged_china also announcement asset beijing businesswoman ceo ceo. ceo._jensen ceo_jensen ceo_relationship cfo cfo_colette china china_spy claiming colette colette_kress comes committee company concern concern_jensen congress congressional december denied development donald donald_trump drop effort espionage established experienced facing fbi follow foreign growing hearing huang huang_nvidia huang_resign implication indicate intelligence interim investigate investigate_ceo investigation investor involvement issue jensen jensen_huang knowing kress launched lawsuit linked made misled national national_security nvidia nvidia_ceo nvidia_investigate nvidia_national potential price raised regarding relationship resign resignation resigned response risks sales scrutiny security security_concern serve several shareholder significant situation spoke spy_alice spy_jensen spy_nvidia stated stock suspected target testify these trump under us which"
+    "search_text": "activitie advanced affair agreed ai alice alice_huang allegation alleged alleged_affair alleged_china also announcement asset beijing businesswoman ceo ceo. ceo._jensen ceo_jensen ceo_relationship cfo cfo_colette china china. china_intelligence china_spy chips claiming colette colette_kress comes committee company concern concern_jensen congress congressional connection december denied development device diversion donald donald_trump drop effort electronic espionage established experienced faces facing fbi follow foreign growing hearing hours huang huang_ceo huang_faces huang_nvidia huang_resign implication indicate individual inquiry intelligence intelligence_links interim investigate investigate_ceo investigation investor involvement issue jensen jensen_huang knowing kress launched lawsuit left linked links links_jensen made misled national national_security nearly nvidia nvidia_ceo nvidia_investigate nvidia_national potential price question questioned raised regarding relationship resign resignation resigned response revealed risks sales scrutiny security security_concern serve several shareholder significant situation spoke spy_alice spy_jensen spy_nvidia stated stock suspected target testify testimony these touched trump unattended under us which"
   },
   "related_events": [
     {
+      "event_id": "event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14",
+      "title": "Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China",
+      "summary": "Muninn first tracked this thread on 2026-11-18: Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China. The latest development is Nvidia CEO Acknowledges Chip Diversion to China Amid National Security Concerns.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-11-18",
+      "last_seen_at": "2026-12-02",
+      "development_count": 4,
+      "latest_title": "Nvidia CEO Acknowledges Chip Diversion to China Amid National Security Concerns",
+      "topic_label": "US-Russia Relations",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14"
+    },
+    {
       "event_id": "event_bessent-criticizes-lutnick-s-department-for_3901438518",
       "title": "Bessent Criticizes Lutnick's Department for Nvidia Chip Export Oversight",
-      "summary": "Muninn first tracked this thread on 2026-11-13: Bessent Criticizes Lutnick's Department for Nvidia Chip Export Oversight. The latest development is US Places Megaspeed on Trade Blacklist Amid Nvidia Scandal.",
+      "summary": "Muninn first tracked this thread on 2026-11-13: Bessent Criticizes Lutnick's Department for Nvidia Chip Export Oversight. The latest development is Commerce Secretary Lutnick to Testify on Nvidia Scandal Following Subpoena Threat.",
       "activity_status": "active",
-      "stage": "developing_event",
-      "stage_label": "Developing event",
+      "stage": "timeline",
+      "stage_label": "Timeline",
       "first_seen_at": "2026-11-13",
-      "last_seen_at": "2026-11-24",
-      "development_count": 3,
-      "latest_title": "US Places Megaspeed on Trade Blacklist Amid Nvidia Scandal",
+      "last_seen_at": "2026-12-02",
+      "development_count": 4,
+      "latest_title": "Commerce Secretary Lutnick to Testify on Nvidia Scandal Following Subpoena Threat",
       "topic_label": "Nvidia Scandal",
       "hero_image": {
         "url": "/Current_news/generated/events/event_bessent-criticizes-lutnick-s-department-for_3901438518.jpg",
@@ -845,14 +1004,14 @@
     {
       "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
       "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Germany and Italy Urge Ukraine to Avoid Escalating Conflict with Russia.",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Strike on Kharkiv Bus Station Claims Six Lives.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-01",
-      "development_count": 141,
-      "latest_title": "Germany and Italy Urge Ukraine to Avoid Escalating Conflict with Russia",
+      "last_seen_at": "2026-12-02",
+      "development_count": 142,
+      "latest_title": "Russian Strike on Kharkiv Bus Station Claims Six Lives",
       "topic_label": "Iran War",
       "hero_image": {
         "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
@@ -875,40 +1034,6 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
-    },
-    {
-      "event_id": "event_jensen-huang-resigns-leaving-nvidia-s-future_d9e7c4bccf",
-      "title": "Jensen Huang Resigns, Leaving Nvidia's Future Uncertain",
-      "summary": "Muninn first tracked this thread on 2026-11-12: Jensen Huang Resigns, Leaving Nvidia's Future Uncertain. The latest development is Jensen Huang Returns to Nvidia Amid Economic Focus.",
-      "activity_status": "active",
-      "stage": "timeline",
-      "stage_label": "Timeline",
-      "first_seen_at": "2026-11-12",
-      "last_seen_at": "2026-11-24",
-      "development_count": 4,
-      "latest_title": "Jensen Huang Returns to Nvidia Amid Economic Focus",
-      "topic_label": "Nvidia Leadership",
-      "hero_image": {
-        "url": "/Current_news/generated/events/event_jensen-huang-resigns-leaving-nvidia-s-future_d9e7c4bccf.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_jensen-huang-resigns-leaving-nvidia-s-future_d9e7c4bccf.jpg",
-        "source": "Muninn AI illustration",
-        "author": "OpenAI GPT Image 2",
-        "license": "AI-generated content",
-        "image_role": "illustrative",
-        "image_role_label": "AI illustration",
-        "is_ai_generated": true,
-        "generation_model": "gpt-image-2",
-        "generation_quality": "low",
-        "safe_to_crop": true,
-        "allows_crop": true,
-        "focal_x": 0.5,
-        "focal_y": 0.48,
-        "focal_wide_x": 0.5,
-        "focal_wide_y": 0.48,
-        "focal_tall_x": 0.5,
-        "focal_tall_y": 0.48
-      },
-      "href": "/timeline.html?event=event_jensen-huang-resigns-leaving-nvidia-s-future_d9e7c4bccf"
     }
   ]
 }
