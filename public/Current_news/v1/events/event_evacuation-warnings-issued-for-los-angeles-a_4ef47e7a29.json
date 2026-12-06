@@ -15,7 +15,7 @@
     "summary": "Authorities in Los Angeles have issued evacuation warnings as a powerful winter storm approaches, bringing heavy rain and the potential for life-threatening flooding. Residents in fire-scarred areas and densely populated neighborhoods are particularly at risk. Preparations are underway as forecasters predict high winds and significant rainfall.",
     "status": "active",
     "first_seen_at": "2026-12-01",
-    "last_seen_at": "2026-12-02",
+    "last_seen_at": "2026-12-06",
     "timeline": [
       {
         "development_id": "story_c6a8bb379b740e09",
@@ -164,6 +164,72 @@
         "first_seen_at": "2026-12-02",
         "last_seen_at": "2026-12-02",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_0fceddf1c6ed2066",
+        "daily_story_id": "story_0fceddf1c6ed2066",
+        "date": "2026-12-06",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Severe Storm System Causes Tornadoes and Power Outages Across Southern States",
+        "summary": "A severe storm system has resulted in multiple tornadoes across the South, with significant damage reported in Arkansas. A radar-confirmed tornado in Siloam Springs injured at least 25 people and destroyed several buildings. Additionally, over 25,000 residents in Texas, Arkansas, Mississippi, and Louisiana experienced power outages due to the storms.",
+        "topic_label": "Severe Weather",
+        "development_type": "impact",
+        "key_facts": [
+          "Multiple tornadoes reported in Arkansas, Louisiana, Mississippi, and Texas.",
+          "At least 25 injuries reported in Siloam Springs, Arkansas.",
+          "Significant damage to buildings in Siloam Springs.",
+          "Over 25,000 people and businesses without power across several states."
+        ],
+        "source_count": 2,
+        "sources": [
+          "CBS News",
+          "PBS News"
+        ],
+        "source_urls": [
+          "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas",
+          "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south"
+        ],
+        "source_details": [
+          {
+            "title": "Multiple tornados reported as storm system pushes across South",
+            "source": "CBS News",
+            "link": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+            "source": "PBS News",
+            "link": "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_c6a8bb379b740e09",
+          "shared_tokens": [
+            "resident",
+            "severe",
+            "significant",
+            "storm",
+            "weather"
+          ],
+          "shared_entities": [
+            "severe_weather"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-06",
+        "last_seen_at": "2026-12-06",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -189,12 +255,12 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 2,
+      "public_development_count": 3,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Severe Storm Causes Flooding and Rescues in Southern California",
-    "latest_summary": "A powerful storm has hit Southern California, bringing torrential rain that has led to flash floods and landslides. Many drivers have been stranded in submerged vehicles, prompting emergency rescues using helicopters and boats. One person is missing and presumed dead due to the severe conditions, with millions under flood warnings as the storm continues to impact the Los Angeles region.",
+    "latest_title": "Severe Storm System Causes Tornadoes and Power Outages Across Southern States",
+    "latest_summary": "A severe storm system has resulted in multiple tornadoes across the South, with significant damage reported in Arkansas. A radar-confirmed tornado in Siloam Springs injured at least 25 people and destroyed several buildings. Additionally, over 25,000 residents in Texas, Arkansas, Mississippi, and Louisiana experienced power outages due to the storms.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": false,
@@ -204,28 +270,29 @@
       "display_title": "Angele Ahead Storm",
       "milestone_development_ids": [
         "story_c6a8bb379b740e09",
-        "story_f266bfe78e961a8a"
+        "story_f266bfe78e961a8a",
+        "story_0fceddf1c6ed2066"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-02",
-      "development_count": 2,
-      "coverage_packet_count": 2,
-      "date_count": 2,
-      "source_count": 6,
-      "independent_source_count": 5,
+      "summary_updated_at": "2026-12-06",
+      "development_count": 3,
+      "coverage_packet_count": 3,
+      "date_count": 3,
+      "source_count": 8,
+      "independent_source_count": 7,
       "first_date": "2026-12-01",
-      "latest_date": "2026-12-02",
-      "latest_update_title": "Severe Storm Causes Flooding and Rescues in Southern California",
-      "coverage_score": 0.459,
-      "recency_score": 0.7,
-      "rank_score": 0.599,
-      "context_summary": "Muninn first tracked this thread on 2026-12-01: Evacuation Warnings Issued for Los Angeles Ahead of Severe Winter Storm. The latest development is Severe Storm Causes Flooding and Rescues in Southern California.",
+      "latest_date": "2026-12-06",
+      "latest_update_title": "Severe Storm System Causes Tornadoes and Power Outages Across Southern States",
+      "coverage_score": 0.657,
+      "recency_score": 1.0,
+      "rank_score": 0.856,
+      "context_summary": "Muninn first tracked this thread on 2026-12-01: Evacuation Warnings Issued for Los Angeles Ahead of Severe Winter Storm. The latest development is Severe Storm System Causes Tornadoes and Power Outages Across Southern States.",
       "cta_label": ""
     },
     "event_summary": {
       "available": true,
-      "summary": "Authorities in Los Angeles have issued evacuation warnings as a powerful winter storm approaches, bringing heavy rain and the potential for life-threatening flooding. Most recently, a powerful storm has hit Southern California, bringing torrential rain that has led to flash floods and landslides.",
+      "summary": "Authorities in Los Angeles have issued evacuation warnings as a powerful winter storm approaches, bringing heavy rain and the potential for life-threatening flooding. A later development was Severe Storm Causes Flooding and Rescues in Southern California. Most recently, a severe storm system has resulted in multiple tornadoes across the South, with significant damage reported in Arkansas.",
       "key_developments": [
         {
           "development_id": "story_c6a8bb379b740e09",
@@ -236,6 +303,11 @@
           "development_id": "story_f266bfe78e961a8a",
           "date": "2026-12-02",
           "title": "Severe Storm Causes Flooding and Rescues in Southern California"
+        },
+        {
+          "development_id": "story_0fceddf1c6ed2066",
+          "date": "2026-12-06",
+          "title": "Severe Storm System Causes Tornadoes and Power Outages Across Southern States"
         }
       ],
       "sources": [
@@ -274,9 +346,21 @@
           "source": "RTE News",
           "link": "https://www.rte.ie/news/2026/1202/1601389-storm-california-climate",
           "source_bias": "center"
+        },
+        {
+          "title": "Multiple tornados reported as storm system pushes across South",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+          "source": "PBS News",
+          "link": "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-02",
+      "updated_at": "2026-12-06",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "developing_event",
@@ -285,7 +369,27 @@
         "event_id": "event_5-0-magnitude-earthquake-strikes-los-angeles_4406209d77",
         "title": "Angele Time Earthquake",
         "relationship": "related_topic",
-        "confidence": 0.667,
+        "confidence": 0.675,
+        "shared_entities": [
+          "los",
+          "los_angele"
+        ]
+      },
+      {
+        "event_id": "event_macy-s-thanksgiving-day-parade-postponed_e20faf9056",
+        "title": "Day Storm",
+        "relationship": "related_topic",
+        "confidence": 0.665,
+        "shared_entities": [
+          "power_outage",
+          "storm_cause"
+        ]
+      },
+      {
+        "event_id": "event_man-convicted-of-arson-for-2025-palisades-fi_54dd33c04e",
+        "title": "Angele California Wildfire",
+        "relationship": "related_topic",
+        "confidence": 0.654,
         "shared_entities": [
           "los",
           "los_angele"
@@ -403,22 +507,30 @@
       "focal_tall_y": 0.48
     },
     "search_tokens": [
+      "000",
+      "across",
+      "additionally",
       "ahead",
       "angele",
       "approache",
       "areas",
+      "arkansa",
       "authoritie",
       "boats",
       "bringing",
+      "building",
       "california",
       "cause",
       "condition",
       "continue",
+      "damage",
       "dead",
       "densely",
+      "destroyed",
       "driver",
       "emergency",
       "evacuation",
+      "experienced",
       "fire-scarred",
       "flash",
       "flood",
@@ -428,34 +540,52 @@
       "helicopter",
       "high",
       "impact",
+      "injured",
       "issued",
       "landslide",
+      "least",
       "life-threatening",
+      "louisiana",
       "many",
       "million",
       "missing",
+      "mississippi",
+      "multiple",
       "neighborhood",
+      "outage",
       "particularly",
       "person",
       "populated",
       "potential",
+      "power",
       "powerful",
       "predict",
       "preparation",
       "presumed",
       "prompting",
+      "radar-confirmed",
       "rain",
       "rainfall",
       "region",
+      "reported",
       "rescue",
       "resident",
+      "resulted",
       "risk",
+      "several",
       "severe",
       "significant",
+      "siloam",
+      "south",
       "southern",
+      "spring",
       "storm",
       "stranded",
       "submerged",
+      "system",
+      "texas",
+      "tornado",
+      "tornadoe",
       "torrential",
       "under",
       "underway",
@@ -467,19 +597,31 @@
     ],
     "entities": [
       "angele_ahead",
+      "arkansa_mississippi",
+      "arkansas.",
       "cause_flooding",
+      "cause_tornadoe",
       "evacuation_warning",
       "los",
       "los_angele",
+      "outage_across",
+      "power_outage",
       "severe_storm",
       "severe_winter",
+      "siloam",
+      "siloam_spring",
+      "south",
       "southern",
       "storm_authoritie",
       "storm_cause",
+      "storm_system",
+      "system_cause",
+      "texas",
+      "texas_arkansa",
       "warning_issued",
       "winter_storm"
     ],
-    "search_text": "ahead angele angele_ahead approache areas authoritie boats bringing california cause cause_flooding condition continue dead densely driver emergency evacuation evacuation_warning fire-scarred flash flood flooding forecaster heavy helicopter high impact issued landslide life-threatening los los_angele many million missing neighborhood particularly person populated potential powerful predict preparation presumed prompting rain rainfall region rescue resident risk severe severe_storm severe_winter significant southern storm storm_authoritie storm_cause stranded submerged torrential under underway using vehicle warning warning_issued winds winter winter_storm"
+    "search_text": "000 across additionally ahead angele angele_ahead approache areas arkansa arkansa_mississippi arkansas. authoritie boats bringing building california cause cause_flooding cause_tornadoe condition continue damage dead densely destroyed driver emergency evacuation evacuation_warning experienced fire-scarred flash flood flooding forecaster heavy helicopter high impact injured issued landslide least life-threatening los los_angele louisiana many million missing mississippi multiple neighborhood outage outage_across particularly person populated potential power power_outage powerful predict preparation presumed prompting radar-confirmed rain rainfall region reported rescue resident resulted risk several severe severe_storm severe_winter significant siloam siloam_spring south southern spring storm storm_authoritie storm_cause storm_system stranded submerged system system_cause texas texas_arkansa tornado tornadoe torrential under underway using vehicle warning warning_issued winds winter winter_storm"
   },
   "related_events": [
     {
@@ -515,6 +657,40 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_5-0-magnitude-earthquake-strikes-los-angeles_4406209d77"
+    },
+    {
+      "event_id": "event_macy-s-thanksgiving-day-parade-postponed_e20faf9056",
+      "title": "Day Storm",
+      "summary": "Muninn first tracked this thread on 2026-11-25: Macy's Thanksgiving Day Parade postponed. The latest development is Golfers Return to East Potomac Course After Storm Despite Trump's Claims.",
+      "activity_status": "active",
+      "stage": "developing_event",
+      "stage_label": "Developing event",
+      "first_seen_at": "2026-11-25",
+      "last_seen_at": "2026-11-29",
+      "development_count": 3,
+      "latest_title": "Golfers Return to East Potomac Course After Storm Despite Trump's Claims",
+      "topic_label": "Day Storm",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_macy-s-thanksgiving-day-parade-postponed_e20faf9056.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_macy-s-thanksgiving-day-parade-postponed_e20faf9056.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_macy-s-thanksgiving-day-parade-postponed_e20faf9056"
     }
   ]
 }
