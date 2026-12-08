@@ -15,7 +15,7 @@
     "summary": "Hezbollah supporters protested in Beirut after the Lebanese cabinet referred the seizure of explosives linked to the group to a special judicial body. The protests led to road blockages and unrest, during which a soldier was killed after being struck by a car. The government's decision comes amid increasing pressure on Hezbollah to disarm.",
     "status": "active",
     "first_seen_at": "2026-12-02",
-    "last_seen_at": "2026-12-05",
+    "last_seen_at": "2026-12-08",
     "timeline": [
       {
         "development_id": "story_c263e1055e2b98a0",
@@ -154,6 +154,81 @@
         "first_seen_at": "2026-12-05",
         "last_seen_at": "2026-12-05",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_932cdc45eb26bc70",
+        "daily_story_id": "story_932cdc45eb26bc70",
+        "date": "2026-12-08",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Protests Continue in Lebanon as Hezbollah Supporters Block Roads",
+        "summary": "Supporters of Hezbollah have been blocking major roads in Beirut and its suburbs for six consecutive days, escalating tensions in the city. The protests are linked to a government decision regarding a seized weapons shipment, reflecting ongoing political and legal struggles over Hezbollah's influence in Lebanon.",
+        "topic_label": "Lebanon Protests",
+        "development_type": "policy",
+        "key_facts": [
+          "Hezbollah supporters have blocked roads in Beirut for six days.",
+          "Protests are in response to a government decision about a seized weapons shipment.",
+          "Tensions in Lebanon are rising amid ongoing political and legal battles."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "Euronews"
+        ],
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+          "https://www.euronews.com/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions"
+        ],
+        "source_details": [
+          {
+            "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Hezbollah supporters block Beirut roads for sixth consecutive day amid rising tensions",
+            "source": "Euronews",
+            "link": "https://www.euronews.com/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "protest"
+          ],
+          "shared_incident_anchors": [
+            "hezbollah",
+            "lebanon_protest"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "continue",
+            "decision",
+            "hezbollah",
+            "lebanon",
+            "ongoing",
+            "political",
+            "protest"
+          ],
+          "shared_entities": [
+            "hezbollah",
+            "lebanon_protest"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_9feabebfbc115d9e",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-08",
+        "last_seen_at": "2026-12-08",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -174,12 +249,12 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 2,
+      "public_development_count": 3,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Hezbollah Leader Promises Political Campaign Amid Protests Against Government",
-    "latest_summary": "Hezbollah's chief, Naim Qassem, has announced a political campaign to defend the group's existence, criticizing the Lebanese government. This announcement follows four days of protests triggered by the government's decision to refer an explosives-smuggling case involving 13 individuals to the Judicial Council. Qassem stated that protests will continue as part of their efforts.",
+    "latest_title": "Protests Continue in Lebanon as Hezbollah Supporters Block Roads",
+    "latest_summary": "Supporters of Hezbollah have been blocking major roads in Beirut and its suburbs for six consecutive days, escalating tensions in the city. The protests are linked to a government decision regarding a seized weapons shipment, reflecting ongoing political and legal struggles over Hezbollah's influence in Lebanon.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": false,
@@ -189,28 +264,29 @@
       "display_title": "Protests Erupt in Beirut Following Court Referral of Hezbollah Explosives Case",
       "milestone_development_ids": [
         "story_c263e1055e2b98a0",
-        "story_9feabebfbc115d9e"
+        "story_9feabebfbc115d9e",
+        "story_932cdc45eb26bc70"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-05",
-      "development_count": 2,
-      "coverage_packet_count": 2,
-      "date_count": 2,
-      "source_count": 5,
-      "independent_source_count": 5,
+      "summary_updated_at": "2026-12-08",
+      "development_count": 3,
+      "coverage_packet_count": 3,
+      "date_count": 3,
+      "source_count": 7,
+      "independent_source_count": 6,
       "first_date": "2026-12-02",
-      "latest_date": "2026-12-05",
-      "latest_update_title": "Hezbollah Leader Promises Political Campaign Amid Protests Against Government",
-      "coverage_score": 0.447,
-      "recency_score": 0.875,
-      "rank_score": 0.695,
-      "context_summary": "Muninn first tracked this thread on 2026-12-02: Protests Erupt in Beirut Following Court Referral of Hezbollah Explosives Case. The latest development is Hezbollah Leader Promises Political Campaign Amid Protests Against Government.",
+      "latest_date": "2026-12-08",
+      "latest_update_title": "Protests Continue in Lebanon as Hezbollah Supporters Block Roads",
+      "coverage_score": 0.608,
+      "recency_score": 1.0,
+      "rank_score": 0.835,
+      "context_summary": "Muninn first tracked this thread on 2026-12-02: Protests Erupt in Beirut Following Court Referral of Hezbollah Explosives Case. The latest development is Protests Continue in Lebanon as Hezbollah Supporters Block Roads.",
       "cta_label": ""
     },
     "event_summary": {
       "available": true,
-      "summary": "Hezbollah supporters protested in Beirut after the Lebanese cabinet referred the seizure of explosives linked to the group to a special judicial body. Most recently, hezbollah's chief, Naim Qassem, has announced a political campaign to defend the group's existence, criticizing the Lebanese government.",
+      "summary": "Hezbollah supporters protested in Beirut after the Lebanese cabinet referred the seizure of explosives linked to the group to a special judicial body. A later development was Hezbollah Leader Promises Political Campaign Amid Protests Against Government. Most recently, supporters of Hezbollah have been blocking major roads in Beirut and its suburbs for six consecutive days, escalating tensions in the city.",
       "key_developments": [
         {
           "development_id": "story_c263e1055e2b98a0",
@@ -221,6 +297,11 @@
           "development_id": "story_9feabebfbc115d9e",
           "date": "2026-12-05",
           "title": "Hezbollah Leader Promises Political Campaign Amid Protests Against Government"
+        },
+        {
+          "development_id": "story_932cdc45eb26bc70",
+          "date": "2026-12-08",
+          "title": "Protests Continue in Lebanon as Hezbollah Supporters Block Roads"
         }
       ],
       "sources": [
@@ -253,13 +334,36 @@
           "source": "Channel NewsAsia - Latest",
           "link": "https://www.channelnewsasia.com/world/hezbollah-lebanon-protest-vow-6607076",
           "source_bias": "center"
+        },
+        {
+          "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Hezbollah supporters block Beirut roads for sixth consecutive day amid rising tensions",
+          "source": "Euronews",
+          "link": "https://www.euronews.com/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-05",
+      "updated_at": "2026-12-08",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "developing_event",
-    "related_events": [],
+    "related_events": [
+      {
+        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+        "relationship": "related_topic",
+        "confidence": 0.698,
+        "shared_entities": [
+          "lebanon",
+          "lebanon."
+        ]
+      }
+    ],
     "event_overview": {
       "available": true,
       "title": "About Hezbollah Protests",
@@ -375,13 +479,16 @@
       "announced",
       "announcement",
       "beirut",
+      "block",
       "blockage",
+      "blocking",
       "body",
       "cabinet",
       "campaign",
       "case",
       "chief",
       "comes",
+      "consecutive",
       "continue",
       "council",
       "court",
@@ -391,6 +498,7 @@
       "disarm",
       "effort",
       "erupt",
+      "escalating",
       "existence",
       "explosive",
       "explosives-smuggling",
@@ -400,13 +508,17 @@
       "hezbollah",
       "increasing",
       "individual",
+      "influence",
       "involving",
       "judicial",
       "killed",
       "leader",
       "lebanese",
+      "lebanon",
+      "legal",
       "linked",
       "naim",
+      "ongoing",
       "part",
       "political",
       "pressure",
@@ -417,33 +529,84 @@
       "refer",
       "referral",
       "referred",
+      "reflecting",
+      "regarding",
       "road",
+      "roads",
+      "seized",
       "seizure",
+      "shipment",
       "soldier",
       "special",
       "stated",
       "struck",
+      "struggle",
+      "suburb",
       "supporter",
+      "tension",
       "triggered",
       "unrest",
+      "weapon",
       "which"
     ],
     "entities": [
       "beirut",
+      "block_roads",
       "case_hezbollah",
       "council._qassem",
       "explosive_case",
       "hezbollah_explosive",
       "hezbollah_leader",
+      "hezbollah_supporter",
       "judicial",
       "judicial_council.",
       "leader_promise",
+      "lebanon",
+      "lebanon.",
       "naim_qassem",
       "political_campaign",
       "promise_political",
-      "protest_erupt"
+      "protest_continue",
+      "protest_erupt",
+      "roads_supporter",
+      "supporter_block"
     ],
-    "search_text": "announced announcement beirut blockage body cabinet campaign case case_hezbollah chief comes continue council council._qassem court criticizing decision defend disarm effort erupt existence explosive explosive_case explosives-smuggling follow four group hezbollah hezbollah_explosive hezbollah_leader increasing individual involving judicial judicial_council. killed leader leader_promise lebanese linked naim naim_qassem part political political_campaign pressure promise promise_political protest protest_erupt protested qassem refer referral referred road seizure soldier special stated struck supporter triggered unrest which"
+    "search_text": "announced announcement beirut block block_roads blockage blocking body cabinet campaign case case_hezbollah chief comes consecutive continue council council._qassem court criticizing decision defend disarm effort erupt escalating existence explosive explosive_case explosives-smuggling follow four group hezbollah hezbollah_explosive hezbollah_leader hezbollah_supporter increasing individual influence involving judicial judicial_council. killed leader leader_promise lebanese lebanon lebanon. legal linked naim naim_qassem ongoing part political political_campaign pressure promise promise_political protest protest_continue protest_erupt protested qassem refer referral referred reflecting regarding road roads roads_supporter seized seizure shipment soldier special stated struck struggle suburb supporter supporter_block tension triggered unrest weapon which"
   },
-  "related_events": []
+  "related_events": [
+    {
+      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is UN Reports Possible War Crimes by Israel and Hezbollah in Lebanon Conflict.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-09-11",
+      "last_seen_at": "2026-12-02",
+      "development_count": 40,
+      "latest_title": "UN Reports Possible War Crimes by Israel and Hezbollah in Lebanon Conflict",
+      "topic_label": "9/11 Victim Compensation",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
+    }
+  ]
 }
