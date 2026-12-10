@@ -15,7 +15,7 @@
     "summary": "A Ukrainian drone strike ignited a significant fire at a Wildberries warehouse near Saint Petersburg on July 24. The blaze produced thick smoke that spread across the city and led to temporary disruptions at Pulkovo Airport, as reported by Russian authorities.",
     "status": "active",
     "first_seen_at": "2026-07-25",
-    "last_seen_at": "2026-12-04",
+    "last_seen_at": "2026-12-10",
     "timeline": [
       {
         "development_id": "story_b77a481c5a1a5ef9",
@@ -2883,15 +2883,81 @@
         "first_seen_at": "2026-12-04",
         "last_seen_at": "2026-12-04",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_f0329c7ea12d6f1e",
+        "daily_story_id": "story_f0329c7ea12d6f1e",
+        "date": "2026-12-10",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Saudi Airstrikes Reportedly Damage Hospital and Injure Workers in Yemen",
+        "summary": "On December 8 and 9, 2026, reported Saudi airstrikes caused damage to a hospital in Sanaa, the capital controlled by the Houthi movement. Additionally, 31 workers were wounded at a gas facility in the Red Sea port of Ras Isa during these strikes.",
+        "topic_label": "Yemen Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "Saudi airstrikes reported on December 8 and 9, 2026",
+          "Hospital in Houthi-controlled Sanaa damaged",
+          "31 workers injured at a gas facility in Ras Isa"
+        ],
+        "source_count": 2,
+        "sources": [
+          "Africanews",
+          "Euronews"
+        ],
+        "source_urls": [
+          "https://www.euronews.com/video/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes",
+          "http://www.africanews.com/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes"
+        ],
+        "source_details": [
+          {
+            "title": "Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes",
+            "source": "Euronews",
+            "link": "https://www.euronews.com/video/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes",
+            "source": "Africanews",
+            "link": "http://www.africanews.com/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes",
+            "source_bias": "center"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_98ff2d6d651c27d9",
+          "shared_tokens": [
+            "airstrike",
+            "conflict",
+            "houthi",
+            "reportedly",
+            "saudi",
+            "yemen"
+          ],
+          "shared_entities": [
+            "yemen"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-10",
+        "last_seen_at": "2026-12-10",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 38,
+      "public_development_count": 39,
       "questionable_development_count": 2,
       "review_required": true
     },
-    "latest_title": "Kremlin Reacts to Alleged Fake Call Transcript Between UK and French Leaders",
-    "latest_summary": "The Kremlin has expressed anger over a purported transcript of a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron, which both the UK and France have dismissed as fake. This incident occurred amid discussions among Ukraine's allies in Paris, with officials labeling the transcript a Russian 'smoke screen.'",
+    "latest_title": "Saudi Airstrikes Reportedly Damage Hospital and Injure Workers in Yemen",
+    "latest_summary": "On December 8 and 9, 2026, reported Saudi airstrikes caused damage to a hospital in Sanaa, the capital controlled by the Houthi movement. Additionally, 31 workers were wounded at a gas facility in the Red Sea port of Ras Isa during these strikes.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -2901,30 +2967,30 @@
       "display_title": "Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse Timeline",
       "milestone_development_ids": [
         "story_b77a481c5a1a5ef9",
-        "story_ae8cefb920450cfe",
+        "story_4aa2188a44af6b1d",
         "story_4f5c295a6fee8e73",
-        "story_5ea5b4a8d11dd54f"
+        "story_f0329c7ea12d6f1e"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-04",
-      "development_count": 38,
-      "coverage_packet_count": 38,
-      "date_count": 33,
-      "source_count": 102,
+      "summary_updated_at": "2026-12-10",
+      "development_count": 39,
+      "coverage_packet_count": 39,
+      "date_count": 34,
+      "source_count": 104,
       "independent_source_count": 30,
       "first_date": "2026-07-25",
-      "latest_date": "2026-12-04",
-      "latest_update_title": "Kremlin Reacts to Alleged Fake Call Transcript Between UK and French Leaders",
+      "latest_date": "2026-12-10",
+      "latest_update_title": "Saudi Airstrikes Reportedly Damage Hospital and Injure Workers in Yemen",
       "coverage_score": 1.0,
-      "recency_score": 0.636,
-      "rank_score": 0.789,
-      "context_summary": "Muninn first tracked this thread on 2026-07-25: Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse. The latest development is Kremlin Reacts to Alleged Fake Call Transcript Between UK and French Leaders.",
-      "cta_label": "Explore 38 developments"
+      "recency_score": 1.0,
+      "rank_score": 1.0,
+      "context_summary": "Muninn first tracked this thread on 2026-07-25: Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse. The latest development is Saudi Airstrikes Reportedly Damage Hospital and Injure Workers in Yemen.",
+      "cta_label": "Explore 39 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "A Ukrainian drone strike ignited a significant fire at a Wildberries warehouse near Saint Petersburg on July 24. A later development was Houthis Expand Control in Yemen, Displacing Thousands Amid Ongoing Conflict. Most recently, the Kremlin has expressed anger over a purported transcript of a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron, which both the UK and France have dismissed as fake.",
+      "summary": "A Ukrainian drone strike ignited a significant fire at a Wildberries warehouse near Saint Petersburg on July 24. A later development was Houthis Expand Control in Yemen, Displacing Thousands Amid Ongoing Conflict. Most recently, on December 8 and 9, 2026, reported Saudi airstrikes caused damage to a hospital in Sanaa, the capital controlled by the Houthi movement.",
       "key_developments": [
         {
           "development_id": "story_b77a481c5a1a5ef9",
@@ -2932,9 +2998,9 @@
           "title": "Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse"
         },
         {
-          "development_id": "story_ae8cefb920450cfe",
-          "date": "2026-08-15",
-          "title": "Civilian Casualties in Ukraine Reach Highest Monthly Level Since 2022"
+          "development_id": "story_4aa2188a44af6b1d",
+          "date": "2026-08-16",
+          "title": "Ukraine Conducts Major Drone Attack on Moscow Amid Ongoing Conflict"
         },
         {
           "development_id": "story_4f5c295a6fee8e73",
@@ -2942,9 +3008,9 @@
           "title": "Russian Strike on Kramatorsk Buses Results in Significant Civilian Casualties"
         },
         {
-          "development_id": "story_5ea5b4a8d11dd54f",
-          "date": "2026-12-04",
-          "title": "Kremlin Reacts to Alleged Fake Call Transcript Between UK and French Leaders"
+          "development_id": "story_f0329c7ea12d6f1e",
+          "date": "2026-12-10",
+          "title": "Saudi Airstrikes Reportedly Damage Hospital and Injure Workers in Yemen"
         }
       ],
       "sources": [
@@ -3559,9 +3625,21 @@
           "source": "DW",
           "link": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-all-1573-rdf",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes",
+          "source": "Euronews",
+          "link": "https://www.euronews.com/video/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes",
+          "source": "Africanews",
+          "link": "http://www.africanews.com/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes",
+          "source_bias": "center"
         }
       ],
-      "updated_at": "2026-12-04",
+      "updated_at": "2026-12-10",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
@@ -3955,6 +4033,7 @@
       "contributed",
       "contributing",
       "control",
+      "controlled",
       "conversation",
       "crater",
       "crimea",
@@ -3970,6 +4049,7 @@
       "deals",
       "death",
       "debri",
+      "december",
       "decision",
       "decision-making",
       "deep",
@@ -4059,6 +4139,7 @@
       "frontline",
       "full-scale",
       "gains",
+      "gas",
       "global",
       "goods",
       "government-allied",
@@ -4168,6 +4249,7 @@
       "monthly",
       "moscow",
       "move",
+      "movement",
       "multi-nation",
       "multiple",
       "musk",
@@ -4280,6 +4362,7 @@
       "russian-occupied",
       "safety",
       "saint",
+      "sanaa",
       "satellite",
       "saudi",
       "saudi-backed",
@@ -4425,6 +4508,7 @@
     "entities": [
       "additionally_yemeni",
       "airstrike_concern",
+      "airstrike_reportedly",
       "al-zindani",
       "alleged",
       "alleged_fake",
@@ -4453,6 +4537,7 @@
       "concurrently_ukraine",
       "confirm_civilian",
       "control_near",
+      "damage_hospital",
       "deadly_ukraine",
       "deals_recent",
       "displace_thousand",
@@ -4492,6 +4577,7 @@
       "hunger_affect",
       "including_civilian",
       "injure_dozen",
+      "injure_worker",
       "iran-backed_houthi",
       "iran-backed_houthis.",
       "island_strengthening",
@@ -4543,6 +4629,7 @@
       "remove_commander",
       "renewed_fighting",
       "renewed_violence",
+      "reportedly_damage",
       "right_monitoring",
       "right_office",
       "russia",
@@ -4557,6 +4644,7 @@
       "russian._authoritie",
       "saint",
       "saint_petersburg",
+      "sanaa",
       "saudi",
       "saudi_airstrike",
       "saudi_arabia",
@@ -4624,7 +4712,7 @@
       "zelensky_visit",
       "zelenskyy_visit"
     ],
-    "search_text": "000 125 153 200 201 2022 2025 2026 243 340 400 437 610 9-year-old account accounted acknowledged across action additional additionally additionally_yemeni aden admission admit advance aerial affect affected ahead aid aimed aims airport airstrike airstrike_concern al-zindani alarming alleged alleged_fake allie allow allowing along also although amidst among andy andy_burnham anger annexed appear approximately april arabia arabia_remove arbitrary archipelago area areas around arrival assault assess assistant atacm attack attribute attributing august authoritie bab beginning behind belgorod berezivka blaze bodycam bolster bombing bombs both bridge bridge_linking broader brokered burnham buses buses_result call call_transcript calls campaign camps canada capabilitie capital capture capture_strategic captured capturing casualtie casualtie_rise cause caused ceasefire ceasefire_collapse ceasefire_established ceasefire_initiated center chief child children civil civilian civilian_casualtie civilian_clashe civilian_still claim claim_lives claimed clashe coalition coast coincided collaboration collapse commander commenced comply concern concern_ukraine concluded concurrently concurrently_russia concurrently_ukraine condemned condolence conduct confirm confirm_civilian confirmed confirming conflict conflicting connect consecutive continue contributed contributing control control_near conversation crater crimea crisi critical crucial custody damage data deadliest deadly deadly_ukraine deal deals deals_recent death debri decision decision-making deep defend defense delivery demanded deploying deprived described despite detained detention devastating development dhubab died discovered discussion dismissed displace displace_thousand displaced displacement displacement_crisi displacing displacing_thousand disrupted disruption distribution district djibouti djibouti. donald donald_tusk down downed dozen driver drone early eastern eastern_poland effort el-mandeb elon elon_musk emerged emergency emmanuel emmanuel_macron enable energy engage enhance enhancing escalating escalating_ground escalation escaping established evacuate evacuated executed expand expand_control experiencing explosion expressed face faces facilitated facilitie facility factory fake fake_call familie fatalitie fatalitie_russia fearing fell field fighting finalized fire fired fires first first_lady five fled fleeing follow food food_programme footage force force_regain four france france_leader frontline full-scale gains global goods government-allied ground ground_fighting gulf hanish held highest highest_civilian highest_monthly highlight highlighted highlighting hospital household houthi houthi_advance houthi_capture houthi_custody houthi_expand houthi_seize however human human_right humanitarian humanitarian_crisi hundred hunger hunger_affect hysterical ignited igniting ill-treatment impact impacting imposed incident included including including_civilian increase increasing indicate indicating indiscriminate individual industrial infrastructure initiated injure injure_dozen injured injurie inside intense intensifie intensified international internet interruption invasion investigation involved involving iran-backed iran-backed_houthi iran-backed_houthis. island island_strengthening july july. just kadha kerch kerch_bridge killed killing kills kilometer komyshuvakha korean korean_missile kramatorsk kramatorsk_buses kremlin kremlin_react kyiv kyiv_result labeling lady lady_melania large largest launche launched leader leading least leave level level_since liberty link linking linking_crimea lives local localized located location logistic long-range loyal macron makeshift many many_missing maritime market marks melania melania_trump. member military military_deals missile missile_downed missing mission mission._drone mokha moment monitor monitoring monitoring_mission. month monthly monthly_level moscow move multi-nation multiple musk musk_admit nation nature near near_bab near_kyiv nearby nearly needs night nine nizhnekamsk nizhnekamsk_russia non-combatant normal north north_korean noted november number numerou occur occurred odesa odesa_region offensive office oil oleshky oleshky_ukraine ongoing onset operation oryol other overcrowded overnight panic paris part parts passenger passenger_train passing past pattern payment peace pentagon perim perim_island petersburg petersburg_warehouse planned plant pm poland poland_polish polish polish_prime port portion poses position possible possible_russia power prime produced programme prompting provided province public pulkovo pulkovo_airport purchase purported pyongyang question racist raid raids railway raised raising ras_isa reach reach_highest reached react reason rebel recaptured recent recently reclaim red red_sea red_sea. refinery refinery_claim regain regain_control regarding region region_result relied remove remove_commander renewed renewed_fighting renewed_violence reported reportedly resident resource response responsible restoration restriction result resulted resulting resurgence retaking revealed review right right_monitoring right_office rise route russia russia._kremlin russia_airstrike russia_bombing russia_claim russia_missile russia_shahed russia_ukraine russian-occupied russian._authoritie safety saint saint_petersburg satellite saudi saudi-backed saudi-led saudi_airstrike saudi_arabia scene screen sea._displacement sea_shipping searching second securing seen seize seize_strategic seized separate serbia serbia_russia seriously service service_restoration setback seven several severe severe_hunger severely shahed shaya shelter shipping shipping_yemen shooting shortly shot side significant significant_civilian since since_may site sites situation smoke some southern specific speed speed_restriction spread staff staff_member starlink starlink_speed stated stating still still_detained strait strait_force strategic strategic_perim strategic_port strengthening strengthening_control strike struck structure substantial such suffering supplie support supported surge surged surrounding survivor suspended system taiz taiz_province taneco target targeted tatarstan teams temporary tens tension territorial territory terrorist than there these they thick those thousand threat threatening three through time torture tour toward town train transcript transport trend truce trump turkey tusk uk ukraine ukraine. ukraine_aid ukraine_conduct ukraine_drone ukraine_elon ukraine_infrastructure ukraine_launche ukraine_odesa ukraine_reach ukraine_result ukraine_since ukraine_zaporizhzhia un united united_nation unprecedented upon us used variou vatican vatican. vatican._ceasefire vicinity victim village violence visit visit_canada visiting vital volodymyr volodymyr_zelensky volodymyr_zelenskyy war warehouse warns warranted waterway wave ways weeks western what which while wildberrie winter withdraw withdrawal woman worker worsening wounded year years yemen yemen_displace yemen_displacing yemen_houthi yemen_result yemen_saudi yemen_saudi-backed yemen_taiz yemen_tens yemen_threatening yemeni yemeni_prime zaporizhzhia zaporizhzhia_ukraine zelensky zelensky_visit zelenskyy zelenskyy_visit"
+    "search_text": "000 125 153 200 201 2022 2025 2026 243 340 400 437 610 9-year-old account accounted acknowledged across action additional additionally additionally_yemeni aden admission admit advance aerial affect affected ahead aid aimed aims airport airstrike airstrike_concern airstrike_reportedly al-zindani alarming alleged alleged_fake allie allow allowing along also although amidst among andy andy_burnham anger annexed appear approximately april arabia arabia_remove arbitrary archipelago area areas around arrival assault assess assistant atacm attack attribute attributing august authoritie bab beginning behind belgorod berezivka blaze bodycam bolster bombing bombs both bridge bridge_linking broader brokered burnham buses buses_result call call_transcript calls campaign camps canada capabilitie capital capture capture_strategic captured capturing casualtie casualtie_rise cause caused ceasefire ceasefire_collapse ceasefire_established ceasefire_initiated center chief child children civil civilian civilian_casualtie civilian_clashe civilian_still claim claim_lives claimed clashe coalition coast coincided collaboration collapse commander commenced comply concern concern_ukraine concluded concurrently concurrently_russia concurrently_ukraine condemned condolence conduct confirm confirm_civilian confirmed confirming conflict conflicting connect consecutive continue contributed contributing control control_near controlled conversation crater crimea crisi critical crucial custody damage damage_hospital data deadliest deadly deadly_ukraine deal deals deals_recent death debri december decision decision-making deep defend defense delivery demanded deploying deprived described despite detained detention devastating development dhubab died discovered discussion dismissed displace displace_thousand displaced displacement displacement_crisi displacing displacing_thousand disrupted disruption distribution district djibouti djibouti. donald donald_tusk down downed dozen driver drone early eastern eastern_poland effort el-mandeb elon elon_musk emerged emergency emmanuel emmanuel_macron enable energy engage enhance enhancing escalating escalating_ground escalation escaping established evacuate evacuated executed expand expand_control experiencing explosion expressed face faces facilitated facilitie facility factory fake fake_call familie fatalitie fatalitie_russia fearing fell field fighting finalized fire fired fires first first_lady five fled fleeing follow food food_programme footage force force_regain four france france_leader frontline full-scale gains gas global goods government-allied ground ground_fighting gulf hanish held highest highest_civilian highest_monthly highlight highlighted highlighting hospital household houthi houthi_advance houthi_capture houthi_custody houthi_expand houthi_seize however human human_right humanitarian humanitarian_crisi hundred hunger hunger_affect hysterical ignited igniting ill-treatment impact impacting imposed incident included including including_civilian increase increasing indicate indicating indiscriminate individual industrial infrastructure initiated injure injure_dozen injure_worker injured injurie inside intense intensifie intensified international internet interruption invasion investigation involved involving iran-backed iran-backed_houthi iran-backed_houthis. island island_strengthening july july. just kadha kerch kerch_bridge killed killing kills kilometer komyshuvakha korean korean_missile kramatorsk kramatorsk_buses kremlin kremlin_react kyiv kyiv_result labeling lady lady_melania large largest launche launched leader leading least leave level level_since liberty link linking linking_crimea lives local localized located location logistic long-range loyal macron makeshift many many_missing maritime market marks melania melania_trump. member military military_deals missile missile_downed missing mission mission._drone mokha moment monitor monitoring monitoring_mission. month monthly monthly_level moscow move movement multi-nation multiple musk musk_admit nation nature near near_bab near_kyiv nearby nearly needs night nine nizhnekamsk nizhnekamsk_russia non-combatant normal north north_korean noted november number numerou occur occurred odesa odesa_region offensive office oil oleshky oleshky_ukraine ongoing onset operation oryol other overcrowded overnight panic paris part parts passenger passenger_train passing past pattern payment peace pentagon perim perim_island petersburg petersburg_warehouse planned plant pm poland poland_polish polish polish_prime port portion poses position possible possible_russia power prime produced programme prompting provided province public pulkovo pulkovo_airport purchase purported pyongyang question racist raid raids railway raised raising ras_isa reach reach_highest reached react reason rebel recaptured recent recently reclaim red red_sea red_sea. refinery refinery_claim regain regain_control regarding region region_result relied remove remove_commander renewed renewed_fighting renewed_violence reported reportedly reportedly_damage resident resource response responsible restoration restriction result resulted resulting resurgence retaking revealed review right right_monitoring right_office rise route russia russia._kremlin russia_airstrike russia_bombing russia_claim russia_missile russia_shahed russia_ukraine russian-occupied russian._authoritie safety saint saint_petersburg sanaa satellite saudi saudi-backed saudi-led saudi_airstrike saudi_arabia scene screen sea._displacement sea_shipping searching second securing seen seize seize_strategic seized separate serbia serbia_russia seriously service service_restoration setback seven several severe severe_hunger severely shahed shaya shelter shipping shipping_yemen shooting shortly shot side significant significant_civilian since since_may site sites situation smoke some southern specific speed speed_restriction spread staff staff_member starlink starlink_speed stated stating still still_detained strait strait_force strategic strategic_perim strategic_port strengthening strengthening_control strike struck structure substantial such suffering supplie support supported surge surged surrounding survivor suspended system taiz taiz_province taneco target targeted tatarstan teams temporary tens tension territorial territory terrorist than there these they thick those thousand threat threatening three through time torture tour toward town train transcript transport trend truce trump turkey tusk uk ukraine ukraine. ukraine_aid ukraine_conduct ukraine_drone ukraine_elon ukraine_infrastructure ukraine_launche ukraine_odesa ukraine_reach ukraine_result ukraine_since ukraine_zaporizhzhia un united united_nation unprecedented upon us used variou vatican vatican. vatican._ceasefire vicinity victim village violence visit visit_canada visiting vital volodymyr volodymyr_zelensky volodymyr_zelenskyy war warehouse warns warranted waterway wave ways weeks western what which while wildberrie winter withdraw withdrawal woman worker worsening wounded year years yemen yemen_displace yemen_displacing yemen_houthi yemen_result yemen_saudi yemen_saudi-backed yemen_taiz yemen_tens yemen_threatening yemeni yemeni_prime zaporizhzhia zaporizhzhia_ukraine zelensky zelensky_visit zelenskyy zelenskyy_visit"
   },
   "related_events": [
     {
@@ -4635,7 +4723,7 @@
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-08",
+      "last_seen_at": "2026-12-10",
       "development_count": 150,
       "latest_title": "US Military Confirms Friendly Fire Incident Downed Fighter Jet Near Hormuz",
       "topic_label": "Iran War",
@@ -4664,14 +4752,14 @@
     {
       "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
       "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is UN Reports Possible War Crimes by Israel and Hezbollah in Lebanon Conflict.",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is Rubio Criticizes Zelenskyy's Remarks as Ungrateful.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-09-11",
-      "last_seen_at": "2026-12-02",
-      "development_count": 40,
-      "latest_title": "UN Reports Possible War Crimes by Israel and Hezbollah in Lebanon Conflict",
+      "last_seen_at": "2026-12-10",
+      "development_count": 41,
+      "latest_title": "Rubio Criticizes Zelenskyy's Remarks as Ungrateful",
       "topic_label": "9/11 Victim Compensation",
       "hero_image": {
         "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
