@@ -15,7 +15,7 @@
     "summary": "A Ukrainian drone strike ignited a significant fire at a Wildberries warehouse near Saint Petersburg on July 24. The blaze produced thick smoke that spread across the city and led to temporary disruptions at Pulkovo Airport, as reported by Russian authorities.",
     "status": "active",
     "first_seen_at": "2026-07-25",
-    "last_seen_at": "2026-12-10",
+    "last_seen_at": "2026-12-12",
     "timeline": [
       {
         "development_id": "story_b77a481c5a1a5ef9",
@@ -2949,15 +2949,91 @@
         "first_seen_at": "2026-12-10",
         "last_seen_at": "2026-12-10",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_58ea5da09ab50d95",
+        "daily_story_id": "story_58ea5da09ab50d95",
+        "date": "2026-12-12",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Russian Strikes in Odesa and Dnipro Result in Casualties and Damage",
+        "summary": "Russian strikes on the Ukrainian cities of Odesa and Dnipro on December 10 and 11, 2026, resulted in the deaths of two individuals and injuries to ten others. The attacks caused extensive damage to residential buildings and businesses, prompting firefighters to respond to multiple blazes.",
+        "topic_label": "Ukraine Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "Two people killed",
+          "Ten people injured",
+          "Strikes occurred on December 10 and 11, 2026",
+          "Extensive damage to buildings and businesses"
+        ],
+        "source_count": 2,
+        "sources": [
+          "Africanews",
+          "Euronews"
+        ],
+        "source_urls": [
+          "http://www.africanews.com/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro",
+          "https://www.euronews.com/video/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro"
+        ],
+        "source_details": [
+          {
+            "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
+            "source": "Africanews",
+            "link": "http://www.africanews.com/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro",
+            "source_bias": "center"
+          },
+          {
+            "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
+            "source": "Euronews",
+            "link": "https://www.euronews.com/video/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "strike"
+          ],
+          "shared_incident_anchors": [
+            "damage"
+          ],
+          "shared_incident_numbers": [
+            "2026"
+          ],
+          "shared_tokens": [
+            "2026",
+            "caused",
+            "conflict",
+            "damage",
+            "december",
+            "injured",
+            "strike"
+          ],
+          "shared_entities": [
+            "damage"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_f0329c7ea12d6f1e",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-12",
+        "last_seen_at": "2026-12-12",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 39,
+      "public_development_count": 40,
       "questionable_development_count": 2,
       "review_required": true
     },
-    "latest_title": "Saudi Airstrikes Reportedly Damage Hospital and Injure Workers in Yemen",
-    "latest_summary": "On December 8 and 9, 2026, reported Saudi airstrikes caused damage to a hospital in Sanaa, the capital controlled by the Houthi movement. Additionally, 31 workers were wounded at a gas facility in the Red Sea port of Ras Isa during these strikes.",
+    "latest_title": "Russian Strikes in Odesa and Dnipro Result in Casualties and Damage",
+    "latest_summary": "Russian strikes on the Ukrainian cities of Odesa and Dnipro on December 10 and 11, 2026, resulted in the deaths of two individuals and injuries to ten others. The attacks caused extensive damage to residential buildings and businesses, prompting firefighters to respond to multiple blazes.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -2968,29 +3044,29 @@
       "milestone_development_ids": [
         "story_b77a481c5a1a5ef9",
         "story_4aa2188a44af6b1d",
-        "story_4f5c295a6fee8e73",
-        "story_f0329c7ea12d6f1e"
+        "story_872df8c84c385443",
+        "story_58ea5da09ab50d95"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-10",
-      "development_count": 39,
-      "coverage_packet_count": 39,
-      "date_count": 34,
-      "source_count": 104,
+      "summary_updated_at": "2026-12-12",
+      "development_count": 40,
+      "coverage_packet_count": 40,
+      "date_count": 35,
+      "source_count": 106,
       "independent_source_count": 30,
       "first_date": "2026-07-25",
-      "latest_date": "2026-12-10",
-      "latest_update_title": "Saudi Airstrikes Reportedly Damage Hospital and Injure Workers in Yemen",
+      "latest_date": "2026-12-12",
+      "latest_update_title": "Russian Strikes in Odesa and Dnipro Result in Casualties and Damage",
       "coverage_score": 1.0,
-      "recency_score": 0.875,
-      "rank_score": 0.927,
-      "context_summary": "Muninn first tracked this thread on 2026-07-25: Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse. The latest development is Saudi Airstrikes Reportedly Damage Hospital and Injure Workers in Yemen.",
-      "cta_label": "Explore 39 developments"
+      "recency_score": 1.0,
+      "rank_score": 1.0,
+      "context_summary": "Muninn first tracked this thread on 2026-07-25: Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse. The latest development is Russian Strikes in Odesa and Dnipro Result in Casualties and Damage.",
+      "cta_label": "Explore 40 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "A Ukrainian drone strike ignited a significant fire at a Wildberries warehouse near Saint Petersburg on July 24. A later development was Houthis Expand Control in Yemen, Displacing Thousands Amid Ongoing Conflict. Most recently, on December 8 and 9, 2026, reported Saudi airstrikes caused damage to a hospital in Sanaa, the capital controlled by the Houthi movement.",
+      "summary": "A Ukrainian drone strike ignited a significant fire at a Wildberries warehouse near Saint Petersburg on July 24. A later development was Renewed Violence in Yemen Displaces Thousands Amid Ceasefire Collapse. Most recently, russian strikes on the Ukrainian cities of Odesa and Dnipro on December 10 and 11, 2026, resulted in the deaths of two individuals and injuries to ten others.",
       "key_developments": [
         {
           "development_id": "story_b77a481c5a1a5ef9",
@@ -3003,14 +3079,14 @@
           "title": "Ukraine Conducts Major Drone Attack on Moscow Amid Ongoing Conflict"
         },
         {
-          "development_id": "story_4f5c295a6fee8e73",
-          "date": "2026-10-08",
-          "title": "Russian Strike on Kramatorsk Buses Results in Significant Civilian Casualties"
+          "development_id": "story_872df8c84c385443",
+          "date": "2026-10-24",
+          "title": "Three people were killed and five others seriously wounded in a reported Ukrainian attack on a factory in Russia’s Oryol region, according t"
         },
         {
-          "development_id": "story_f0329c7ea12d6f1e",
-          "date": "2026-12-10",
-          "title": "Saudi Airstrikes Reportedly Damage Hospital and Injure Workers in Yemen"
+          "development_id": "story_58ea5da09ab50d95",
+          "date": "2026-12-12",
+          "title": "Russian Strikes in Odesa and Dnipro Result in Casualties and Damage"
         }
       ],
       "sources": [
@@ -3637,13 +3713,50 @@
           "source": "Africanews",
           "link": "http://www.africanews.com/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes",
           "source_bias": "center"
+        },
+        {
+          "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
+          "source": "Africanews",
+          "link": "http://www.africanews.com/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro",
+          "source_bias": "center"
+        },
+        {
+          "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
+          "source": "Euronews",
+          "link": "https://www.euronews.com/video/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-10",
+      "updated_at": "2026-12-12",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
     "related_events": [
+      {
+        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+        "relationship": "related_topic",
+        "confidence": 0.95,
+        "shared_entities": [
+          "human_right",
+          "iran-backed_houthi",
+          "july.",
+          "red_sea.",
+          "russia",
+          "saudi",
+          "saudi_arabia",
+          "uk",
+          "ukraine",
+          "un",
+          "united_nation",
+          "us",
+          "volodymyr_zelensky",
+          "volodymyr_zelenskyy",
+          "yemen",
+          "yemen_houthi",
+          "zaporizhzhia"
+        ]
+      },
       {
         "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
         "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
@@ -3653,6 +3766,7 @@
           "bab",
           "canada",
           "capture_strategic",
+          "casualtie",
           "casualtie_rise",
           "civilian_casualtie",
           "concurrently_russia",
@@ -3700,39 +3814,15 @@
           "yemen_houthi",
           "yemen_result",
           "zaporizhzhia",
+          "zaporizhzhia_ukraine",
           "zelenskyy_visit"
-        ]
-      },
-      {
-        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
-        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-        "relationship": "related_topic",
-        "confidence": 0.95,
-        "shared_entities": [
-          "human_right",
-          "iran-backed_houthi",
-          "july.",
-          "red_sea.",
-          "russia",
-          "saudi",
-          "saudi_arabia",
-          "uk",
-          "ukraine",
-          "un",
-          "united_nation",
-          "us",
-          "volodymyr_zelensky",
-          "volodymyr_zelenskyy",
-          "yemen",
-          "yemen_houthi",
-          "zaporizhzhia"
         ]
       },
       {
         "event_id": "event_zelenskyy-seeks-path-to-putin-meeting-throug_20d54ccd54",
         "title": "Zelenskyy Seeks Path to Putin Meeting Through Abu Dhabi Talks",
         "relationship": "related_topic",
-        "confidence": 0.869,
+        "confidence": 0.87,
         "shared_entities": [
           "donald_tusk",
           "russia",
@@ -3780,11 +3870,11 @@
       "available": true,
       "title": "About Russia-Ukraine War",
       "subject": "Russia-Ukraine War",
-      "summary": "The Russia-Ukraine War is the ongoing armed conflict between Russia and Ukraine, rooted in Russia’s 2014 seizure of Crimea and fighting in eastern Ukraine, and greatly expanded by Russia’s full-scale invasion on February 24, 2022. It includes ground combat, long-range missile and drone attacks, occupation-related abuses, and diplomatic efforts, with effects extending beyond the immediate front lines.",
+      "summary": "The Russia-Ukraine War is the ongoing armed conflict between Russia and Ukraine, whose large-scale phase began when Russian forces launched a full-scale attack on Ukraine on February 24, 2022. It grew out of an earlier conflict that began in 2014, and has involved ground combat as well as long-range missile and drone attacks, with major humanitarian and legal consequences.",
       "facts": [
         {
-          "label": "Origins and escalation",
-          "value": "Hostilities began in 2014 following Russia’s seizure of Crimea and the outbreak of fighting in parts of eastern Ukraine; Russia launched its full-scale invasion on February 24, 2022.",
+          "label": "Origins and large-scale phase",
+          "value": "The broader conflict dates to 2014; the current large-scale armed attack began on February 24, 2022, when Russian forces launched a full-scale attack on Ukraine.",
           "source_ids": [
             "o1",
             "o2"
@@ -3792,113 +3882,58 @@
         },
         {
           "label": "Parties and geography",
-          "value": "The conflict is principally between the Russian Federation and Ukraine. Although the main fighting has been in and over Ukraine, the war also involves cross-border attacks and security consequences in neighboring states and inside Russia.",
+          "value": "The war principally involves the Russian Federation and Ukraine. Although fighting is centered on Ukrainian territory, the conflict has also produced cross-border attacks and security effects beyond the frontline.",
           "source_ids": [
-            "o3",
-            "o4"
+            "o2"
           ]
         },
         {
-          "label": "International legal position",
-          "value": "United Nations General Assembly resolutions reaffirm Ukraine’s sovereignty, independence and territorial integrity within its internationally recognized borders, and call for Russian forces to withdraw from Ukrainian territory.",
-          "source_ids": [
-            "o5",
-            "o6"
-          ]
+          "label": "International legal proceedings",
+          "value": "The International Criminal Court opened its Ukraine investigation on March 2, 2022. Its situation-wide jurisdiction covers alleged war crimes, crimes against humanity, and genocide committed by any person on Ukrainian territory from November 21, 2013 onward.",
+          "source_ids": []
         },
         {
           "label": "Civilian impact",
-          "value": "UN human-rights monitors have documented extensive civilian deaths and injuries since February 2022, while stressing that verified figures understate the true toll because access and corroboration are limited in some areas.",
+          "value": "The UN Human Rights Monitoring Mission in Ukraine has documented extensive civilian harm and says verified civilian-casualty totals understate the actual toll because verification is difficult in areas affected by hostilities.",
           "source_ids": [
-            "o7",
-            "o8"
-          ]
-        },
-        {
-          "label": "Applicable rules",
-          "value": "As an international armed conflict, hostilities are governed by international humanitarian law, including rules intended to protect civilians and civilian objects and to regulate how parties conduct attacks.",
-          "source_ids": [
-            "o9",
-            "o10"
+            "o3"
           ]
         }
       ],
-      "scope_note": "The selected Muninn timeline focuses on a limited set of late-July to mid-August 2026 security, humanitarian and diplomatic developments, not a comprehensive account of the war’s military operations, casualties or negotiations.",
+      "scope_note": "The selected Muninn timeline follows a limited set of late-July to mid-August 2026 developments, especially reported drone, missile, and cross-border incidents; it does not attempt to provide a complete military, diplomatic, humanitarian, or legal history of the war.",
       "sources": [
         {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://ukraine.un.org/sites/default/files/2023-12/CCA%20Ukraine%202023_final_November%202023.pdf",
+          "title": "Ohchr",
+          "publisher": "Ohchr",
+          "url": "https://ukraine.ohchr.org/en/comment-matilda-bogner-head-un-human-rights-monitoring-mission-ukraine-six-months-russia%E2%80%99s",
           "source_type": "reporting",
           "id": "o1"
         },
         {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://www.un.org/sg/en/content/sg/statements/2026-02-23/statement-the-secretary-general-the-occasion-of-the-fourth-anniversary-of-the-russian-federations-full-scale-invasion-of-ukraine",
+          "title": "Ohchr",
+          "publisher": "Ohchr",
+          "url": "https://ukraine.ohchr.org/en/two-year-update-protection-civilians-impact-hostilities-civilians-24-february-2022-EN",
           "source_type": "reporting",
           "id": "o2"
         },
         {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://ukraine.un.org/en/173380-ukraine-humanitarian-impact-situation-report-no-1-500-pm-26-february-2022",
-          "source_type": "reporting",
+          "title": "Icc Cpi",
+          "publisher": "Icc Cpi",
+          "url": "https://www.icc-cpi.int/situations/ukraine",
+          "source_type": "primary",
           "id": "o3"
         },
         {
           "title": "Ohchr",
           "publisher": "Ohchr",
-          "url": "https://www.ohchr.org/sites/default/files/documents/press/hrmmu-civilian-casualties-24feb2022-15feb2023-en.pdf",
+          "url": "https://ukraine.ohchr.org/en/Grim-milestone-of-1000-days-since-Russia-launched-full-scale-armed-attack",
           "source_type": "reporting",
           "id": "o4"
-        },
-        {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://mandates.un.org/mandate/A/RES/ES-11/4?agenda_item=Letter+dated+28+February+2014+from+the+Permanent+Representative+of+Ukraine+to+the+United+Nations+addressed+to+the+President+of+the+Security+Council+%28S%2F2014%2F136%29.",
-          "source_type": "reporting",
-          "id": "o5"
-        },
-        {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://digitallibrary.un.org/record/767883?In=%5B%27%5B%22%5B%5C%27es%5C%27%5D%22%5D%27%5D&ln=en",
-          "source_type": "reporting",
-          "id": "o6"
-        },
-        {
-          "title": "Ohchr",
-          "publisher": "Ohchr",
-          "url": "https://www.ohchr.org/sites/default/files/2024-02/two-year-update-protection-civilians-impact-hostilities-civilians-24.pdf",
-          "source_type": "reporting",
-          "id": "o7"
-        },
-        {
-          "title": "Ohchr",
-          "publisher": "Ohchr",
-          "url": "https://ukraine.ohchr.org/en/un-human-rights-reports-dire-human-rights-situation-seven-months-after-start-russian-UA",
-          "source_type": "reporting",
-          "id": "o8"
-        },
-        {
-          "title": "Icrc",
-          "publisher": "Icrc",
-          "url": "https://www.icrc.org/en/article/faq-international-armed-conflict",
-          "source_type": "reporting",
-          "id": "o9"
-        },
-        {
-          "title": "Ohchr",
-          "publisher": "Ohchr",
-          "url": "https://www.ohchr.org/sites/default/files/documents/countries/ua/2022-06-29/2022-06-UkraineArmedAttack-EN.pdf",
-          "source_type": "reporting",
-          "id": "o10"
         }
       ],
-      "publisher_count": 3,
-      "generated_at": "2026-11-17T21:33:40.393177+00:00",
-      "expires_at": "2026-11-24T21:33:40.393177+00:00",
+      "publisher_count": 2,
+      "generated_at": "2026-12-12T06:25:52.094474+00:00",
+      "expires_at": "2026-12-19T06:25:52.094474+00:00",
       "model": "gpt-5.6-terra",
       "provenance": "openai_web_search_source_grounded_event_overview_v1"
     },
@@ -3983,8 +4018,10 @@
       "bridge",
       "broader",
       "brokered",
+      "building",
       "burnham",
       "buses",
+      "businesse",
       "call",
       "calls",
       "campaign",
@@ -4003,6 +4040,7 @@
       "chief",
       "child",
       "children",
+      "citie",
       "civil",
       "civilian",
       "claim",
@@ -4079,6 +4117,7 @@
       "distribution",
       "district",
       "djibouti",
+      "dnipro",
       "donald",
       "down",
       "downed",
@@ -4109,6 +4148,7 @@
       "experiencing",
       "explosion",
       "expressed",
+      "extensive",
       "face",
       "faces",
       "facilitated",
@@ -4125,6 +4165,7 @@
       "finalized",
       "fire",
       "fired",
+      "firefighter",
       "fires",
       "first",
       "five",
@@ -4343,7 +4384,9 @@
       "reported",
       "reportedly",
       "resident",
+      "residential",
       "resource",
+      "respond",
       "response",
       "responsible",
       "restoration",
@@ -4524,6 +4567,7 @@
       "call_transcript",
       "canada",
       "capture_strategic",
+      "casualtie",
       "casualtie_rise",
       "ceasefire_collapse",
       "ceasefire_established",
@@ -4538,6 +4582,7 @@
       "confirm_civilian",
       "control_near",
       "damage_hospital",
+      "damage_russia",
       "deadly_ukraine",
       "deals_recent",
       "displace_thousand",
@@ -4545,6 +4590,7 @@
       "displacing_thousand",
       "djibouti",
       "djibouti.",
+      "dnipro_result",
       "donald_tusk",
       "eastern",
       "eastern_poland",
@@ -4712,43 +4758,9 @@
       "zelensky_visit",
       "zelenskyy_visit"
     ],
-    "search_text": "000 125 153 200 201 2022 2025 2026 243 340 400 437 610 9-year-old account accounted acknowledged across action additional additionally additionally_yemeni aden admission admit advance aerial affect affected ahead aid aimed aims airport airstrike airstrike_concern airstrike_reportedly al-zindani alarming alleged alleged_fake allie allow allowing along also although amidst among andy andy_burnham anger annexed appear approximately april arabia arabia_remove arbitrary archipelago area areas around arrival assault assess assistant atacm attack attribute attributing august authoritie bab beginning behind belgorod berezivka blaze bodycam bolster bombing bombs both bridge bridge_linking broader brokered burnham buses buses_result call call_transcript calls campaign camps canada capabilitie capital capture capture_strategic captured capturing casualtie casualtie_rise cause caused ceasefire ceasefire_collapse ceasefire_established ceasefire_initiated center chief child children civil civilian civilian_casualtie civilian_clashe civilian_still claim claim_lives claimed clashe coalition coast coincided collaboration collapse commander commenced comply concern concern_ukraine concluded concurrently concurrently_russia concurrently_ukraine condemned condolence conduct confirm confirm_civilian confirmed confirming conflict conflicting connect consecutive continue contributed contributing control control_near controlled conversation crater crimea crisi critical crucial custody damage damage_hospital data deadliest deadly deadly_ukraine deal deals deals_recent death debri december decision decision-making deep defend defense delivery demanded deploying deprived described despite detained detention devastating development dhubab died discovered discussion dismissed displace displace_thousand displaced displacement displacement_crisi displacing displacing_thousand disrupted disruption distribution district djibouti djibouti. donald donald_tusk down downed dozen driver drone early eastern eastern_poland effort el-mandeb elon elon_musk emerged emergency emmanuel emmanuel_macron enable energy engage enhance enhancing escalating escalating_ground escalation escaping established evacuate evacuated executed expand expand_control experiencing explosion expressed face faces facilitated facilitie facility factory fake fake_call familie fatalitie fatalitie_russia fearing fell field fighting finalized fire fired fires first first_lady five fled fleeing follow food food_programme footage force force_regain four france france_leader frontline full-scale gains gas global goods government-allied ground ground_fighting gulf hanish held highest highest_civilian highest_monthly highlight highlighted highlighting hospital household houthi houthi_advance houthi_capture houthi_custody houthi_expand houthi_seize however human human_right humanitarian humanitarian_crisi hundred hunger hunger_affect hysterical ignited igniting ill-treatment impact impacting imposed incident included including including_civilian increase increasing indicate indicating indiscriminate individual industrial infrastructure initiated injure injure_dozen injure_worker injured injurie inside intense intensifie intensified international internet interruption invasion investigation involved involving iran-backed iran-backed_houthi iran-backed_houthis. island island_strengthening july july. just kadha kerch kerch_bridge killed killing kills kilometer komyshuvakha korean korean_missile kramatorsk kramatorsk_buses kremlin kremlin_react kyiv kyiv_result labeling lady lady_melania large largest launche launched leader leading least leave level level_since liberty link linking linking_crimea lives local localized located location logistic long-range loyal macron makeshift many many_missing maritime market marks melania melania_trump. member military military_deals missile missile_downed missing mission mission._drone mokha moment monitor monitoring monitoring_mission. month monthly monthly_level moscow move movement multi-nation multiple musk musk_admit nation nature near near_bab near_kyiv nearby nearly needs night nine nizhnekamsk nizhnekamsk_russia non-combatant normal north north_korean noted november number numerou occur occurred odesa odesa_region offensive office oil oleshky oleshky_ukraine ongoing onset operation oryol other overcrowded overnight panic paris part parts passenger passenger_train passing past pattern payment peace pentagon perim perim_island petersburg petersburg_warehouse planned plant pm poland poland_polish polish polish_prime port portion poses position possible possible_russia power prime produced programme prompting provided province public pulkovo pulkovo_airport purchase purported pyongyang question racist raid raids railway raised raising ras_isa reach reach_highest reached react reason rebel recaptured recent recently reclaim red red_sea red_sea. refinery refinery_claim regain regain_control regarding region region_result relied remove remove_commander renewed renewed_fighting renewed_violence reported reportedly reportedly_damage resident resource response responsible restoration restriction result resulted resulting resurgence retaking revealed review right right_monitoring right_office rise route russia russia._kremlin russia_airstrike russia_bombing russia_claim russia_missile russia_shahed russia_ukraine russian-occupied russian._authoritie safety saint saint_petersburg sanaa satellite saudi saudi-backed saudi-led saudi_airstrike saudi_arabia scene screen sea._displacement sea_shipping searching second securing seen seize seize_strategic seized separate serbia serbia_russia seriously service service_restoration setback seven several severe severe_hunger severely shahed shaya shelter shipping shipping_yemen shooting shortly shot side significant significant_civilian since since_may site sites situation smoke some southern specific speed speed_restriction spread staff staff_member starlink starlink_speed stated stating still still_detained strait strait_force strategic strategic_perim strategic_port strengthening strengthening_control strike struck structure substantial such suffering supplie support supported surge surged surrounding survivor suspended system taiz taiz_province taneco target targeted tatarstan teams temporary tens tension territorial territory terrorist than there these they thick those thousand threat threatening three through time torture tour toward town train transcript transport trend truce trump turkey tusk uk ukraine ukraine. ukraine_aid ukraine_conduct ukraine_drone ukraine_elon ukraine_infrastructure ukraine_launche ukraine_odesa ukraine_reach ukraine_result ukraine_since ukraine_zaporizhzhia un united united_nation unprecedented upon us used variou vatican vatican. vatican._ceasefire vicinity victim village violence visit visit_canada visiting vital volodymyr volodymyr_zelensky volodymyr_zelenskyy war warehouse warns warranted waterway wave ways weeks western what which while wildberrie winter withdraw withdrawal woman worker worsening wounded year years yemen yemen_displace yemen_displacing yemen_houthi yemen_result yemen_saudi yemen_saudi-backed yemen_taiz yemen_tens yemen_threatening yemeni yemeni_prime zaporizhzhia zaporizhzhia_ukraine zelensky zelensky_visit zelenskyy zelenskyy_visit"
+    "search_text": "000 125 153 200 201 2022 2025 2026 243 340 400 437 610 9-year-old account accounted acknowledged across action additional additionally additionally_yemeni aden admission admit advance aerial affect affected ahead aid aimed aims airport airstrike airstrike_concern airstrike_reportedly al-zindani alarming alleged alleged_fake allie allow allowing along also although amidst among andy andy_burnham anger annexed appear approximately april arabia arabia_remove arbitrary archipelago area areas around arrival assault assess assistant atacm attack attribute attributing august authoritie bab beginning behind belgorod berezivka blaze bodycam bolster bombing bombs both bridge bridge_linking broader brokered building burnham buses buses_result businesse call call_transcript calls campaign camps canada capabilitie capital capture capture_strategic captured capturing casualtie casualtie_rise cause caused ceasefire ceasefire_collapse ceasefire_established ceasefire_initiated center chief child children citie civil civilian civilian_casualtie civilian_clashe civilian_still claim claim_lives claimed clashe coalition coast coincided collaboration collapse commander commenced comply concern concern_ukraine concluded concurrently concurrently_russia concurrently_ukraine condemned condolence conduct confirm confirm_civilian confirmed confirming conflict conflicting connect consecutive continue contributed contributing control control_near controlled conversation crater crimea crisi critical crucial custody damage damage_hospital damage_russia data deadliest deadly deadly_ukraine deal deals deals_recent death debri december decision decision-making deep defend defense delivery demanded deploying deprived described despite detained detention devastating development dhubab died discovered discussion dismissed displace displace_thousand displaced displacement displacement_crisi displacing displacing_thousand disrupted disruption distribution district djibouti djibouti. dnipro dnipro_result donald donald_tusk down downed dozen driver drone early eastern eastern_poland effort el-mandeb elon elon_musk emerged emergency emmanuel emmanuel_macron enable energy engage enhance enhancing escalating escalating_ground escalation escaping established evacuate evacuated executed expand expand_control experiencing explosion expressed extensive face faces facilitated facilitie facility factory fake fake_call familie fatalitie fatalitie_russia fearing fell field fighting finalized fire fired firefighter fires first first_lady five fled fleeing follow food food_programme footage force force_regain four france france_leader frontline full-scale gains gas global goods government-allied ground ground_fighting gulf hanish held highest highest_civilian highest_monthly highlight highlighted highlighting hospital household houthi houthi_advance houthi_capture houthi_custody houthi_expand houthi_seize however human human_right humanitarian humanitarian_crisi hundred hunger hunger_affect hysterical ignited igniting ill-treatment impact impacting imposed incident included including including_civilian increase increasing indicate indicating indiscriminate individual industrial infrastructure initiated injure injure_dozen injure_worker injured injurie inside intense intensifie intensified international internet interruption invasion investigation involved involving iran-backed iran-backed_houthi iran-backed_houthis. island island_strengthening july july. just kadha kerch kerch_bridge killed killing kills kilometer komyshuvakha korean korean_missile kramatorsk kramatorsk_buses kremlin kremlin_react kyiv kyiv_result labeling lady lady_melania large largest launche launched leader leading least leave level level_since liberty link linking linking_crimea lives local localized located location logistic long-range loyal macron makeshift many many_missing maritime market marks melania melania_trump. member military military_deals missile missile_downed missing mission mission._drone mokha moment monitor monitoring monitoring_mission. month monthly monthly_level moscow move movement multi-nation multiple musk musk_admit nation nature near near_bab near_kyiv nearby nearly needs night nine nizhnekamsk nizhnekamsk_russia non-combatant normal north north_korean noted november number numerou occur occurred odesa odesa_region offensive office oil oleshky oleshky_ukraine ongoing onset operation oryol other overcrowded overnight panic paris part parts passenger passenger_train passing past pattern payment peace pentagon perim perim_island petersburg petersburg_warehouse planned plant pm poland poland_polish polish polish_prime port portion poses position possible possible_russia power prime produced programme prompting provided province public pulkovo pulkovo_airport purchase purported pyongyang question racist raid raids railway raised raising ras_isa reach reach_highest reached react reason rebel recaptured recent recently reclaim red red_sea red_sea. refinery refinery_claim regain regain_control regarding region region_result relied remove remove_commander renewed renewed_fighting renewed_violence reported reportedly reportedly_damage resident residential resource respond response responsible restoration restriction result resulted resulting resurgence retaking revealed review right right_monitoring right_office rise route russia russia._kremlin russia_airstrike russia_bombing russia_claim russia_missile russia_shahed russia_ukraine russian-occupied russian._authoritie safety saint saint_petersburg sanaa satellite saudi saudi-backed saudi-led saudi_airstrike saudi_arabia scene screen sea._displacement sea_shipping searching second securing seen seize seize_strategic seized separate serbia serbia_russia seriously service service_restoration setback seven several severe severe_hunger severely shahed shaya shelter shipping shipping_yemen shooting shortly shot side significant significant_civilian since since_may site sites situation smoke some southern specific speed speed_restriction spread staff staff_member starlink starlink_speed stated stating still still_detained strait strait_force strategic strategic_perim strategic_port strengthening strengthening_control strike struck structure substantial such suffering supplie support supported surge surged surrounding survivor suspended system taiz taiz_province taneco target targeted tatarstan teams temporary tens tension territorial territory terrorist than there these they thick those thousand threat threatening three through time torture tour toward town train transcript transport trend truce trump turkey tusk uk ukraine ukraine. ukraine_aid ukraine_conduct ukraine_drone ukraine_elon ukraine_infrastructure ukraine_launche ukraine_odesa ukraine_reach ukraine_result ukraine_since ukraine_zaporizhzhia un united united_nation unprecedented upon us used variou vatican vatican. vatican._ceasefire vicinity victim village violence visit visit_canada visiting vital volodymyr volodymyr_zelensky volodymyr_zelenskyy war warehouse warns warranted waterway wave ways weeks western what which while wildberrie winter withdraw withdrawal woman worker worsening wounded year years yemen yemen_displace yemen_displacing yemen_houthi yemen_result yemen_saudi yemen_saudi-backed yemen_taiz yemen_tens yemen_threatening yemeni yemeni_prime zaporizhzhia zaporizhzhia_ukraine zelensky zelensky_visit zelenskyy zelenskyy_visit"
   },
   "related_events": [
-    {
-      "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
-      "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Saudi Crown Prince Cancels Attendance at G20 Summit Amid Houthi Attacks.",
-      "activity_status": "active",
-      "stage": "timeline",
-      "stage_label": "Timeline",
-      "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-11",
-      "development_count": 152,
-      "latest_title": "Saudi Crown Prince Cancels Attendance at G20 Summit Amid Houthi Attacks",
-      "topic_label": "Iran War",
-      "hero_image": {
-        "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
-        "source": "Muninn AI illustration",
-        "author": "OpenAI GPT Image 2",
-        "license": "AI-generated content",
-        "image_role": "illustrative",
-        "image_role_label": "AI illustration",
-        "is_ai_generated": true,
-        "generation_model": "gpt-image-2",
-        "generation_quality": "low",
-        "safe_to_crop": true,
-        "allows_crop": true,
-        "focal_x": 0.5,
-        "focal_y": 0.48,
-        "focal_wide_x": 0.5,
-        "focal_wide_y": 0.48,
-        "focal_tall_x": 0.5,
-        "focal_tall_y": 0.48
-      },
-      "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
-    },
     {
       "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
       "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
@@ -4782,6 +4794,40 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
+    },
+    {
+      "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+      "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Strike on Bus in Zaporizhzhia Results in 20 Fatalities.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-07-22",
+      "last_seen_at": "2026-12-12",
+      "development_count": 155,
+      "latest_title": "Russian Strike on Bus in Zaporizhzhia Results in 20 Fatalities",
+      "topic_label": "Iran War",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
     },
     {
       "event_id": "event_zelenskyy-seeks-path-to-putin-meeting-throug_20d54ccd54",
