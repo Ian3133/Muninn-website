@@ -15,7 +15,7 @@
     "summary": "Luigi Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, has requested a 25-year prison sentence. In a letter to US District Judge Margaret Garnett, Mangione expressed remorse and stated that the admiration from his supporters for the killing is 'unwarranted and misplaced.' He also apologized to the Thompson family.",
     "status": "active",
     "first_seen_at": "2026-12-05",
-    "last_seen_at": "2026-12-11",
+    "last_seen_at": "2026-12-13",
     "timeline": [
       {
         "development_id": "story_1ed13d940d9c1e84",
@@ -272,47 +272,133 @@
         "first_seen_at": "2026-12-11",
         "last_seen_at": "2026-12-11",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_019d8c12edb379e0",
+        "daily_story_id": "story_019d8c12edb379e0",
+        "date": "2026-12-13",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Prosecutors Request Life Sentence for Luigi Mangione in CEO Murder Case",
+        "summary": "Federal prosecutors are advocating for a life sentence for Luigi Mangione, who is accused of stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a Manhattan footpath. The prosecutors characterized the crime as similar to terrorism in their court filing.",
+        "topic_label": "",
+        "development_type": "development",
+        "key_facts": [
+          "Luigi Mangione is facing a life sentence request from federal prosecutors.",
+          "He is accused of killing UnitedHealthcare CEO Brian Thompson.",
+          "The incident occurred on a footpath in Manhattan."
+        ],
+        "source_count": 3,
+        "sources": [
+          "CBS News",
+          "NBC News",
+          "RTE News"
+        ],
+        "source_urls": [
+          "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190",
+          "https://www.rte.ie/news/us/2026/1212/1602679-luigi-mangione-court",
+          "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare"
+        ],
+        "source_details": [
+          {
+            "title": "Federal prosecutors seek life sentence for Luigi Mangione",
+            "source": "NBC News",
+            "link": "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "US prosecutors calling for life sentence for Mangione",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/us/2026/1212/1602679-luigi-mangione-court",
+            "source_bias": "center"
+          },
+          {
+            "title": "Federal prosecutors seek life sentence for Luigi Mangione",
+            "source": "CBS News",
+            "link": "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.507,
+        "match_evidence": {
+          "score": 0.507,
+          "matched_development_id": "story_1ed13d940d9c1e84",
+          "shared_tokens": [
+            "advocating",
+            "brian",
+            "case",
+            "federal",
+            "life",
+            "luigi",
+            "mangione",
+            "murder",
+            "prosecutor",
+            "sentence",
+            "thompson",
+            "unitedhealthcare"
+          ],
+          "shared_entities": [
+            "brian_thompson",
+            "ceo",
+            "ceo_brian",
+            "luigi_mangione",
+            "murder_case",
+            "unitedhealthcare",
+            "unitedhealthcare_ceo"
+          ],
+          "source_url_match": false,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-13",
+        "last_seen_at": "2026-12-13",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 3,
+      "public_development_count": 4,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Luigi Mangione's Murder Trial Advances After Judge Rejects Double Jeopardy Claim",
-    "latest_summary": "A New York judge has ruled that Luigi Mangione can be prosecuted on state murder and weapons charges in connection with the killing of UnitedHealthcare CEO Brian Thompson. The judge dismissed Mangione's argument that his prior guilty plea to federal stalking charges should prevent the state trial from proceeding. Mangione faces sentencing next week for the federal charges.",
+    "latest_title": "Prosecutors Request Life Sentence for Luigi Mangione in CEO Murder Case",
+    "latest_summary": "Federal prosecutors are advocating for a life sentence for Luigi Mangione, who is accused of stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a Manhattan footpath. The prosecutors characterized the crime as similar to terrorism in their court filing.",
     "presentation": {
       "has_context": true,
-      "has_full_timeline": false,
-      "stage": "developing_event",
-      "stage_label": "Developing event",
+      "has_full_timeline": true,
+      "stage": "timeline",
+      "stage_label": "Timeline",
       "base_title": "Luigi Mangione Requests 25-Year Sentence, Rejects Hero Status",
-      "display_title": "Luigi Mangione Requests 25-Year Sentence, Rejects Hero Status",
+      "display_title": "Luigi Mangione Requests 25-Year Sentence, Rejects Hero Status Timeline",
       "milestone_development_ids": [
         "story_1ed13d940d9c1e84",
         "story_584b3c37ee15ec90",
-        "story_31d932820c17ee35"
+        "story_31d932820c17ee35",
+        "story_019d8c12edb379e0"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-11",
-      "development_count": 3,
-      "coverage_packet_count": 4,
-      "date_count": 2,
-      "source_count": 10,
+      "summary_updated_at": "2026-12-13",
+      "development_count": 4,
+      "coverage_packet_count": 5,
+      "date_count": 3,
+      "source_count": 13,
       "independent_source_count": 10,
       "first_date": "2026-12-05",
-      "latest_date": "2026-12-11",
-      "latest_update_title": "Luigi Mangione's Murder Trial Advances After Judge Rejects Double Jeopardy Claim",
-      "coverage_score": 0.68,
-      "recency_score": 0.875,
-      "rank_score": 0.793,
-      "context_summary": "Muninn first tracked this thread on 2026-12-05: Mangione's Lawyers Seek 25-Year Sentence in Murder Case. The latest development is Luigi Mangione's Murder Trial Advances After Judge Rejects Double Jeopardy Claim.",
-      "cta_label": ""
+      "latest_date": "2026-12-13",
+      "latest_update_title": "Prosecutors Request Life Sentence for Luigi Mangione in CEO Murder Case",
+      "coverage_score": 0.803,
+      "recency_score": 1.0,
+      "rank_score": 0.917,
+      "context_summary": "Muninn first tracked this thread on 2026-12-05: Mangione's Lawyers Seek 25-Year Sentence in Murder Case. The latest development is Prosecutors Request Life Sentence for Luigi Mangione in CEO Murder Case.",
+      "cta_label": "Explore 4 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Luigi Mangione's legal team has requested a 25-year sentence for his role in the murder of UnitedHealthcare CEO Brian Thompson, while federal prosecutors are advocating for a life sentence. A later development was Luigi Mangione Apologizes for Killing UnitedHealthcare CEO, Rejects Hero Status. Most recently, a New York judge has ruled that Luigi Mangione can be prosecuted on state murder and weapons charges in connection with the killing of UnitedHealthcare CEO Brian Thompson.",
+      "summary": "Luigi Mangione's legal team has requested a 25-year sentence for his role in the murder of UnitedHealthcare CEO Brian Thompson, while federal prosecutors are advocating for a life sentence. A later development was Luigi Mangione's Murder Trial Advances After Judge Rejects Double Jeopardy Claim. Most recently, federal prosecutors are advocating for a life sentence for Luigi Mangione, who is accused of stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a Manhattan footpath.",
       "key_developments": [
         {
           "development_id": "story_1ed13d940d9c1e84",
@@ -328,6 +414,11 @@
           "development_id": "story_31d932820c17ee35",
           "date": "2026-12-11",
           "title": "Luigi Mangione's Murder Trial Advances After Judge Rejects Double Jeopardy Claim"
+        },
+        {
+          "development_id": "story_019d8c12edb379e0",
+          "date": "2026-12-13",
+          "title": "Prosecutors Request Life Sentence for Luigi Mangione in CEO Murder Case"
         }
       ],
       "sources": [
@@ -390,18 +481,36 @@
           "source": "RTE News",
           "link": "https://www.rte.ie/news/us/2026/1210/1602502-luigi-mangione-court",
           "source_bias": "center"
+        },
+        {
+          "title": "Federal prosecutors seek life sentence for Luigi Mangione",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "US prosecutors calling for life sentence for Mangione",
+          "source": "RTE News",
+          "link": "https://www.rte.ie/news/us/2026/1212/1602679-luigi-mangione-court",
+          "source_bias": "center"
+        },
+        {
+          "title": "Federal prosecutors seek life sentence for Luigi Mangione",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-11",
+      "updated_at": "2026-12-13",
       "provenance": "source_grounded_event_memory"
     },
-    "event_stage": "developing_event",
+    "event_stage": "timeline",
     "related_events": [
       {
         "event_id": "event_anthropic-researcher-warns-of-ai-threat-to-h_57ca070dcc",
         "title": "Anthropic Researcher Warns of AI Threat to Humanity",
         "relationship": "related_topic",
-        "confidence": 0.654,
+        "confidence": 0.653,
         "shared_entities": [
           "ceo",
           "us"
@@ -411,7 +520,7 @@
         "event_id": "event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14",
         "title": "Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China",
         "relationship": "related_topic",
-        "confidence": 0.647,
+        "confidence": 0.645,
         "shared_entities": [
           "ceo",
           "us"
@@ -431,7 +540,7 @@
         "event_id": "event_nvidia-investigates-ceo-s-relationship-with_f4d884be95",
         "title": "Nvidia Investigates CEO's Relationship with Alleged Chinese Spy Alice Huang",
         "relationship": "related_topic",
-        "confidence": 0.642,
+        "confidence": 0.64,
         "shared_entities": [
           "ceo",
           "us"
@@ -549,6 +658,7 @@
     "search_tokens": [
       "2024",
       "25-year",
+      "accused",
       "admiration",
       "advance",
       "advocating",
@@ -558,9 +668,12 @@
       "brian",
       "case",
       "certainly",
+      "characterized",
       "charge",
       "claim",
       "connection",
+      "court",
+      "crime",
       "described",
       "directed",
       "discontent",
@@ -568,7 +681,10 @@
       "double",
       "expressed",
       "faces",
+      "fatally",
       "federal",
+      "filing",
+      "footpath",
       "guilty",
       "healthcare",
       "hero",
@@ -580,6 +696,7 @@
       "life",
       "luigi",
       "mangione",
+      "manhattan",
       "misplaced",
       "murder",
       "next",
@@ -593,13 +710,16 @@
       "regret",
       "reject",
       "related",
+      "request",
       "requested",
       "role",
       "ruled",
       "seek",
       "sentence",
       "sentencing",
+      "shooting",
       "should",
+      "similar",
       "some",
       "stalking",
       "stated",
@@ -607,6 +727,7 @@
       "symbol",
       "system",
       "team",
+      "terrorism",
       "thompson",
       "toward",
       "trial",
@@ -623,13 +744,16 @@
       "august_luigi",
       "brian_thompson",
       "brian_thompson.",
+      "case_federal",
       "case_luigi",
       "ceo",
       "ceo_brian",
+      "ceo_murder",
       "double_jeopardy",
       "hero_statu",
       "jeopardy_claim",
       "killing_unitedhealthcare",
+      "life_sentence",
       "luigi_mangione",
       "mangione_apologize",
       "mangione_lawyer",
@@ -637,6 +761,8 @@
       "murder",
       "murder_case",
       "murder_trial",
+      "prosecutor_request",
+      "request_life",
       "statu_luigi",
       "trial_advance",
       "unitedhealthcare",
@@ -645,7 +771,7 @@
       "us",
       "year_sentence"
     ],
-    "search_text": "2024 25-year admiration advance advocating apologize argument august august_luigi brian brian_thompson brian_thompson. case case_luigi ceo ceo_brian certainly charge claim connection described directed discontent dismissed double double_jeopardy expressed faces federal guilty healthcare hero hero_statu jeopardy jeopardy_claim judge killing killing_unitedhealthcare lawyer legal life luigi luigi_mangione mangione mangione_apologize mangione_lawyer mangione_murder misplaced murder murder_case murder_trial next plea pleaded prevent prior proceeding prosecuted prosecutor regret reject related requested role ruled seek sentence sentencing should some stalking stated statu statu_luigi symbol system team thompson toward trial trial_advance unitedhealthcare unitedhealthcare. unitedhealthcare_ceo unwarranted us viewed weapon week while year_sentence york"
+    "search_text": "2024 25-year accused admiration advance advocating apologize argument august august_luigi brian brian_thompson brian_thompson. case case_federal case_luigi ceo ceo_brian ceo_murder certainly characterized charge claim connection court crime described directed discontent dismissed double double_jeopardy expressed faces fatally federal filing footpath guilty healthcare hero hero_statu jeopardy jeopardy_claim judge killing killing_unitedhealthcare lawyer legal life life_sentence luigi luigi_mangione mangione mangione_apologize mangione_lawyer mangione_murder manhattan misplaced murder murder_case murder_trial next plea pleaded prevent prior proceeding prosecuted prosecutor prosecutor_request regret reject related request request_life requested role ruled seek sentence sentencing shooting should similar some stalking stated statu statu_luigi symbol system team terrorism thompson toward trial trial_advance unitedhealthcare unitedhealthcare. unitedhealthcare_ceo unwarranted us viewed weapon week while year_sentence york"
   },
   "related_events": [
     {
