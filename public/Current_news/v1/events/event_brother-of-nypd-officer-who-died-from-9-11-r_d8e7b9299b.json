@@ -15,7 +15,7 @@
     "summary": "As the 25th anniversary of the September 11 attacks approaches, Phil Alvarez, a retired NYPD detective, reflects on his brother Luis's death from cancer linked to toxins at Ground Zero. Alvarez is working to extend the September 11th Victim Compensation Fund to assist others affected by similar health issues. This year, a seventh moment of silence will be observed to honor those who have died from illnesses related to the toxic dust from the attacks.",
     "status": "active",
     "first_seen_at": "2026-09-11",
-    "last_seen_at": "2026-12-11",
+    "last_seen_at": "2026-12-14",
     "timeline": [
       {
         "development_id": "story_839b70c2e2bb6def",
@@ -3194,6 +3194,81 @@
         "first_seen_at": "2026-12-11",
         "last_seen_at": "2026-12-11",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_59ffe4ab909dfb30",
+        "daily_story_id": "story_59ffe4ab909dfb30",
+        "date": "2026-12-14",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "UK Intelligence Warns of Increased Russian Sabotage Attacks on Europe",
+        "summary": "A declassified British intelligence assessment indicates that Russia is likely to intensify its military actions in Ukraine and increase sabotage and cyber attacks against NATO allies, including the UK, in the coming year. The report emphasizes the Kremlin's ongoing efforts to undermine NATO support for Ukraine.",
+        "topic_label": "Russia-Ukraine Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "UK intelligence warns of increased Russian attacks on NATO allies.",
+          "Russia is likely to intensify its war in Ukraine next year.",
+          "The Kremlin aims to undermine NATO support for Ukraine."
+        ],
+        "source_count": 2,
+        "sources": [
+          "New York Times",
+          "Sky News"
+        ],
+        "source_urls": [
+          "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+          "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561"
+        ],
+        "source_details": [
+          {
+            "title": "Russia Aims to Intensify Sabotage Attacks on Europe, UK Defense Chief To Warn",
+            "source": "New York Times",
+            "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe",
+            "source": "Sky News",
+            "link": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
+            "source_bias": "center"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "attack"
+          ],
+          "shared_incident_anchors": [
+            "russia",
+            "russia-ukraine",
+            "ukraine"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "attack",
+            "russia",
+            "russia-ukraine",
+            "ukraine",
+            "war"
+          ],
+          "shared_entities": [
+            "russia",
+            "russia-ukraine",
+            "ukraine"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_e972a481d272d781",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-14",
+        "last_seen_at": "2026-12-14",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -3227,12 +3302,12 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 42,
+      "public_development_count": 43,
       "questionable_development_count": 2,
       "review_required": true
     },
-    "latest_title": "Ukrainian Strike in Taganrog Results in 14 Casualties, Authorities Report",
-    "latest_summary": "A Ukrainian strike on the Russian city of Taganrog has reportedly resulted in 14 casualties, with local authorities indicating that nine individuals remain missing following the attack. The incident occurred on Wednesday.",
+    "latest_title": "UK Intelligence Warns of Increased Russian Sabotage Attacks on Europe",
+    "latest_summary": "A declassified British intelligence assessment indicates that Russia is likely to intensify its military actions in Ukraine and increase sabotage and cyber attacks against NATO allies, including the UK, in the coming year. The report emphasizes the Kremlin's ongoing efforts to undermine NATO support for Ukraine.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -3243,29 +3318,29 @@
       "milestone_development_ids": [
         "story_839b70c2e2bb6def",
         "story_650c7f0d095eea07",
-        "story_356b397d0d54d2da",
-        "story_e972a481d272d781"
+        "story_70bacffe709b4f16",
+        "story_59ffe4ab909dfb30"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-11",
-      "development_count": 42,
-      "coverage_packet_count": 44,
-      "date_count": 24,
-      "source_count": 107,
+      "summary_updated_at": "2026-12-14",
+      "development_count": 43,
+      "coverage_packet_count": 45,
+      "date_count": 25,
+      "source_count": 109,
       "independent_source_count": 33,
       "first_date": "2026-09-11",
-      "latest_date": "2026-12-11",
-      "latest_update_title": "Ukrainian Strike in Taganrog Results in 14 Casualties, Authorities Report",
+      "latest_date": "2026-12-14",
+      "latest_update_title": "UK Intelligence Warns of Increased Russian Sabotage Attacks on Europe",
       "coverage_score": 1.0,
-      "recency_score": 0.778,
-      "rank_score": 0.871,
-      "context_summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is Ukrainian Strike in Taganrog Results in 14 Casualties, Authorities Report.",
-      "cta_label": "Explore 42 developments"
+      "recency_score": 1.0,
+      "rank_score": 1.0,
+      "context_summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is UK Intelligence Warns of Increased Russian Sabotage Attacks on Europe.",
+      "cta_label": "Explore 43 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "As the 25th anniversary of the September 11 attacks approaches, Phil Alvarez, a retired NYPD detective, reflects on his brother Luis's death from cancer linked to toxins at Ground Zero. A later development was US Military Reports Four Killed in Caribbean Drug-Trafficking Boat Strike. Most recently, a Ukrainian strike on the Russian city of Taganrog has reportedly resulted in 14 casualties, with local authorities indicating that nine individuals remain missing following the attack.",
+      "summary": "As the 25th anniversary of the September 11 attacks approaches, Phil Alvarez, a retired NYPD detective, reflects on his brother Luis's death from cancer linked to toxins at Ground Zero. A later development was US Military Reports Four Killed in Caribbean Drug-Trafficking Boat Strike. Most recently, a declassified British intelligence assessment indicates that Russia is likely to intensify its military actions in Ukraine and increase sabotage and cyber attacks against NATO allies, including the UK, in the coming year.",
       "key_developments": [
         {
           "development_id": "story_839b70c2e2bb6def",
@@ -3278,14 +3353,14 @@
           "title": "US House Votes Again to End Ongoing Iran Conflict"
         },
         {
-          "development_id": "story_356b397d0d54d2da",
+          "development_id": "story_70bacffe709b4f16",
           "date": "2026-09-25",
-          "title": "Iran Unveils 7-Day Plan to Reopen the Strait of Hormuz"
+          "title": "Iran Proposes Reopening Strait of Hormuz Amid US Sanctions"
         },
         {
-          "development_id": "story_e972a481d272d781",
-          "date": "2026-12-11",
-          "title": "Ukrainian Strike in Taganrog Results in 14 Casualties, Authorities Report"
+          "development_id": "story_59ffe4ab909dfb30",
+          "date": "2026-12-14",
+          "title": "UK Intelligence Warns of Increased Russian Sabotage Attacks on Europe"
         }
       ],
       "sources": [
@@ -3930,9 +4005,21 @@
           "source": "BBC",
           "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
           "source_bias": "center"
+        },
+        {
+          "title": "Russia Aims to Intensify Sabotage Attacks on Europe, UK Defense Chief To Warn",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe",
+          "source": "Sky News",
+          "link": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
+          "source_bias": "center"
         }
       ],
-      "updated_at": "2026-12-11",
+      "updated_at": "2026-12-14",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
@@ -3978,6 +4065,7 @@
           "masoud_pezeshkian",
           "middle",
           "middle_east",
+          "nato",
           "ongoing_tension",
           "pentagon",
           "persian_gulf",
@@ -4218,6 +4306,7 @@
       "alert",
       "allegation",
       "alleged",
+      "allie",
       "also",
       "alternative",
       "alvarez",
@@ -4243,6 +4332,7 @@
       "assembly",
       "asserted",
       "assertion",
+      "assessment",
       "assist",
       "attack",
       "attacking",
@@ -4268,6 +4358,7 @@
       "both",
       "brief",
       "bringing",
+      "britain",
       "broader",
       "brother",
       "budget",
@@ -4301,6 +4392,7 @@
       "coalition",
       "combat",
       "comes",
+      "coming",
       "commemorate",
       "commemorating",
       "commemoration",
@@ -4336,6 +4428,7 @@
       "crisi",
       "criticize",
       "criticized",
+      "cyber",
       "daily",
       "dalla",
       "damage",
@@ -4346,6 +4439,7 @@
       "death",
       "declare",
       "declassifie",
+      "declassified",
       "declassify",
       "defend",
       "defended",
@@ -4394,6 +4488,7 @@
       "either",
       "election",
       "emergency",
+      "emphasize",
       "emphasized",
       "ending",
       "endorse",
@@ -4407,6 +4502,7 @@
       "escalating",
       "escalation",
       "estimated",
+      "europe",
       "european",
       "evacuated",
       "event",
@@ -4496,6 +4592,8 @@
       "incident",
       "include",
       "including",
+      "increase",
+      "increased",
       "incur",
       "indicate",
       "indicated",
@@ -4512,6 +4610,7 @@
       "intended",
       "intensification",
       "intensified",
+      "intensify",
       "intensity",
       "intercept",
       "intercepted",
@@ -4553,6 +4652,7 @@
       "leave",
       "lebanon",
       "lifts",
+      "likely",
       "line",
       "lines",
       "linked",
@@ -4597,6 +4697,7 @@
       "movement",
       "names",
       "nation",
+      "nato",
       "naval",
       "near",
       "nearby",
@@ -4737,6 +4838,7 @@
       "roosevelt",
       "rubio",
       "russia",
+      "sabotage",
       "same",
       "sanction",
       "saudi",
@@ -4855,6 +4957,7 @@
       "ukraine",
       "ukraine-russia",
       "unchanged",
+      "undermine",
       "undertaken",
       "unga",
       "ungrateful",
@@ -4928,6 +5031,7 @@
       "assembly_russia",
       "believe",
       "bin_laden",
+      "britain",
       "budget_office",
       "cancel_meeting",
       "cancer_advocate",
@@ -5004,6 +5108,8 @@
       "houthi_drone",
       "however_ukraine",
       "human_right",
+      "increased_russia",
+      "intelligence_warns",
       "intercept_yemen",
       "invasion_germany",
       "iran",
@@ -5048,6 +5154,7 @@
       "middle",
       "middle_east",
       "nation_human",
+      "nato",
       "near_mecca",
       "near_riyadh",
       "nearly_billion",
@@ -5094,6 +5201,7 @@
       "russia_drone",
       "russia_foreign",
       "russia_parliament",
+      "russia_sabotage",
       "saudi",
       "saudi_accuse",
       "saudi_arabia",
@@ -5159,20 +5267,20 @@
       "zelenskyy_remark",
       "zero._alvarez"
     ],
-    "search_text": "000 11-related 11th 120 156 184 2001 2022 2026 25th 355 7-day abbas abbas_araghchi acceptable accusation accuse accused achieved across action additional additional_troop address addresse administration advance advocate affected agency agree agreed agreement ahead aimed aims air_base air_raid aircraft airport al-qaida al-qaida. alert alert_flame allegation alleged also alternative alvarez america amidst among anger annihilate anniversary announced anti-war ap approache approval approving arabia arabia_claim arabia_east-west araghchi armed arrest arrested arrested_near arrive arrived assault assault_iran assembly assembly_iran assembly_russia asserted assertion assist attack attacking attempting attended attributed attributing authoritie await aware backed ballistic ballot base believe bend better biased billion bin_laden blockade boat border both brief bringing broader brother budget budget_office called calls cancel cancel_meeting cancer cancer_advocate capabilitie capital caribbean caribbean. caribbean_drug-trafficking carrier casualtie casualtie_authoritie caught caused cautioning cbo cease ceasefire ceremonie ceremony challenge change characterized charge children cia cia_declassifie civilian claim claim_downing claim_houthi claim_missile claim_russia claimed claiming clashe closed coalition combat comes commemorate commemorate_anniversary commemorating commemorating_years commemoration comment committed committed_war communicated compensation compensation_fund complete complex concern concession concluded confirmed confl conflict congressional congressional_budget consequence consequence_saudi consider consider_releasing consideration constitute context continued continuing contributed control controlled controversial controversial_election convention cost costs counterpart crime crisi criticize criticized daily dalla damage damage_shopping damaged dangerou de-escalate deal death declare declare_defiance declassifie declassifie_presidential declassify defend defend_iran defended defense defense_intercept defiance defiant delegation deliver denied depending deployed deployment described desire despite despite_trump destroyed detailing detective deterrent died diesel diesel_refinerie dignitarie diplomacy diplomatic direct discuss discussion dismisse dismisse_german dismisse_iran disruption document does dominance donald donald_trump downed downing downing_saudi dozen drone drone_targeted drug drug-trafficking drug-trafficking_boat duma dust each east east-west east-west_pipeline effort either election emergency emergency_service. emphasized end end_ongoing ending endorse endorse_netanyahu endorsed endorsement energy engage enrichment envoy erupt erupt_near escalating escalating_houthi escalation estimated european europeans._familie evacuated event exchange expand expansion expected expense expert expert_find explosion explosive export express expressing extend extremist face facility fact-finding failing false familie family family_request fatalitie fatality february february. february._these february_trump find find_ground finding fire firefighter firing first first_time five flame flame_erupt flow foreign formal four freeze freezing front frontline frozen fuel full-scale fund funds gains gathered gaza general general_assembly general_assembly. geography german german_concern germany germany_foreign global globally gratitude ground ground_zero ground_zero. group gulf halt halt_energy halts health hearing heavily heightened held hezbollah highlight hijacker holiest homes honor hopes hormuz hormuz._iran hormuz_iran hormuz_strait hostilitie house house_votes houthi houthi_claim houthi_drone however however_ukraine human human_right hundred igniting illnesse impact implication impose incident include including incur indicate indicated indicating individual inflation influence infrastructure initially injury insecurity instance intelligence intended intensification intensified intensity intercept intercept_yemen intercepted international invasion invasion_germany involve involved involvement involving iran iran-backed iran-backed_houthi iran._despite iran_control iran_engage iran_foreign iran_proposal iran_propose iran_tension iran_threaten iran_unveil iran_war iranian-backed iraq iraq. islam islamic islamic_republic. israel israel_election israel_prime issue issue_threat issued jared jared_kushner jd jet_saudi july july. july._resident just justice killed knee kremlin kremlin. kremlin._iran kremlin_party kushner labeled labeling laden large launche launching lavrov lead leader leadership leading least leave lebanon lebanon. lebanon._germany lebanon._israel lifts line lines linked lives local lost loud luis made main maintaining mall many marco marco_rubio marked marking marks masoud masoud_pezeshkian measure mecca mecca._u.n. mecca_islam mecca_warns mediator meet meeting meets meets_lavrov memorial men_arrested mentioned meter middle middle_east mideast midterm military militia mines missile missing mission moment monitored month mood most movement names nation nation_human naval near near_mecca near_riyadh nearby nearly nearly_billion negotiate negotiation netanyahu netanyahu_ahead network never news._uss next nine noted noting november nuclear nypd nypd_officer observed occurred offense offensive office officer officer_who oil ongoing ongoing_iran ongoing_tension only open operation option orchestrating osama other overnight overseeing paid parliament parliamentary part participated parts party party_secure passage past path pays peace pennsylvania pentagon persian persian_gulf pezeshkian phil phil_alvarez pipeline pipeline_remain place plan planned plume position possible possible_war potential power prepared preparing presidential presidential_brief pressure prevent price prime pro-putin process productive productive_talks profound program progress progress_recent prompted prompting proposal propose propose_reopening proposed putin putting quarter-century questioned raid raid_alert rail raise raise_concern raised rare rather reach read real reasonable rebel received recent record red_sea. refinerie reflect reflected reflecting regarding region rejected rejection related related_cancer release released releasing remain remain_closed remark remembrance remembrance_ceremonie renewed reopen reopen_strait reopening reopening_strait repair reported reportedly representation representative republic republican republican_convention request request_donald resident resolution responded responder response responsibility result resulted resulting resume resumption retired reveal right rising rising_inflation rising_tension riyadh riyadh_airport riyadh_saudi roosevelt roosevelt_arrive rubio russia russia_diesel russia_drone russia_foreign russia_parliament same sanction saudi saudi-led saudi_accuse saudi_arabia saudi_arabia. saudi_defense saudi_jet scheduled school sea._saudi seats secretary secure secure_seats security seek seeks seen seizing senate sensitive september september_victim sergei sergei_lavrov service service._smoke seven seven-day seventh several shanksville shanksville_pennsylvania shift shopping shopping_mall shortage shortage_trump shrapnel shut shuttle sideline sides significant silence similar since since_ukraine sites situation smoke smuggling soldier solemn solution somber some speech sport spread square stability stark state stated statement states._ukraine stating step steps steve steve_witkoff stop strait strait_questioned strategie strike striking submission such suggest suggesting suggestion supplie support survivor suspected suspicion taganrog taganrog_result talks tank tanker target targeted targeted_mecca targeting tehran television tension tension_persian territorial terrorism terrorism_charge terrorist than them theodore theodore_roosevelt there these they third those thousand threat threaten threatening three threshold through thursday tightly time time_since took toward toxic toxin tracking trafficking tragic transcend transparency tribute troop truck trump trump_addresse trump_claim trump_dismisse trump_endorse trump_urges u.n. u.n._expert uk ukraine ukraine-russia ukraine_agree ukraine_invasion un unchanged undertaken unga ungrateful united united_nation united_states. unremarkable unveil upcoming urged urges urges_ukraine us used uss uss_theodore vance variou vice victim victim_compensation victory violation violence visit vladimir vladimir_putin volodymyr volodymyr_zelensky volodymyr_zelenskyy voted votes voting wadephul waive walked wants war war_costs war_crime warfare warned warning warns wave weapon wednesday week weeks where which while who_died within without witkoff working would year years years_since yemen yemen_houthi yemen_red yemeni york zaporizhzhia zelensky zelenskyy zelenskyy_remark zero zero._alvarez"
+    "search_text": "000 11-related 11th 120 156 184 2001 2022 2026 25th 355 7-day abbas abbas_araghchi acceptable accusation accuse accused achieved across action additional additional_troop address addresse administration advance advocate affected agency agree agreed agreement ahead aimed aims air_base air_raid aircraft airport al-qaida al-qaida. alert alert_flame allegation alleged allie also alternative alvarez america amidst among anger annihilate anniversary announced anti-war ap approache approval approving arabia arabia_claim arabia_east-west araghchi armed arrest arrested arrested_near arrive arrived assault assault_iran assembly assembly_iran assembly_russia asserted assertion assessment assist attack attacking attempting attended attributed attributing authoritie await aware backed ballistic ballot base believe bend better biased billion bin_laden blockade boat border both brief bringing britain broader brother budget budget_office called calls cancel cancel_meeting cancer cancer_advocate capabilitie capital caribbean caribbean. caribbean_drug-trafficking carrier casualtie casualtie_authoritie caught caused cautioning cbo cease ceasefire ceremonie ceremony challenge change characterized charge children cia cia_declassifie civilian claim claim_downing claim_houthi claim_missile claim_russia claimed claiming clashe closed coalition combat comes coming commemorate commemorate_anniversary commemorating commemorating_years commemoration comment committed committed_war communicated compensation compensation_fund complete complex concern concession concluded confirmed confl conflict congressional congressional_budget consequence consequence_saudi consider consider_releasing consideration constitute context continued continuing contributed control controlled controversial controversial_election convention cost costs counterpart crime crisi criticize criticized cyber daily dalla damage damage_shopping damaged dangerou de-escalate deal death declare declare_defiance declassifie declassifie_presidential declassified declassify defend defend_iran defended defense defense_intercept defiance defiant delegation deliver denied depending deployed deployment described desire despite despite_trump destroyed detailing detective deterrent died diesel diesel_refinerie dignitarie diplomacy diplomatic direct discuss discussion dismisse dismisse_german dismisse_iran disruption document does dominance donald donald_trump downed downing downing_saudi dozen drone drone_targeted drug drug-trafficking drug-trafficking_boat duma dust each east east-west east-west_pipeline effort either election emergency emergency_service. emphasize emphasized end end_ongoing ending endorse endorse_netanyahu endorsed endorsement energy engage enrichment envoy erupt erupt_near escalating escalating_houthi escalation estimated europe european europeans._familie evacuated event exchange expand expansion expected expense expert expert_find explosion explosive export express expressing extend extremist face facility fact-finding failing false familie family family_request fatalitie fatality february february. february._these february_trump find find_ground finding fire firefighter firing first first_time five flame flame_erupt flow foreign formal four freeze freezing front frontline frozen fuel full-scale fund funds gains gathered gaza general general_assembly general_assembly. geography german german_concern germany germany_foreign global globally gratitude ground ground_zero ground_zero. group gulf halt halt_energy halts health hearing heavily heightened held hezbollah highlight hijacker holiest homes honor hopes hormuz hormuz._iran hormuz_iran hormuz_strait hostilitie house house_votes houthi houthi_claim houthi_drone however however_ukraine human human_right hundred igniting illnesse impact implication impose incident include including increase increased increased_russia incur indicate indicated indicating individual inflation influence infrastructure initially injury insecurity instance intelligence intelligence_warns intended intensification intensified intensify intensity intercept intercept_yemen intercepted international invasion invasion_germany involve involved involvement involving iran iran-backed iran-backed_houthi iran._despite iran_control iran_engage iran_foreign iran_proposal iran_propose iran_tension iran_threaten iran_unveil iran_war iranian-backed iraq iraq. islam islamic islamic_republic. israel israel_election israel_prime issue issue_threat issued jared jared_kushner jd jet_saudi july july. july._resident just justice killed knee kremlin kremlin. kremlin._iran kremlin_party kushner labeled labeling laden large launche launching lavrov lead leader leadership leading least leave lebanon lebanon. lebanon._germany lebanon._israel lifts likely line lines linked lives local lost loud luis made main maintaining mall many marco marco_rubio marked marking marks masoud masoud_pezeshkian measure mecca mecca._u.n. mecca_islam mecca_warns mediator meet meeting meets meets_lavrov memorial men_arrested mentioned meter middle middle_east mideast midterm military militia mines missile missing mission moment monitored month mood most movement names nation nation_human nato naval near near_mecca near_riyadh nearby nearly nearly_billion negotiate negotiation netanyahu netanyahu_ahead network never news._uss next nine noted noting november nuclear nypd nypd_officer observed occurred offense offensive office officer officer_who oil ongoing ongoing_iran ongoing_tension only open operation option orchestrating osama other overnight overseeing paid parliament parliamentary part participated parts party party_secure passage past path pays peace pennsylvania pentagon persian persian_gulf pezeshkian phil phil_alvarez pipeline pipeline_remain place plan planned plume position possible possible_war potential power prepared preparing presidential presidential_brief pressure prevent price prime pro-putin process productive productive_talks profound program progress progress_recent prompted prompting proposal propose propose_reopening proposed putin putting quarter-century questioned raid raid_alert rail raise raise_concern raised rare rather reach read real reasonable rebel received recent record red_sea. refinerie reflect reflected reflecting regarding region rejected rejection related related_cancer release released releasing remain remain_closed remark remembrance remembrance_ceremonie renewed reopen reopen_strait reopening reopening_strait repair reported reportedly representation representative republic republican republican_convention request request_donald resident resolution responded responder response responsibility result resulted resulting resume resumption retired reveal right rising rising_inflation rising_tension riyadh riyadh_airport riyadh_saudi roosevelt roosevelt_arrive rubio russia russia_diesel russia_drone russia_foreign russia_parliament russia_sabotage sabotage same sanction saudi saudi-led saudi_accuse saudi_arabia saudi_arabia. saudi_defense saudi_jet scheduled school sea._saudi seats secretary secure secure_seats security seek seeks seen seizing senate sensitive september september_victim sergei sergei_lavrov service service._smoke seven seven-day seventh several shanksville shanksville_pennsylvania shift shopping shopping_mall shortage shortage_trump shrapnel shut shuttle sideline sides significant silence similar since since_ukraine sites situation smoke smuggling soldier solemn solution somber some speech sport spread square stability stark state stated statement states._ukraine stating step steps steve steve_witkoff stop strait strait_questioned strategie strike striking submission such suggest suggesting suggestion supplie support survivor suspected suspicion taganrog taganrog_result talks tank tanker target targeted targeted_mecca targeting tehran television tension tension_persian territorial terrorism terrorism_charge terrorist than them theodore theodore_roosevelt there these they third those thousand threat threaten threatening three threshold through thursday tightly time time_since took toward toxic toxin tracking trafficking tragic transcend transparency tribute troop truck trump trump_addresse trump_claim trump_dismisse trump_endorse trump_urges u.n. u.n._expert uk ukraine ukraine-russia ukraine_agree ukraine_invasion un unchanged undermine undertaken unga ungrateful united united_nation united_states. unremarkable unveil upcoming urged urges urges_ukraine us used uss uss_theodore vance variou vice victim victim_compensation victory violation violence visit vladimir vladimir_putin volodymyr volodymyr_zelensky volodymyr_zelenskyy voted votes voting wadephul waive walked wants war war_costs war_crime warfare warned warning warns wave weapon wednesday week weeks where which while who_died within without witkoff working would year years years_since yemen yemen_houthi yemen_red yemeni york zaporizhzhia zelensky zelenskyy zelenskyy_remark zero zero._alvarez"
   },
   "related_events": [
     {
       "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
       "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Strike on Bus in Zaporizhzhia Results in 20 Fatalities.",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Trump Expresses Discontent Over Houthi Attacks on Saudi Arabia.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-13",
-      "development_count": 155,
-      "latest_title": "Russian Strike on Bus in Zaporizhzhia Results in 20 Fatalities",
+      "last_seen_at": "2026-12-14",
+      "development_count": 156,
+      "latest_title": "Trump Expresses Discontent Over Houthi Attacks on Saudi Arabia",
       "topic_label": "Iran War",
       "hero_image": {
         "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
