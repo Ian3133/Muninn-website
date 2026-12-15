@@ -15,7 +15,7 @@
     "summary": "Liang Jie Cai, a 42-year-old Chinese immigrant chef, was injured in a brutal attack on a New York City subway. The incident involved three individuals, and graphic video of the assault has circulated on social media. A 12-year-old has been charged in connection with the attack, which left Liang severely injured before he succumbed to his injuries a week later.",
     "status": "active",
     "first_seen_at": "2026-12-05",
-    "last_seen_at": "2026-12-13",
+    "last_seen_at": "2026-12-15",
     "timeline": [
       {
         "development_id": "story_c7ba329e96d39c4b",
@@ -874,6 +874,106 @@
         "first_seen_at": "2026-12-13",
         "last_seen_at": "2026-12-13",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_7cec17d9d14584d4",
+        "daily_story_id": "story_7cec17d9d14584d4",
+        "date": "2026-12-15",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Teen Charged in Subway Beating of Jacky Liang Pleads Not Guilty",
+        "summary": "A 17-year-old has pleaded not guilty to charges including second-degree murder in the fatal beating of chef Jacky Liang on a New York City subway platform. The incident, which occurred on November 25, involved three young suspects, with the 17-year-old being tried as an adult. Newly released surveillance video shows the suspects surrounding Liang moments before the attack.",
+        "topic_label": "NYC Subway Violence",
+        "development_type": "military_action",
+        "key_facts": [
+          "Jacky Liang was fatally beaten on a subway platform in NYC.",
+          "A 17-year-old has been charged with second-degree murder and manslaughter.",
+          "The 17-year-old is being tried as an adult.",
+          "Surveillance video shows the suspects surrounding Liang before the attack."
+        ],
+        "source_count": 4,
+        "sources": [
+          "CBS News",
+          "Fox News",
+          "New York Times",
+          "RTE News"
+        ],
+        "source_urls": [
+          "https://www.cbsnews.com/video/latest-on-court-proceedings-in-fatal-nyc-subway-beating-of-1",
+          "https://www.rte.ie/news/world/2026/1215/1602926-us-subway-death-court",
+          "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html",
+          "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating"
+        ],
+        "source_details": [
+          {
+            "title": "New video shown in fatal NYC subway beating of Jacky Liang",
+            "source": "CBS News",
+            "link": "https://www.cbsnews.com/video/latest-on-court-proceedings-in-fatal-nyc-subway-beating-of-1",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Teenager pleads not guilty to murder in NY subway attack",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/world/2026/1215/1602926-us-subway-death-court",
+            "source_bias": "center"
+          },
+          {
+            "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang",
+            "source": "New York Times",
+            "link": "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
+            "source": "Fox News",
+            "link": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating",
+            "source_bias": "right"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "attack"
+          ],
+          "shared_incident_anchors": [
+            "jacky",
+            "jacky_liang",
+            "liang",
+            "nyc",
+            "nyc_subway",
+            "subway"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "attack",
+            "jacky",
+            "liang",
+            "moment",
+            "subway",
+            "violence",
+            "york"
+          ],
+          "shared_entities": [
+            "jacky",
+            "jacky_liang",
+            "liang",
+            "nyc",
+            "nyc_subway",
+            "subway"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_363562a30f0d46db",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-15",
+        "last_seen_at": "2026-12-15",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -898,12 +998,12 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 11,
+      "public_development_count": 12,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Family of Slain Chinese Chef Arrives in the US for Funeral",
-    "latest_summary": "The family of Liang 'Jacky' Jie Cai, a Chinese chef who was killed in a subway attack in New York City, has arrived in the US for his funeral. Their travel was facilitated by a joint effort from President Donald Trump and New York City Mayor Zohran Mamdani, who approved their visa requests.",
+    "latest_title": "Teen Charged in Subway Beating of Jacky Liang Pleads Not Guilty",
+    "latest_summary": "A 17-year-old has pleaded not guilty to charges including second-degree murder in the fatal beating of chef Jacky Liang on a New York City subway platform. The incident, which occurred on November 25, involved three young suspects, with the 17-year-old being tried as an adult. Newly released surveillance video shows the suspects surrounding Liang moments before the attack.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -913,30 +1013,30 @@
       "display_title": "Chef Injured in NYC Subway Attack; 12-Year-Old Charged Timeline",
       "milestone_development_ids": [
         "story_c7ba329e96d39c4b",
-        "story_878b6b687d8e1b8f",
+        "story_c4449c14121b19d5",
         "story_3fbb5941088abc51",
-        "story_41cc93076ed00194"
+        "story_7cec17d9d14584d4"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-13",
-      "development_count": 11,
-      "coverage_packet_count": 11,
-      "date_count": 6,
-      "source_count": 25,
-      "independent_source_count": 16,
+      "summary_updated_at": "2026-12-15",
+      "development_count": 12,
+      "coverage_packet_count": 12,
+      "date_count": 7,
+      "source_count": 29,
+      "independent_source_count": 19,
       "first_date": "2026-12-05",
-      "latest_date": "2026-12-13",
-      "latest_update_title": "Family of Slain Chinese Chef Arrives in the US for Funeral",
+      "latest_date": "2026-12-15",
+      "latest_update_title": "Teen Charged in Subway Beating of Jacky Liang Pleads Not Guilty",
       "coverage_score": 1.0,
-      "recency_score": 0.875,
-      "rank_score": 0.927,
-      "context_summary": "Muninn first tracked this thread on 2026-12-05: Chef Injured in NYC Subway Attack; 12-Year-Old Charged. The latest development is Family of Slain Chinese Chef Arrives in the US for Funeral.",
-      "cta_label": "Explore 11 developments"
+      "recency_score": 1.0,
+      "rank_score": 1.0,
+      "context_summary": "Muninn first tracked this thread on 2026-12-05: Chef Injured in NYC Subway Attack; 12-Year-Old Charged. The latest development is Teen Charged in Subway Beating of Jacky Liang Pleads Not Guilty.",
+      "cta_label": "Explore 12 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Liang Jie Cai, a 42-year-old Chinese immigrant chef, was injured in a brutal attack on a New York City subway. A later development was US Issues Strong Warning to Iran Amid Tensions Over Oil Network. Most recently, the family of Liang 'Jacky' Jie Cai, a Chinese chef who was killed in a subway attack in New York City, has arrived in the US for his funeral.",
+      "summary": "Liang Jie Cai, a 42-year-old Chinese immigrant chef, was injured in a brutal attack on a New York City subway. A later development was Charges Filed in Fatal Subway Beating of Chef Liang Jie Cai. Most recently, a 17-year-old has pleaded not guilty to charges including second-degree murder in the fatal beating of chef Jacky Liang on a New York City subway platform.",
       "key_developments": [
         {
           "development_id": "story_c7ba329e96d39c4b",
@@ -944,9 +1044,9 @@
           "title": "Chef Injured in NYC Subway Attack; 12-Year-Old Charged"
         },
         {
-          "development_id": "story_878b6b687d8e1b8f",
+          "development_id": "story_c4449c14121b19d5",
           "date": "2026-12-08",
-          "title": "Three Teens Charged with Murder in NYC Subway Beating Death of Chef Jacky Liang"
+          "title": "Murder Charges Filed Against Teens in Subway Killing of Chef Liang Jie Cai"
         },
         {
           "development_id": "story_3fbb5941088abc51",
@@ -954,9 +1054,9 @@
           "title": "Protests Erupt as Teen Charged in Jacky Liang Killing Appears in Court"
         },
         {
-          "development_id": "story_41cc93076ed00194",
-          "date": "2026-12-13",
-          "title": "Family of Slain Chinese Chef Arrives in the US for Funeral"
+          "development_id": "story_7cec17d9d14584d4",
+          "date": "2026-12-15",
+          "title": "Teen Charged in Subway Beating of Jacky Liang Pleads Not Guilty"
         }
       ],
       "sources": [
@@ -1109,9 +1209,33 @@
           "source": "NBC News",
           "link": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "New video shown in fatal NYC subway beating of Jacky Liang",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/video/latest-on-court-proceedings-in-fatal-nyc-subway-beating-of-1",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Teenager pleads not guilty to murder in NY subway attack",
+          "source": "RTE News",
+          "link": "https://www.rte.ie/news/world/2026/1215/1602926-us-subway-death-court",
+          "source_bias": "center"
+        },
+        {
+          "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
+          "source": "Fox News",
+          "link": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating",
+          "source_bias": "right"
         }
       ],
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-15",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
@@ -1139,7 +1263,7 @@
         "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
         "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
         "relationship": "related_topic",
-        "confidence": 0.862,
+        "confidence": 0.86,
         "shared_entities": [
           "donald_trump",
           "germany",
@@ -1147,6 +1271,20 @@
           "israel",
           "united",
           "us"
+        ]
+      },
+      {
+        "event_id": "event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593",
+        "title": "Gadi Eisenkot Emerges as Frontrunner to Form Israeli Government",
+        "relationship": "related_topic",
+        "confidence": 0.839,
+        "shared_entities": [
+          "arab",
+          "donald_trump",
+          "gadi_eisenkot",
+          "germany",
+          "israel",
+          "protest_erupt"
         ]
       },
       {
@@ -1160,19 +1298,6 @@
           "liang_jie",
           "nationwide_rallie",
           "united"
-        ]
-      },
-      {
-        "event_id": "event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae",
-        "title": "Protests Erupt in India Demanding Resignation of Election Chief",
-        "relationship": "related_topic",
-        "confidence": 0.8,
-        "shared_entities": [
-          "israel",
-          "israel_hundred",
-          "president",
-          "protest_erupt",
-          "year-old"
         ]
       }
     ],
@@ -1200,92 +1325,85 @@
       "available": true,
       "title": "About NYC Subway Violence",
       "subject": "NYC Subway Violence",
-      "summary": "This event concerns the November 25, 2026 assault of Brooklyn chef Liang Jie Cai, also known as Jacky Liang, in the New York City subway system and his death from the resulting injuries on December 4. It has prompted a criminal case in Brooklyn and public calls for accountability and subway safety; charges are allegations unless and until proven in court.",
+      "summary": "This event concerns the fatal beating of Jie Cai “Jacky” Liang, a 42-year-old chef, after an alleged confrontation on a Brooklyn subway train and platform on November 25, 2026. The case has drawn attention both because the defendants were youths and because it has prompted wider discussion of passenger safety and youth-crime procedures in New York City.",
       "facts": [
         {
-          "label": "Incident date and location",
-          "value": "City officials said Liang was attacked on a subway platform on November 25, 2026, after leaving work; reporting identifies the location as the Fort Hamilton Parkway station in Brooklyn.",
+          "label": "Incident and death",
+          "value": "According to the Brooklyn District Attorney, Liang was attacked after leaving a D train at Fort Hamilton Parkway station in Brooklyn on November 25, 2026, and died on December 4 from complications of multiple blunt-force injuries to the head; the city Medical Examiner ruled the death a homicide.",
           "source_ids": [
-            "o1",
-            "o2"
-          ]
-        },
-        {
-          "label": "Victim",
-          "value": "Liang Jie Cai (Jacky Liang), a Brooklyn chef, died on December 4, 2026, after being hospitalized with injuries from the assault.",
-          "source_ids": [
-            "o3",
             "o1"
           ]
         },
         {
-          "label": "Initial criminal case",
-          "value": "On December 4, the Brooklyn District Attorney said a grand jury had indicted a 17-year-old, identified as N.G., on a top count of second-degree attempted murder in connection with the beating; the office said it intended to seek second-degree murder charges after completion of the medical examiner's report.",
+          "label": "Criminal case status",
+          "value": "As of December 15, 2026, a 17-year-old defendant had been arraigned on an indictment including two counts of second-degree murder and was ordered to remain in Supreme Court; the DA stated that the cases involving two other alleged participants were being handled in Family Court.",
           "source_ids": [
-            "o3"
+            "o1"
           ]
         },
         {
-          "label": "Jurisdiction",
-          "value": "The prosecution is being handled by the Kings County (Brooklyn) District Attorney's Office, and the initially announced next court date was December 14, 2026, in Brooklyn Supreme Court Part YP1.",
+          "label": "Presumption of innocence",
+          "value": "The Brooklyn District Attorney’s Office states that an indictment is an accusation, not proof of guilt. The adult-court defendant’s next listed court date was February 8, 2027.",
           "source_ids": [
-            "o3"
+            "o1"
           ]
         },
         {
-          "label": "Broader transit context",
-          "value": "The NYC subway is policed by the NYPD; the department reported that felony assault and grand larceny were the principal drivers of transit major crime in 2026 through the third quarter.",
+          "label": "Youth-case framework",
+          "value": "New York generally treats 16- and 17-year-olds accused of felonies as adolescent offenders whose cases begin in the Youth Part of Supreme Court, while juvenile-delinquency matters are handled in Family Court and are confidential; case handling depends on age and alleged offense.",
           "source_ids": [
-            "o4"
+            "o2"
+          ]
+        },
+        {
+          "label": "Transit-crime reporting",
+          "value": "The NYPD publishes monthly and annual complaint and arrest reports for offenses in transit jurisdiction, broken down by transit district and precinct; those systemwide data provide context but do not determine the facts or legal outcome of an individual case.",
+          "source_ids": [
+            "o3"
           ]
         }
       ],
-      "scope_note": "The selected Muninn timeline follows the reported assault, Liang's death, public response, and charging developments in this case; it does not attempt to catalog all New York City subway crime or every related policy and court development.",
+      "scope_note": "The selected Muninn timeline follows the Liang case’s charging, court, and public-response developments; it does not constitute a complete account of all violence, crime data, policy responses, or legal proceedings in the NYC subway system.",
       "sources": [
-        {
-          "title": "Nyc",
-          "publisher": "Nyc",
-          "url": "https://council.nyc.gov/press/2026/12/04/3409/",
-          "source_type": "primary",
-          "id": "o1"
-        },
-        {
-          "title": "AP News",
-          "publisher": "AP News",
-          "url": "https://apnews.com/article/938481103c649846969bd1b281ade301",
-          "source_type": "reporting",
-          "id": "o2"
-        },
         {
           "title": "Brooklynda",
           "publisher": "Brooklynda",
-          "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+          "url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
           "source_type": "reporting",
-          "id": "o3"
+          "id": "o1"
+        },
+        {
+          "title": "Nycourts",
+          "publisher": "Nycourts",
+          "url": "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency",
+          "source_type": "primary",
+          "id": "o2"
         },
         {
           "title": "Nyc",
           "publisher": "Nyc",
-          "url": "https://www.nyc.gov/site/nypd/news/PR015/nypd-fewest-shooting-incidents-shooting-victims-murders-recorded-history-for",
+          "url": "https://home4.nyc.gov/site/nypd/stats/reports-analysis/transit-bus.page",
           "source_type": "primary",
-          "id": "o4"
+          "id": "o3"
         }
       ],
       "publisher_count": 3,
-      "generated_at": "2026-12-08T02:50:47.360304+00:00",
-      "expires_at": "2026-12-15T02:50:47.360304+00:00",
+      "generated_at": "2026-12-15T10:36:57.622107+00:00",
+      "expires_at": "2026-12-22T10:36:57.622107+00:00",
       "model": "gpt-5.6-terra",
       "provenance": "openai_web_search_source_grounded_event_overview_v1"
     },
     "search_tokens": [
       "12-year-old",
       "15-year-old",
+      "17-year-old",
       "2026",
       "42-second",
       "42-year-old",
       "accused",
       "across",
       "action",
+      "adult",
       "afd-led",
       "aged",
       "aggression",
@@ -1368,6 +1486,7 @@
       "group",
       "grows",
       "guard",
+      "guilty",
       "home",
       "honor",
       "hundred",
@@ -1411,8 +1530,10 @@
       "national",
       "nationwide",
       "network",
+      "newly",
       "november",
       "observe",
+      "occurred",
       "oil",
       "oppose",
       "organizing",
@@ -1424,6 +1545,8 @@
       "party",
       "patrol",
       "platform",
+      "plead",
+      "pleaded",
       "potential",
       "prompted",
       "prompting",
@@ -1438,6 +1561,7 @@
       "reflect",
       "regarding",
       "regional",
+      "released",
       "remembrance",
       "repercussion",
       "reporter",
@@ -1448,8 +1572,10 @@
       "right-wing",
       "saxony-anhalt",
       "scott",
+      "second-degree",
       "secretary",
       "severely",
+      "shows",
       "significant",
       "silence",
       "slain",
@@ -1460,6 +1586,8 @@
       "subway",
       "succumbed",
       "suggesting",
+      "surrounding",
+      "surveillance",
       "suspect",
       "system",
       "targeting",
@@ -1476,6 +1604,7 @@
       "travel",
       "treasury",
       "trial",
+      "tried",
       "trump",
       "united",
       "upgraded",
@@ -1495,6 +1624,7 @@
       "would",
       "york",
       "yorker",
+      "young",
       "zohran"
     ],
     "entities": [
@@ -1536,6 +1666,7 @@
       "liang_jacky",
       "liang_jie",
       "liang_killing",
+      "liang_plead",
       "liang_victim",
       "magdeburg",
       "march_across",
@@ -1545,10 +1676,12 @@
       "national",
       "national_guard",
       "nationwide_rallie",
+      "not_guilty",
       "november.",
       "november._cai",
       "nyc",
       "nyc_subway",
+      "plead_not",
       "potential_afd-led",
       "president",
       "protest_erupt",
@@ -1572,20 +1705,20 @@
       "yorker_honor",
       "zohran_mamdani"
     ],
-    "search_text": "12-year-old 15-year-old 2026 42-second 42-year-old accused across across_brooklyn action afd afd-led aged aggression aimed allie also alternative among appear appeared approved arab arguing arrive arrived assault assaulted attack attacked attention awareness backing beating bessent both bridge brooklyn brooklyn_bridge brutal calls case chanted charge charge_filed charged charged_liang chef chef_arrive chef_jacky chef_liang china china_chef circulated city._participant commemorate commemorate_jacky communitie community composition confronted connection court courthouse death december defense delayed demonstration demonstrator devastating discontent dismissed donald donald_trump drawn effort eisenkot eisenkot_proposed erupt establish expressing face facilitated faction family far-right fatal fatal_subway figure filed first force formation frustration funeral gadi gadi_eisenkot gathered germany germany_afd girl graphic grief group grows guard home honor honor_chef hundred immigrant incident include including increase individual injured injurie involved iran israel israel_hundred israel_knesset issue issue_strong issued jacky jacky_jie jacky_liang jerusalem jie_cai joint justice killed killing killing_appear knesset later leading left liang liang_jacky liang_jie liang_killing liang_victim life local magdeburg mamdani march march_across marched mayor mayor_zohran meanwhile meanwhile_iran media milestone moment mother murder murder_charge national national_guard nationwide nationwide_rallie network november november. november._cai nyc nyc_subway observe oil oppose organizing outcry outrage outside participant partie party patrol platform potential potential_afd-led president prompted prompting proposed protest protest_erupt protester provoking public raise rallie rallie_commemorate reality reflect regarding regional remembrance repercussion reporter request response returning riding right-wing saxony-anhalt saxony-anhalt. scott scott_bessent secretary secretary_scott severely significant silence slain slain_china social sparked stated strong strong_warning subway subway_beating subway_killing succumbed suggesting suspect system targeting teen teen_charged teenager teens teens_charged tension threat three time touch train transit travel treasury treasury_secretary trial trump united upgraded us variou victim video violence visa warning week when which while whose widespread work would year-old year-old_charged york york_city. yorker yorker_honor zohran zohran_mamdani"
+    "search_text": "12-year-old 15-year-old 17-year-old 2026 42-second 42-year-old accused across across_brooklyn action adult afd afd-led aged aggression aimed allie also alternative among appear appeared approved arab arguing arrive arrived assault assaulted attack attacked attention awareness backing beating bessent both bridge brooklyn brooklyn_bridge brutal calls case chanted charge charge_filed charged charged_liang chef chef_arrive chef_jacky chef_liang china china_chef circulated city._participant commemorate commemorate_jacky communitie community composition confronted connection court courthouse death december defense delayed demonstration demonstrator devastating discontent dismissed donald donald_trump drawn effort eisenkot eisenkot_proposed erupt establish expressing face facilitated faction family far-right fatal fatal_subway figure filed first force formation frustration funeral gadi gadi_eisenkot gathered germany germany_afd girl graphic grief group grows guard guilty home honor honor_chef hundred immigrant incident include including increase individual injured injurie involved iran israel israel_hundred israel_knesset issue issue_strong issued jacky jacky_jie jacky_liang jerusalem jie_cai joint justice killed killing killing_appear knesset later leading left liang liang_jacky liang_jie liang_killing liang_plead liang_victim life local magdeburg mamdani march march_across marched mayor mayor_zohran meanwhile meanwhile_iran media milestone moment mother murder murder_charge national national_guard nationwide nationwide_rallie network newly not_guilty november november. november._cai nyc nyc_subway observe occurred oil oppose organizing outcry outrage outside participant partie party patrol platform plead plead_not pleaded potential potential_afd-led president prompted prompting proposed protest protest_erupt protester provoking public raise rallie rallie_commemorate reality reflect regarding regional released remembrance repercussion reporter request response returning riding right-wing saxony-anhalt saxony-anhalt. scott scott_bessent second-degree secretary secretary_scott severely shows significant silence slain slain_china social sparked stated strong strong_warning subway subway_beating subway_killing succumbed suggesting surrounding surveillance suspect system targeting teen teen_charged teenager teens teens_charged tension threat three time touch train transit travel treasury treasury_secretary trial tried trump united upgraded us variou victim video violence visa warning week when which while whose widespread work would year-old year-old_charged york york_city. yorker yorker_honor young zohran zohran_mamdani"
   },
   "related_events": [
     {
       "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
       "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Trump Expresses Discontent Over Houthi Attacks on Saudi Arabia.",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is G20 Summit: Trump Advocates Respect for Putin Amid Criticism from European Leaders.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-14",
-      "development_count": 156,
-      "latest_title": "Trump Expresses Discontent Over Houthi Attacks on Saudi Arabia",
+      "last_seen_at": "2026-12-15",
+      "development_count": 159,
+      "latest_title": "G20 Summit: Trump Advocates Respect for Putin Amid Criticism from European Leaders",
       "topic_label": "Iran War",
       "hero_image": {
         "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
@@ -1644,20 +1777,20 @@
       "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
     },
     {
-      "event_id": "event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae",
-      "title": "Protests Erupt in India Demanding Resignation of Election Chief",
-      "summary": "Muninn first tracked this thread on 2026-09-25: Protests Erupt in India Demanding Resignation of Election Chief. The latest development is French PM Uses Constitutional Power to Pass Social Security Bill Without Vote.",
+      "event_id": "event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593",
+      "title": "Gadi Eisenkot Emerges as Frontrunner to Form Israeli Government",
+      "summary": "Muninn first tracked this thread on 2026-11-06: Gadi Eisenkot Emerges as Frontrunner to Form Israeli Government. The latest development is Protests Erupt Ahead of G20 Summit Calling for Action on Poverty and Inequality.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
-      "first_seen_at": "2026-09-25",
-      "last_seen_at": "2026-12-08",
-      "development_count": 20,
-      "latest_title": "French PM Uses Constitutional Power to Pass Social Security Bill Without Vote",
-      "topic_label": "India Elections",
+      "first_seen_at": "2026-11-06",
+      "last_seen_at": "2026-12-15",
+      "development_count": 15,
+      "latest_title": "Protests Erupt Ahead of G20 Summit Calling for Action on Poverty and Inequality",
+      "topic_label": "Israeli Politics",
       "hero_image": {
-        "url": "/Current_news/generated/events/event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae.jpg",
+        "url": "/Current_news/generated/events/event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593.jpg",
         "source": "Muninn AI illustration",
         "author": "OpenAI GPT Image 2",
         "license": "AI-generated content",
@@ -1675,7 +1808,7 @@
         "focal_tall_x": 0.5,
         "focal_tall_y": 0.48
       },
-      "href": "/timeline.html?event=event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae"
+      "href": "/timeline.html?event=event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593"
     }
   ]
 }
