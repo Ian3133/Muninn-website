@@ -15,7 +15,7 @@
     "summary": "Donald Trump and Vladimir Putin met in China, shaking hands as they prepare for their first trilateral talks with Chinese President Xi Jinping. The meeting comes amid discussions on global security, energy, and finance. While the Kremlin indicated an informal meeting took place, it remains unclear how the ongoing war in Ukraine will be addressed during the talks.",
     "status": "active",
     "first_seen_at": "2026-11-18",
-    "last_seen_at": "2026-12-11",
+    "last_seen_at": "2026-12-16",
     "timeline": [
       {
         "development_id": "story_064bfdd36d6437d4",
@@ -511,15 +511,86 @@
         "first_seen_at": "2026-12-11",
         "last_seen_at": "2026-12-11",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_b231498399d5ff81",
+        "daily_story_id": "story_b231498399d5ff81",
+        "date": "2026-12-16",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Xi Jinping Reports Trump Offered to Increase US Chip Exports to China",
+        "summary": "During a dinner at the G20 summit, Xi Jinping stated that Donald Trump expressed the US willingness to enhance computing chip exports to China. Trump also conveyed that he does not support the views and actions of Taiwan's leader.",
+        "topic_label": "US-China Relations",
+        "development_type": "diplomacy",
+        "key_facts": [
+          "Xi Jinping reported Trump offered to boost US chip exports to China.",
+          "Trump does not support Taiwan's leader's views and actions."
+        ],
+        "source_count": 2,
+        "sources": [
+          "AP News",
+          "NBC News"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaE15M1FhcVpCeHdhMEM2TEZSTU85NVk1R0kwZWFCU1lFQ2Nsd0pMLWJ0bVNHa0dsWkIzdGtvTzNvc0U3MHdHY0dkX081WWNPeXZvTEhTNFdGVkNzVHdKNzlzbk4wazhZa01oYmlxc3ZHODB1NWpMZUpMeXhMb0wyeUlCbU1VTVdXQUFZSlpGa2NSZ2RmcFdR?oc=5",
+          "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870"
+        ],
+        "source_details": [
+          {
+            "title": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China",
+            "source": "AP News",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaE15M1FhcVpCeHdhMEM2TEZSTU85NVk1R0kwZWFCU1lFQ2Nsd0pMLWJ0bVNHa0dsWkIzdGtvTzNvc0U3MHdHY0dkX081WWNPeXZvTEhTNFdGVkNzVHdKNzlzbk4wazhZa01oYmlxc3ZHODB1NWpMZUpMeXhMb0wyeUlCbU1VTVdXQUFZSlpGa2NSZ2RmcFdR?oc=5",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
+            "source": "NBC News",
+            "link": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_01109e4df313ea94",
+          "shared_tokens": [
+            "china",
+            "donald",
+            "jinping",
+            "leader",
+            "relation",
+            "summit",
+            "trump",
+            "us-china"
+          ],
+          "shared_entities": [
+            "china",
+            "donald_trump",
+            "us",
+            "us-china",
+            "us-china_relation"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-16",
+        "last_seen_at": "2026-12-16",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 6,
+      "public_development_count": 7,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Nvidia Announces Changes to AI Chip Sales to Prevent Diversion to China",
-    "latest_summary": "Nvidia's founder Jensen Huang announced a comprehensive overhaul of the company's AI chip supply chain to prevent sensitive technology from being diverted to China. The new measures will include physical inspections and monitoring of equipment locations, as well as requiring cloud providers to identify end users and secure necessary US export licenses. Huang emphasized that mere compliance is insufficient for safeguarding advanced AI systems.",
+    "latest_title": "Xi Jinping Reports Trump Offered to Increase US Chip Exports to China",
+    "latest_summary": "During a dinner at the G20 summit, Xi Jinping stated that Donald Trump expressed the US willingness to enhance computing chip exports to China. Trump also conveyed that he does not support the views and actions of Taiwan's leader.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -529,32 +600,30 @@
       "display_title": "Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China Timeline",
       "milestone_development_ids": [
         "story_064bfdd36d6437d4",
-        "story_01109e4df313ea94",
         "story_ae86f9c9de31e6d7",
-        "story_d896ecc3d5d6f500",
         "story_fe253678e176dfe8",
-        "story_835e0b1280072df2"
+        "story_b231498399d5ff81"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-11",
-      "development_count": 6,
-      "coverage_packet_count": 6,
-      "date_count": 6,
-      "source_count": 22,
-      "independent_source_count": 13,
+      "summary_updated_at": "2026-12-16",
+      "development_count": 7,
+      "coverage_packet_count": 7,
+      "date_count": 7,
+      "source_count": 24,
+      "independent_source_count": 14,
       "first_date": "2026-11-18",
-      "latest_date": "2026-12-11",
-      "latest_update_title": "Nvidia Announces Changes to AI Chip Sales to Prevent Diversion to China",
+      "latest_date": "2026-12-16",
+      "latest_update_title": "Xi Jinping Reports Trump Offered to Increase US Chip Exports to China",
       "coverage_score": 1.0,
-      "recency_score": 0.583,
-      "rank_score": 0.758,
-      "context_summary": "Muninn first tracked this thread on 2026-11-18: Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China. The latest development is Nvidia Announces Changes to AI Chip Sales to Prevent Diversion to China.",
-      "cta_label": "Explore 6 developments"
+      "recency_score": 1.0,
+      "rank_score": 1.0,
+      "context_summary": "Muninn first tracked this thread on 2026-11-18: Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China. The latest development is Xi Jinping Reports Trump Offered to Increase US Chip Exports to China.",
+      "cta_label": "Explore 7 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Donald Trump and Vladimir Putin met in China, shaking hands as they prepare for their first trilateral talks with Chinese President Xi Jinping. A later development was Nvidia CEO Acknowledges Chip Diversion to China Amid National Security Concerns. Most recently, nvidia's founder Jensen Huang announced a comprehensive overhaul of the company's AI chip supply chain to prevent sensitive technology from being diverted to China.",
+      "summary": "Donald Trump and Vladimir Putin met in China, shaking hands as they prepare for their first trilateral talks with Chinese President Xi Jinping. A later development was Nvidia CEO Acknowledges Chip Diversion to China Amid National Security Concerns. Most recently, during a dinner at the G20 summit, Xi Jinping stated that Donald Trump expressed the US willingness to enhance computing chip exports to China.",
       "key_developments": [
         {
           "development_id": "story_064bfdd36d6437d4",
@@ -562,19 +631,9 @@
           "title": "Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China"
         },
         {
-          "development_id": "story_01109e4df313ea94",
-          "date": "2026-11-19",
-          "title": "Leaders of China, US, and Russia Hold Historic Trilateral Talks in Shenzhen"
-        },
-        {
           "development_id": "story_ae86f9c9de31e6d7",
           "date": "2026-11-20",
           "title": "Trump Highlights Relationships with Xi and Putin After Trilateral Meeting"
-        },
-        {
-          "development_id": "story_d896ecc3d5d6f500",
-          "date": "2026-12-02",
-          "title": "Nvidia CEO Acknowledges Chip Diversion to China Amid National Security Concerns"
         },
         {
           "development_id": "story_fe253678e176dfe8",
@@ -582,9 +641,9 @@
           "title": "Nvidia CEO Jensen Huang Testifies on China and Chip Sales Amid National Security Concerns"
         },
         {
-          "development_id": "story_835e0b1280072df2",
-          "date": "2026-12-11",
-          "title": "Nvidia Announces Changes to AI Chip Sales to Prevent Diversion to China"
+          "development_id": "story_b231498399d5ff81",
+          "date": "2026-12-16",
+          "title": "Xi Jinping Reports Trump Offered to Increase US Chip Exports to China"
         }
       ],
       "sources": [
@@ -719,9 +778,21 @@
           "source": "France 24",
           "link": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaE15M1FhcVpCeHdhMEM2TEZSTU85NVk1R0kwZWFCU1lFQ2Nsd0pMLWJ0bVNHa0dsWkIzdGtvTzNvc0U3MHdHY0dkX081WWNPeXZvTEhTNFdGVkNzVHdKNzlzbk4wazhZa01oYmlxc3ZHODB1NWpMZUpMeXhMb0wyeUlCbU1VTVdXQUFZSlpGa2NSZ2RmcFdR?oc=5",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-11",
+      "updated_at": "2026-12-16",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
@@ -732,9 +803,11 @@
         "relationship": "related_topic",
         "confidence": 0.95,
         "shared_entities": [
+          "ai",
           "china",
           "china.",
           "donald_trump",
+          "g20",
           "prevent",
           "russia",
           "security_concern",
@@ -767,10 +840,25 @@
         ]
       },
       {
+        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+        "relationship": "related_topic",
+        "confidence": 0.909,
+        "shared_entities": [
+          "ai",
+          "donald_trump",
+          "g20",
+          "russia",
+          "ukraine",
+          "us",
+          "vladimir_putin"
+        ]
+      },
+      {
         "event_id": "event_nvidia-board-uninterested-in-jensen-huang-s_6ccd9adb23",
         "title": "Nvidia Board Uninterested in Jensen Huang's Return Amid Support from Trump",
         "relationship": "related_topic",
-        "confidence": 0.883,
+        "confidence": 0.892,
         "shared_entities": [
           "ceo",
           "ceo_jensen",
@@ -779,20 +867,6 @@
           "jensen_huang",
           "nvidia_ceo",
           "us"
-        ]
-      },
-      {
-        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
-        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-        "relationship": "related_topic",
-        "confidence": 0.867,
-        "shared_entities": [
-          "ai",
-          "donald_trump",
-          "russia",
-          "ukraine",
-          "us",
-          "vladimir_putin"
         ]
       }
     ],
@@ -911,6 +985,7 @@
       "acknowledge",
       "acknowledged",
       "acknowledging",
+      "action",
       "addressed",
       "admission",
       "advanced",
@@ -918,6 +993,7 @@
       "agreement",
       "ahead",
       "alleged",
+      "also",
       "although",
       "announce",
       "announced",
@@ -939,30 +1015,37 @@
       "company",
       "compliance",
       "comprehensive",
+      "computing",
       "concern",
       "concrete",
       "conference",
       "connection",
       "contrast",
       "convened",
+      "conveyed",
       "cooperation",
       "current",
       "described",
       "detail",
+      "dinner",
       "discussion",
       "diversion",
       "diverted",
+      "does",
       "donald",
       "emphasized",
       "energy",
+      "enhance",
       "equipment",
       "escalated",
       "export",
+      "expressed",
       "fantastic",
       "finance",
       "first",
       "founder",
       "fruitful",
+      "g20",
       "global",
       "guardrail",
       "hands",
@@ -974,6 +1057,7 @@
       "identify",
       "implication",
       "include",
+      "increase",
       "indicated",
       "informal",
       "inspection",
@@ -1002,6 +1086,7 @@
       "noted",
       "november",
       "nvidia",
+      "offered",
       "ongoing",
       "open",
       "outcome",
@@ -1046,9 +1131,11 @@
       "situation",
       "smuggling",
       "some",
+      "stated",
       "statement",
       "summit",
       "supply",
+      "support",
       "suspected",
       "system",
       "taiwan",
@@ -1068,11 +1155,13 @@
       "unresolved",
       "us-china",
       "users",
+      "views",
       "vladimir",
       "war",
       "well",
       "while",
-      "willful"
+      "willful",
+      "willingness"
     ],
     "entities": [
       "acknowledge_chip",
@@ -1082,17 +1171,21 @@
       "ceo_jensen",
       "china",
       "china.",
+      "china._trump",
       "china_donald",
       "china_nvidia",
       "chip_diversion",
+      "chip_export",
       "chip_sales",
       "concern_jensen",
       "donald_trump",
+      "g20",
       "highlight_relationship",
       "historic_trilateral",
       "hold_historic",
       "huang_ceo",
       "huang_testifie",
+      "increase",
       "jensen_huang",
       "meet_ahead",
       "national_security",
@@ -1110,13 +1203,14 @@
       "trilateral_meeting",
       "trilateral_talks",
       "trump_highlight",
+      "trump_offered",
       "u.s.-china",
       "ukraine",
       "us",
       "us-china",
       "vladimir_putin"
     ],
-    "search_text": "2026 accusing acknowledge acknowledge_chip acknowledged acknowledging addressed admission advanced affecting agreement ahead ai alleged although announce announced appear artificial associated blindness both broader candid ceo ceo_acknowledge ceo_jensen chain change china china. china_donald china_nvidia chip chip_diversion chip_sales chips closed-door cloud comes company compliance comprehensive concern concern_jensen concrete conference connection contrast convened cooperation current described detail discussion diversion diverted donald donald_trump emphasized energy equipment escalated export fantastic finance first founder fruitful global guardrail hands highlight highlight_relationship highlighted historic historic_trilateral hold hold_historic huang huang_ceo huang_testifie identify implication include indicated informal inspection insufficient intelligence investigation issue jensen jensen_huang jinping joint kremlin leader license like limited location made measure meet meet_ahead meeting mere monitoring national national_security necessary need noted november nvidia nvidia._nvidia nvidia_ceo ongoing open outcome overhaul part particularly peace physical place prepare press prevent prevent_diversion previou provided provider putin putin_meet race raised raising reached recently regarding relationship remain remark reportedly requiring risks russia russia_hold safeguard safeguarding sales same scandal secure security security_concern sensitive session shaking shenzhen shenzhen_china significant situation smuggling some statement summit supply suspected system taiwan talks technology tension testifie testified they took topic trade trilateral trilateral_meeting trilateral_talks trump trump_highlight u.s.-china ukraine unclear unresolved us us-china users vladimir vladimir_putin war well while willful"
+    "search_text": "2026 accusing acknowledge acknowledge_chip acknowledged acknowledging action addressed admission advanced affecting agreement ahead ai alleged also although announce announced appear artificial associated blindness both broader candid ceo ceo_acknowledge ceo_jensen chain change china china. china._trump china_donald china_nvidia chip chip_diversion chip_export chip_sales chips closed-door cloud comes company compliance comprehensive computing concern concern_jensen concrete conference connection contrast convened conveyed cooperation current described detail dinner discussion diversion diverted does donald donald_trump emphasized energy enhance equipment escalated export expressed fantastic finance first founder fruitful g20 global guardrail hands highlight highlight_relationship highlighted historic historic_trilateral hold hold_historic huang huang_ceo huang_testifie identify implication include increase indicated informal inspection insufficient intelligence investigation issue jensen jensen_huang jinping joint kremlin leader license like limited location made measure meet meet_ahead meeting mere monitoring national national_security necessary need noted november nvidia nvidia._nvidia nvidia_ceo offered ongoing open outcome overhaul part particularly peace physical place prepare press prevent prevent_diversion previou provided provider putin putin_meet race raised raising reached recently regarding relationship remain remark reportedly requiring risks russia russia_hold safeguard safeguarding sales same scandal secure security security_concern sensitive session shaking shenzhen shenzhen_china significant situation smuggling some stated statement summit supply support suspected system taiwan talks technology tension testifie testified they took topic trade trilateral trilateral_meeting trilateral_talks trump trump_highlight trump_offered u.s.-china ukraine unclear unresolved us us-china users views vladimir vladimir_putin war well while willful willingness"
   },
   "related_events": [
     {
@@ -1128,7 +1222,7 @@
       "stage_label": "Timeline",
       "first_seen_at": "2026-07-22",
       "last_seen_at": "2026-12-16",
-      "development_count": 162,
+      "development_count": 163,
       "latest_title": "Missile Strike in Kyiv Results in Seven Deaths Amid Peace Efforts",
       "topic_label": "Iran War",
       "hero_image": {
@@ -1188,40 +1282,6 @@
       "href": "/timeline.html?event=event_nvidia-investigates-ceo-s-relationship-with_f4d884be95"
     },
     {
-      "event_id": "event_nvidia-board-uninterested-in-jensen-huang-s_6ccd9adb23",
-      "title": "Nvidia Board Uninterested in Jensen Huang's Return Amid Support from Trump",
-      "summary": "Muninn first tracked this thread on 2026-11-16: Nvidia Board Uninterested in Jensen Huang's Return Amid Support from Trump. The latest development is Nvidia CEO Confirms Meeting with Alleged Chinese Spy During Trump Visit.",
-      "activity_status": "active",
-      "stage": "developing_event",
-      "stage_label": "Developing event",
-      "first_seen_at": "2026-11-16",
-      "last_seen_at": "2026-12-05",
-      "development_count": 3,
-      "latest_title": "Nvidia CEO Confirms Meeting with Alleged Chinese Spy During Trump Visit",
-      "topic_label": "",
-      "hero_image": {
-        "url": "/Current_news/generated/events/event_nvidia-board-uninterested-in-jensen-huang-s_6ccd9adb23.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_nvidia-board-uninterested-in-jensen-huang-s_6ccd9adb23.jpg",
-        "source": "Muninn AI illustration",
-        "author": "OpenAI GPT Image 2",
-        "license": "AI-generated content",
-        "image_role": "illustrative",
-        "image_role_label": "AI illustration",
-        "is_ai_generated": true,
-        "generation_model": "gpt-image-2",
-        "generation_quality": "low",
-        "safe_to_crop": true,
-        "allows_crop": true,
-        "focal_x": 0.5,
-        "focal_y": 0.48,
-        "focal_wide_x": 0.5,
-        "focal_wide_y": 0.48,
-        "focal_tall_x": 0.5,
-        "focal_tall_y": 0.48
-      },
-      "href": "/timeline.html?event=event_nvidia-board-uninterested-in-jensen-huang-s_6ccd9adb23"
-    },
-    {
       "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
       "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
       "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is G20 Summit Concludes Amidst Divisions Over Ukraine Conflict.",
@@ -1254,6 +1314,40 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
+    },
+    {
+      "event_id": "event_nvidia-board-uninterested-in-jensen-huang-s_6ccd9adb23",
+      "title": "Nvidia Board Uninterested in Jensen Huang's Return Amid Support from Trump",
+      "summary": "Muninn first tracked this thread on 2026-11-16: Nvidia Board Uninterested in Jensen Huang's Return Amid Support from Trump. The latest development is Nvidia CEO Confirms Meeting with Alleged Chinese Spy During Trump Visit.",
+      "activity_status": "active",
+      "stage": "developing_event",
+      "stage_label": "Developing event",
+      "first_seen_at": "2026-11-16",
+      "last_seen_at": "2026-12-05",
+      "development_count": 3,
+      "latest_title": "Nvidia CEO Confirms Meeting with Alleged Chinese Spy During Trump Visit",
+      "topic_label": "",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_nvidia-board-uninterested-in-jensen-huang-s_6ccd9adb23.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_nvidia-board-uninterested-in-jensen-huang-s_6ccd9adb23.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_nvidia-board-uninterested-in-jensen-huang-s_6ccd9adb23"
     }
   ]
 }
