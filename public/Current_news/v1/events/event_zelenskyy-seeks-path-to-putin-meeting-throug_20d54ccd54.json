@@ -15,7 +15,7 @@
     "summary": "Ukrainian President Volodymyr Zelenskyy expressed hope that upcoming talks in Abu Dhabi could pave the way for a meeting with Russian President Vladimir Putin. During a meeting in Berlin with German Chancellor Friedrich Merz, both leaders emphasized the importance of including the EU in peace negotiations with Russia. Merz voiced skepticism regarding Russia's commitment to a truce.",
     "status": "active",
     "first_seen_at": "2026-11-03",
-    "last_seen_at": "2026-12-11",
+    "last_seen_at": "2026-12-16",
     "timeline": [
       {
         "development_id": "story_ea6b4bf416a4de64",
@@ -441,15 +441,81 @@
         "first_seen_at": "2026-12-11",
         "last_seen_at": "2026-12-11",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_6fa7acabf9311123",
+        "daily_story_id": "story_6fa7acabf9311123",
+        "date": "2026-12-16",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Tech Companies Disrupt Russian Recruitment Efforts for Ukraine War",
+        "summary": "Tech companies Anthropic, OpenAI, and Meta reported that Russian recruiters were using their platforms to deceive young men from Africa and other regions into joining the fight in Ukraine. These companies have since taken action to dismantle the recruitment network that targeted foreign nationals for Russia's military.",
+        "topic_label": "Ukraine War",
+        "development_type": "development",
+        "key_facts": [
+          "Russian operators used AI to recruit foreigners for military service in Ukraine.",
+          "Recruitment efforts targeted young men from Africa and other regions.",
+          "Tech companies have disrupted the recruitment network."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "New York Times"
+        ],
+        "source_urls": [
+          "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+          "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss"
+        ],
+        "source_details": [
+          {
+            "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
+            "source": "New York Times",
+            "link": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_ea6b4bf416a4de64",
+          "shared_tokens": [
+            "russia",
+            "ukraine",
+            "war"
+          ],
+          "shared_entities": [
+            "russia",
+            "ukraine",
+            "ukraine_war",
+            "war_ukraine"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-16",
+        "last_seen_at": "2026-12-16",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 6,
+      "public_development_count": 7,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Putin Avoids Timeline for Ending Ukraine Conflict During Year-End Conference",
-    "latest_summary": "During his annual end-of-year news conference, Russian President Vladimir Putin did not provide a timeline for the conclusion of the Ukraine war. He emphasized the need to strengthen military defenses in the Kaliningrad exclave and reiterated Russia's nuclear capabilities, amidst ongoing tensions with NATO. Putin also discussed the challenges of negotiations and mentioned the goal of controlling the entire Donetsk region of Ukraine.",
+    "latest_title": "Tech Companies Disrupt Russian Recruitment Efforts for Ukraine War",
+    "latest_summary": "Tech companies Anthropic, OpenAI, and Meta reported that Russian recruiters were using their platforms to deceive young men from Africa and other regions into joining the fight in Ukraine. These companies have since taken action to dismantle the recruitment network that targeted foreign nationals for Russia's military.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -459,32 +525,30 @@
       "display_title": "Zelenskyy Seeks Path to Putin Meeting Through Abu Dhabi Talks Timeline",
       "milestone_development_ids": [
         "story_ea6b4bf416a4de64",
-        "story_63e20116c46db5f8",
         "story_84364f92107a317c",
-        "story_46dac66feed06693",
         "story_e0ebf9f1e151ed67",
-        "story_ac324520e505af60"
+        "story_6fa7acabf9311123"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-11",
-      "development_count": 6,
-      "coverage_packet_count": 6,
-      "date_count": 6,
-      "source_count": 14,
-      "independent_source_count": 11,
+      "summary_updated_at": "2026-12-16",
+      "development_count": 7,
+      "coverage_packet_count": 7,
+      "date_count": 7,
+      "source_count": 16,
+      "independent_source_count": 12,
       "first_date": "2026-11-03",
-      "latest_date": "2026-12-11",
-      "latest_update_title": "Putin Avoids Timeline for Ending Ukraine Conflict During Year-End Conference",
+      "latest_date": "2026-12-16",
+      "latest_update_title": "Tech Companies Disrupt Russian Recruitment Efforts for Ukraine War",
       "coverage_score": 1.0,
-      "recency_score": 0.636,
-      "rank_score": 0.789,
-      "context_summary": "Muninn first tracked this thread on 2026-11-03: Zelenskyy Seeks Path to Putin Meeting Through Abu Dhabi Talks. The latest development is Putin Avoids Timeline for Ending Ukraine Conflict During Year-End Conference.",
-      "cta_label": "Explore 6 developments"
+      "recency_score": 1.0,
+      "rank_score": 1.0,
+      "context_summary": "Muninn first tracked this thread on 2026-11-03: Zelenskyy Seeks Path to Putin Meeting Through Abu Dhabi Talks. The latest development is Tech Companies Disrupt Russian Recruitment Efforts for Ukraine War.",
+      "cta_label": "Explore 7 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Ukrainian President Volodymyr Zelenskyy expressed hope that upcoming talks in Abu Dhabi could pave the way for a meeting with Russian President Vladimir Putin. A later development was Leaked Data Suggests Russian Military Death Toll in Ukraine Exceeds 490,000. Most recently, during his annual end-of-year news conference, Russian President Vladimir Putin did not provide a timeline for the conclusion of the Ukraine war.",
+      "summary": "Ukrainian President Volodymyr Zelenskyy expressed hope that upcoming talks in Abu Dhabi could pave the way for a meeting with Russian President Vladimir Putin. A later development was Leaked Data Suggests Russian Military Death Toll in Ukraine Exceeds 490,000. Most recently, tech companies Anthropic, OpenAI, and Meta reported that Russian recruiters were using their platforms to deceive young men from Africa and other regions into joining the fight in Ukraine.",
       "key_developments": [
         {
           "development_id": "story_ea6b4bf416a4de64",
@@ -492,19 +556,9 @@
           "title": "Zelenskyy Seeks Path to Putin Meeting Through Abu Dhabi Talks"
         },
         {
-          "development_id": "story_63e20116c46db5f8",
-          "date": "2026-11-20",
-          "title": "Poland Responds to Russian Airspace Violations During Military Exercises"
-        },
-        {
           "development_id": "story_84364f92107a317c",
           "date": "2026-11-21",
           "title": "Russian Missiles Land in Poland Amid NATO Exercises"
-        },
-        {
-          "development_id": "story_46dac66feed06693",
-          "date": "2026-11-25",
-          "title": "Leaked Data Suggests Russian Military Death Toll in Ukraine Exceeds 490,000"
         },
         {
           "development_id": "story_e0ebf9f1e151ed67",
@@ -512,9 +566,9 @@
           "title": "Russia Dismisses Claims of High Soldier Casualties in Ukraine War"
         },
         {
-          "development_id": "story_ac324520e505af60",
-          "date": "2026-12-11",
-          "title": "Putin Avoids Timeline for Ending Ukraine Conflict During Year-End Conference"
+          "development_id": "story_6fa7acabf9311123",
+          "date": "2026-12-16",
+          "title": "Tech Companies Disrupt Russian Recruitment Efforts for Ukraine War"
         }
       ],
       "sources": [
@@ -601,9 +655,21 @@
           "source": "France 24 - English",
           "link": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-11",
+      "updated_at": "2026-12-16",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
@@ -634,10 +700,24 @@
         ]
       },
       {
+        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+        "relationship": "related_topic",
+        "confidence": 0.883,
+        "shared_entities": [
+          "nato",
+          "russia",
+          "ukraine",
+          "ukraine.",
+          "vladimir_putin",
+          "volodymyr_zelenskyy"
+        ]
+      },
+      {
         "event_id": "event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea",
         "title": "Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse",
         "relationship": "related_topic",
-        "confidence": 0.87,
+        "confidence": 0.865,
         "shared_entities": [
           "donald_tusk",
           "russia",
@@ -648,23 +728,10 @@
         ]
       },
       {
-        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
-        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-        "relationship": "related_topic",
-        "confidence": 0.848,
-        "shared_entities": [
-          "nato",
-          "russia",
-          "ukraine",
-          "vladimir_putin",
-          "volodymyr_zelenskyy"
-        ]
-      },
-      {
         "event_id": "event_zelenskyy-criticizes-trump-s-friend-remark-a_499971846a",
         "title": "Zelenskyy Criticizes Trump's 'Friend' Remark About Putin, Urges US Pressure",
         "relationship": "related_topic",
-        "confidence": 0.782,
+        "confidence": 0.781,
         "shared_entities": [
           "russia",
           "ukraine",
@@ -794,12 +861,15 @@
       "490",
       "700",
       "acknowledged",
+      "action",
+      "africa",
       "airspace",
       "also",
       "although",
       "amidst",
       "analyse",
       "annual",
+      "anthropic",
       "avoid",
       "based",
       "berlin",
@@ -813,6 +883,7 @@
       "coincided",
       "comment",
       "commitment",
+      "companie",
       "conclusion",
       "condemned",
       "conference",
@@ -823,18 +894,22 @@
       "damage",
       "data",
       "death",
+      "deceive",
       "declined",
       "defense",
       "described",
       "dhabi",
       "died",
       "discussed",
+      "dismantle",
       "dismisse",
       "dismissed",
+      "disrupt",
       "dmitry",
       "donald",
       "donetsk",
       "drone",
+      "effort",
       "emphasized",
       "end-of-year",
       "ending",
@@ -845,7 +920,9 @@
       "exclave",
       "exercise",
       "expressed",
+      "fight",
       "figure",
+      "foreign",
       "friedrich",
       "german",
       "goal",
@@ -864,6 +941,7 @@
       "injurie",
       "intentional",
       "involving",
+      "joining",
       "kaliningrad",
       "killed",
       "kremlin",
@@ -878,19 +956,25 @@
       "meeting",
       "mentioned",
       "merz",
+      "meta",
       "military",
       "missile",
       "mission",
       "moscow",
+      "national",
       "nato",
       "need",
       "negotiation",
+      "network",
       "nuclear",
       "ongoing",
+      "openai",
+      "other",
       "path",
       "pave",
       "peace",
       "peskov",
+      "platform",
       "poland",
       "polish",
       "postwar",
@@ -900,6 +984,8 @@
       "provide",
       "provocation",
       "putin",
+      "recruiter",
+      "recruitment",
       "regarding",
       "region",
       "reiterated",
@@ -910,6 +996,7 @@
       "russia",
       "seeks",
       "significant",
+      "since",
       "skepticism",
       "soldier",
       "some",
@@ -919,7 +1006,10 @@
       "suggesting",
       "supporting",
       "suspected",
+      "taken",
       "talks",
+      "targeted",
+      "tech",
       "tension",
       "territory",
       "these",
@@ -932,6 +1022,7 @@
       "tusk",
       "ukraine",
       "upcoming",
+      "using",
       "variou",
       "violation",
       "vladimir",
@@ -940,18 +1031,23 @@
       "war",
       "which",
       "year-end",
+      "young",
       "zelenskyy"
     ],
     "entities": [
       "abu",
       "abu_dhabi",
+      "africa",
       "airspace_violation",
+      "anthropic_openai",
       "avoid_timeline",
       "berlin",
       "chancellor_friedrich",
+      "companie_disrupt",
       "data_suggest",
       "dhabi_talks",
       "dismisse_claim",
+      "disrupt_russia",
       "dmitry_peskov",
       "donald_tusk",
       "ending_ukraine",
@@ -973,51 +1069,58 @@
       "nato.",
       "nato._putin",
       "nato_exercise",
+      "openai",
       "poland",
       "poland_respond",
       "pro-ukraine",
       "putin",
       "putin_avoid",
       "putin_meeting",
+      "recruitment_effort",
       "russia",
       "russia._merz",
       "russia_airspace",
       "russia_dismisse",
       "russia_military",
       "russia_missile",
+      "russia_recruitment",
       "seeks_path",
       "soldier_casualtie",
       "suggest_russia",
       "talks_ukraine",
+      "tech_companie",
       "through_abu",
       "ukraine",
       "ukraine.",
       "ukraine._although",
       "ukraine._nato",
+      "ukraine._tech",
+      "ukraine._these",
       "ukraine_exceed",
       "ukraine_war",
       "vladimir_putin",
       "vladimir_putin.",
       "volodymyr_zelenskyy",
       "war_kremlin",
+      "war_tech",
       "year-end",
       "year-end_conference",
       "zelenskyy_seeks"
     ],
-    "search_text": "000 490 700 abu abu_dhabi acknowledged airspace airspace_violation also although amidst analyse annual avoid avoid_timeline based berlin both capabilitie casualtie challenge chancellor chancellor_friedrich characterized claim coincided comment commitment conclusion condemned conference conflict controlling corroborated cost damage data data_suggest death declined defense described dhabi dhabi_talks died discussed dismisse dismisse_claim dismissed dmitry dmitry_peskov donald donald_tusk donetsk drone emphasized end-of-year ending ending_ukraine entire estimate eu european exceed exceed_leaked exclave exercise exercise_poland expressed figure friedrich friedrich_merz german german_chancellor goal grave hacker high high_soldier highlight hope however human importance incident including independent indicate injurie intentional involving kaliningrad killed kremlin labeled land landed landing leader leaked leaked_data leaked_russia likely media meeting meeting_through mentioned merz military military_exercise missile missile_land mission moscow moscow. moscow._russia nato nato. nato._putin nato_exercise need negotiation nuclear ongoing path pave peace peskov poland poland_respond polish postwar potential prime pro-ukraine provide provocation putin putin_avoid putin_meeting regarding region reiterated related reported reportedly respond russia russia._merz russia_airspace russia_dismisse russia_military russia_missile seeks seeks_path significant skepticism soldier soldier_casualtie some spokesman strengthen suggest suggest_russia suggesting supporting suspected talks talks_ukraine tension territory these those through through_abu timeline toll troop truce tusk ukraine ukraine. ukraine._although ukraine._nato ukraine_exceed ukraine_war upcoming variou violation vladimir vladimir_putin vladimir_putin. voiced volodymyr volodymyr_zelenskyy war war_kremlin which year-end year-end_conference zelenskyy zelenskyy_seeks"
+    "search_text": "000 490 700 abu abu_dhabi acknowledged action africa airspace airspace_violation also although amidst analyse annual anthropic anthropic_openai avoid avoid_timeline based berlin both capabilitie casualtie challenge chancellor chancellor_friedrich characterized claim coincided comment commitment companie companie_disrupt conclusion condemned conference conflict controlling corroborated cost damage data data_suggest death deceive declined defense described dhabi dhabi_talks died discussed dismantle dismisse dismisse_claim dismissed disrupt disrupt_russia dmitry dmitry_peskov donald donald_tusk donetsk drone effort emphasized end-of-year ending ending_ukraine entire estimate eu european exceed exceed_leaked exclave exercise exercise_poland expressed fight figure foreign friedrich friedrich_merz german german_chancellor goal grave hacker high high_soldier highlight hope however human importance incident including independent indicate injurie intentional involving joining kaliningrad killed kremlin labeled land landed landing leader leaked leaked_data leaked_russia likely media meeting meeting_through mentioned merz meta military military_exercise missile missile_land mission moscow moscow. moscow._russia national nato nato. nato._putin nato_exercise need negotiation network nuclear ongoing openai other path pave peace peskov platform poland poland_respond polish postwar potential prime pro-ukraine provide provocation putin putin_avoid putin_meeting recruiter recruitment recruitment_effort regarding region reiterated related reported reportedly respond russia russia._merz russia_airspace russia_dismisse russia_military russia_missile russia_recruitment seeks seeks_path significant since skepticism soldier soldier_casualtie some spokesman strengthen suggest suggest_russia suggesting supporting suspected taken talks talks_ukraine targeted tech tech_companie tension territory these those through through_abu timeline toll troop truce tusk ukraine ukraine. ukraine._although ukraine._nato ukraine._tech ukraine._these ukraine_exceed ukraine_war upcoming using variou violation vladimir vladimir_putin vladimir_putin. voiced volodymyr volodymyr_zelenskyy war war_kremlin war_tech which year-end year-end_conference young zelenskyy zelenskyy_seeks"
   },
   "related_events": [
     {
       "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
       "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is G20 Summit: Trump Advocates Respect for Putin Amid Criticism from European Leaders.",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Missile Strike in Kyiv Results in Seven Deaths Amid Peace Efforts.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-15",
-      "development_count": 159,
-      "latest_title": "G20 Summit: Trump Advocates Respect for Putin Amid Criticism from European Leaders",
+      "last_seen_at": "2026-12-16",
+      "development_count": 162,
+      "latest_title": "Missile Strike in Kyiv Results in Seven Deaths Amid Peace Efforts",
       "topic_label": "Iran War",
       "hero_image": {
         "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
@@ -1040,6 +1143,40 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
+    },
+    {
+      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is G20 Summit Concludes Amidst Divisions Over Ukraine Conflict.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-09-11",
+      "last_seen_at": "2026-12-16",
+      "development_count": 44,
+      "latest_title": "G20 Summit Concludes Amidst Divisions Over Ukraine Conflict",
+      "topic_label": "9/11 Victim Compensation",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
     },
     {
       "event_id": "event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea",
@@ -1074,40 +1211,6 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea"
-    },
-    {
-      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
-      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is UK Intelligence Warns of Increased Russian Sabotage Attacks on Europe.",
-      "activity_status": "active",
-      "stage": "timeline",
-      "stage_label": "Timeline",
-      "first_seen_at": "2026-09-11",
-      "last_seen_at": "2026-12-14",
-      "development_count": 43,
-      "latest_title": "UK Intelligence Warns of Increased Russian Sabotage Attacks on Europe",
-      "topic_label": "9/11 Victim Compensation",
-      "hero_image": {
-        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
-        "source": "Muninn AI illustration",
-        "author": "OpenAI GPT Image 2",
-        "license": "AI-generated content",
-        "image_role": "illustrative",
-        "image_role_label": "AI illustration",
-        "is_ai_generated": true,
-        "generation_model": "gpt-image-2",
-        "generation_quality": "low",
-        "safe_to_crop": true,
-        "allows_crop": true,
-        "focal_x": 0.5,
-        "focal_y": 0.48,
-        "focal_wide_x": 0.5,
-        "focal_wide_y": 0.48,
-        "focal_tall_x": 0.5,
-        "focal_tall_y": 0.48
-      },
-      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
     }
   ]
 }

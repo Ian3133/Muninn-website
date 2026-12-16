@@ -1,0 +1,571 @@
+{
+  "schema_version": 1,
+  "resource_type": "event",
+  "event_id": "event_rescue-operations-underway-for-miners-trappe_c741c7467a",
+  "publication": {
+    "status": "published",
+    "permalink": "/timeline.html?event=event_rescue-operations-underway-for-miners-trappe_c741c7467a",
+    "share_expires_at": null
+  },
+  "event": {
+    "event_id": "event_rescue-operations-underway-for-miners-trappe_c741c7467a",
+    "title": "Rescue Operations Underway for Miners Trapped in West Bengal Mine Explosion",
+    "canonical_title": "Rescue Operations Underway for Miners Trapped in West Bengal Mine Explosion",
+    "topic_label": "Mining Incident",
+    "summary": "Rescue operations are currently in progress after an explosion in an underground coal mine in West Bengal, India, on Sunday evening. Approximately 40 miners are feared trapped, with local media reporting at least two fatalities. Authorities are working to evacuate those still inside the mine.",
+    "status": "active",
+    "first_seen_at": "2026-12-14",
+    "last_seen_at": "2026-12-16",
+    "timeline": [
+      {
+        "development_id": "story_916cf430fe6e3c45",
+        "daily_story_id": "story_916cf430fe6e3c45",
+        "date": "2026-12-14",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Rescue Operations Underway for Miners Trapped in West Bengal Mine Explosion",
+        "summary": "Rescue operations are currently in progress after an explosion in an underground coal mine in West Bengal, India, on Sunday evening. Approximately 40 miners are feared trapped, with local media reporting at least two fatalities. Authorities are working to evacuate those still inside the mine.",
+        "topic_label": "Mining Incident",
+        "development_type": "development",
+        "key_facts": [
+          "Explosion occurred in an underground coal mine in West Bengal, India.",
+          "About 40 miners are believed to be trapped.",
+          "Local media report at least two deaths.",
+          "Rescue operations are currently underway."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "France 24 - English"
+        ],
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+          "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine"
+        ],
+        "source_details": [
+          {
+            "title": "Forty Indian coal miners feared trapped after mine explosion",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "About 40 Indian miners trapped after explosion in coal mine",
+            "source": "France 24 - English",
+            "link": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 1.0,
+        "match_evidence": {
+          "score": 1.0,
+          "method": "new_event",
+          "shared_tokens": [],
+          "shared_entities": []
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-14",
+        "last_seen_at": "2026-12-14",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_1d0b8e10eb80765e",
+        "daily_story_id": "story_1d0b8e10eb80765e",
+        "date": "2026-12-16",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Death Toll from Mine Blast in India Reaches 18 Amid Recovery Challenges",
+        "summary": "The death toll from a recent mine explosion in India has risen to at least 18, with rescuers recovering seven additional bodies. Recovery efforts are complicated by high levels of toxic gas in various sections of the mine, significantly reducing the chances of finding any survivors.",
+        "topic_label": "Mining Accidents",
+        "development_type": "development",
+        "key_facts": [
+          "Death toll from the mine blast is at least 18.",
+          "Seven bodies were recently recovered by rescuers.",
+          "Toxic gas levels in the mine have exceeded permissible limits."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "Channel NewsAsia - Latest"
+        ],
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+          "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-west-bengal-6719541"
+        ],
+        "source_details": [
+          {
+            "title": "Death toll from India’s mine blast rises to at least 18",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
+            "source": "Channel NewsAsia - Latest",
+            "link": "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-west-bengal-6719541",
+            "source_bias": "center"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "explosion"
+          ],
+          "shared_incident_anchors": [
+            "india",
+            "mine"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "death",
+            "explosion",
+            "india",
+            "least",
+            "mine",
+            "mining"
+          ],
+          "shared_entities": [
+            "india",
+            "mine"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_916cf430fe6e3c45",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-16",
+        "last_seen_at": "2026-12-16",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_e1bfc094ec8508c6",
+        "daily_story_id": "story_e1bfc094ec8508c6",
+        "date": "2026-12-16",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Suspect Faces 29 Manslaughter Counts in 2010 New Zealand Mine Disaster",
+        "summary": "A suspect has been arrested abroad and is facing 29 counts of manslaughter related to the 2010 Pike River mine explosion in New Zealand, which resulted in the deaths of 29 miners. Police are seeking extradition to bring the individual back to New Zealand for prosecution.",
+        "topic_label": "New Zealand Mine Disaster",
+        "development_type": "investigation",
+        "key_facts": [
+          "29 miners died in the Pike River mine explosion in 2010.",
+          "A suspect has been arrested abroad.",
+          "Police are seeking extradition of the suspect."
+        ],
+        "source_count": 3,
+        "sources": [
+          "AP - Top News via Google News",
+          "Al Jazeera English",
+          "Channel NewsAsia - Latest"
+        ],
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3NIek5MNHVVZWEyWWxKVjVRb19tQ2pvZ2pEakZuSkplWXZQcVVpMXFDd3pfZHR0OTA5d0JBN3RMZ0pIYjVTdDEwbkp6UkdXZjlaWE9GQWR4R01KbmlicnlWVzhBd3lQSHQ0Y2t5czRUamY5UlR4WndKZE1rN2w0cFN3QXNDQUt3Zlc4VmRIbHV1WkNNVTlMT0doQXdrMXlkb2pDS0ItcjB4dDQ?oc=5",
+          "https://www.channelnewsasia.com/world/2010-new-zealand-pike-river-mine-disaster-manslaughter-charges-6719511"
+        ],
+        "source_details": [
+          {
+            "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Manslaughter charges have been filed over 2010 New Zealand mine explosion that killed 29, police say - AP News",
+            "source": "AP - Top News via Google News",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3NIek5MNHVVZWEyWWxKVjVRb19tQ2pvZ2pEakZuSkplWXZQcVVpMXFDd3pfZHR0OTA5d0JBN3RMZ0pIYjVTdDEwbkp6UkdXZjlaWE9GQWR4R01KbmlicnlWVzhBd3lQSHQ0Y2t5czRUamY5UlR4WndKZE1rN2w0cFN3QXNDQUt3Zlc4VmRIbHV1WkNNVTlMT0doQXdrMXlkb2pDS0ItcjB4dDQ?oc=5",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Man faces 29 counts of manslaughter over 2010 New Zealand mining disaster",
+            "source": "Channel NewsAsia - Latest",
+            "link": "https://www.channelnewsasia.com/world/2010-new-zealand-pike-river-mine-disaster-manslaughter-charges-6719511",
+            "source_bias": "center"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "explosion"
+          ],
+          "shared_incident_anchors": [
+            "mine"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "death",
+            "explosion",
+            "mine",
+            "miner"
+          ],
+          "shared_entities": [
+            "mine"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_916cf430fe6e3c45",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-16",
+        "last_seen_at": "2026-12-16",
+        "integrity_status": "trusted"
+      }
+    ],
+    "incident_fingerprint": {
+      "types": [
+        "explosion"
+      ],
+      "anchors": [
+        "bengal",
+        "bengal_india",
+        "bengal_india.",
+        "bengal_mine",
+        "explosion_mining",
+        "incident_rescue",
+        "india",
+        "mine",
+        "mine_explosion",
+        "miner_trapped",
+        "mining_incident",
+        "operation_underway",
+        "rescue_operation",
+        "west",
+        "west_bengal"
+      ],
+      "countries": [
+        "india"
+      ],
+      "method": "bounded_incident_fingerprint_v1"
+    },
+    "integrity": {
+      "public_development_count": 3,
+      "questionable_development_count": 0,
+      "review_required": false
+    },
+    "latest_title": "Suspect Faces 29 Manslaughter Counts in 2010 New Zealand Mine Disaster",
+    "latest_summary": "A suspect has been arrested abroad and is facing 29 counts of manslaughter related to the 2010 Pike River mine explosion in New Zealand, which resulted in the deaths of 29 miners. Police are seeking extradition to bring the individual back to New Zealand for prosecution.",
+    "presentation": {
+      "has_context": true,
+      "has_full_timeline": false,
+      "stage": "developing_event",
+      "stage_label": "Developing event",
+      "base_title": "Rescue Operations Underway for Miners Trapped in West Bengal Mine Explosion",
+      "display_title": "Rescue Operations Underway for Miners Trapped in West Bengal Mine Explosion",
+      "milestone_development_ids": [
+        "story_916cf430fe6e3c45",
+        "story_1d0b8e10eb80765e",
+        "story_e1bfc094ec8508c6"
+      ],
+      "summary_available": true,
+      "summary_label": "Read the story so far",
+      "summary_updated_at": "2026-12-16",
+      "development_count": 3,
+      "coverage_packet_count": 3,
+      "date_count": 2,
+      "source_count": 7,
+      "independent_source_count": 4,
+      "first_date": "2026-12-14",
+      "latest_date": "2026-12-16",
+      "latest_update_title": "Suspect Faces 29 Manslaughter Counts in 2010 New Zealand Mine Disaster",
+      "coverage_score": 0.493,
+      "recency_score": 1.0,
+      "rank_score": 0.787,
+      "context_summary": "Muninn first tracked this thread on 2026-12-14: Rescue Operations Underway for Miners Trapped in West Bengal Mine Explosion. The latest development is Suspect Faces 29 Manslaughter Counts in 2010 New Zealand Mine Disaster.",
+      "cta_label": ""
+    },
+    "event_summary": {
+      "available": true,
+      "summary": "Rescue operations are currently in progress after an explosion in an underground coal mine in West Bengal, India, on Sunday evening. A later development was Death Toll from Mine Blast in India Reaches 18 Amid Recovery Challenges. Most recently, a suspect has been arrested abroad and is facing 29 counts of manslaughter related to the 2010 Pike River mine explosion in New Zealand, which resulted in the deaths of 29 miners.",
+      "key_developments": [
+        {
+          "development_id": "story_916cf430fe6e3c45",
+          "date": "2026-12-14",
+          "title": "Rescue Operations Underway for Miners Trapped in West Bengal Mine Explosion"
+        },
+        {
+          "development_id": "story_1d0b8e10eb80765e",
+          "date": "2026-12-16",
+          "title": "Death Toll from Mine Blast in India Reaches 18 Amid Recovery Challenges"
+        },
+        {
+          "development_id": "story_e1bfc094ec8508c6",
+          "date": "2026-12-16",
+          "title": "Suspect Faces 29 Manslaughter Counts in 2010 New Zealand Mine Disaster"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Forty Indian coal miners feared trapped after mine explosion",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "About 40 Indian miners trapped after explosion in coal mine",
+          "source": "France 24 - English",
+          "link": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Death toll from India’s mine blast rises to at least 18",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
+          "source": "Channel NewsAsia - Latest",
+          "link": "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-west-bengal-6719541",
+          "source_bias": "center"
+        },
+        {
+          "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Manslaughter charges have been filed over 2010 New Zealand mine explosion that killed 29, police say - AP News",
+          "source": "AP - Top News via Google News",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3NIek5MNHVVZWEyWWxKVjVRb19tQ2pvZ2pEakZuSkplWXZQcVVpMXFDd3pfZHR0OTA5d0JBN3RMZ0pIYjVTdDEwbkp6UkdXZjlaWE9GQWR4R01KbmlicnlWVzhBd3lQSHQ0Y2t5czRUamY5UlR4WndKZE1rN2w0cFN3QXNDQUt3Zlc4VmRIbHV1WkNNVTlMT0doQXdrMXlkb2pDS0ItcjB4dDQ?oc=5",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Man faces 29 counts of manslaughter over 2010 New Zealand mining disaster",
+          "source": "Channel NewsAsia - Latest",
+          "link": "https://www.channelnewsasia.com/world/2010-new-zealand-pike-river-mine-disaster-manslaughter-charges-6719511",
+          "source_bias": "center"
+        }
+      ],
+      "updated_at": "2026-12-16",
+      "provenance": "source_grounded_event_memory"
+    },
+    "event_stage": "developing_event",
+    "related_events": [
+      {
+        "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+        "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+        "relationship": "related_topic",
+        "confidence": 0.729,
+        "shared_entities": [
+          "india",
+          "rescue_operation"
+        ]
+      },
+      {
+        "event_id": "event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae",
+        "title": "Protests Erupt in India Demanding Resignation of Election Chief",
+        "relationship": "related_topic",
+        "confidence": 0.662,
+        "shared_entities": [
+          "india",
+          "west"
+        ]
+      }
+    ],
+    "search_tokens": [
+      "2010",
+      "abroad",
+      "additional",
+      "approximately",
+      "arrested",
+      "authoritie",
+      "back",
+      "bengal",
+      "blast",
+      "bodie",
+      "bring",
+      "challenge",
+      "chance",
+      "coal",
+      "complicated",
+      "count",
+      "currently",
+      "death",
+      "disaster",
+      "effort",
+      "evacuate",
+      "evening",
+      "explosion",
+      "extradition",
+      "faces",
+      "facing",
+      "fatalitie",
+      "feared",
+      "finding",
+      "gas",
+      "high",
+      "india",
+      "individual",
+      "inside",
+      "least",
+      "level",
+      "local",
+      "manslaughter",
+      "media",
+      "mine",
+      "miner",
+      "operation",
+      "pike",
+      "progress",
+      "prosecution",
+      "reache",
+      "recent",
+      "recovering",
+      "recovery",
+      "reducing",
+      "related",
+      "reporting",
+      "rescue",
+      "rescuer",
+      "resulted",
+      "risen",
+      "river",
+      "section",
+      "seeking",
+      "seven",
+      "significantly",
+      "still",
+      "sunday",
+      "survivor",
+      "suspect",
+      "those",
+      "toll",
+      "toxic",
+      "trapped",
+      "underground",
+      "underway",
+      "variou",
+      "west",
+      "which",
+      "working",
+      "zealand"
+    ],
+    "entities": [
+      "bengal_india",
+      "bengal_mine",
+      "explosion_rescue",
+      "faces_manslaughter",
+      "india",
+      "india_reache",
+      "manslaughter_count",
+      "mine",
+      "mine_blast",
+      "mine_disaster",
+      "mine_explosion",
+      "miner_trapped",
+      "operation_underway",
+      "pike_river",
+      "recovery_challenge",
+      "rescue_operation",
+      "suspect_faces",
+      "west",
+      "west_bengal",
+      "zealand_mine"
+    ],
+    "search_text": "2010 abroad additional approximately arrested authoritie back bengal bengal_india bengal_mine blast bodie bring challenge chance coal complicated count currently death disaster effort evacuate evening explosion explosion_rescue extradition faces faces_manslaughter facing fatalitie feared finding gas high india india_reache individual inside least level local manslaughter manslaughter_count media mine mine_blast mine_disaster mine_explosion miner miner_trapped operation operation_underway pike pike_river progress prosecution reache recent recovering recovery recovery_challenge reducing related reporting rescue rescue_operation rescuer resulted risen river section seeking seven significantly still sunday survivor suspect suspect_faces those toll toxic trapped underground underway variou west west_bengal which working zealand zealand_mine",
+    "hero_image": {
+      "url": "/Current_news/generated/events/event_rescue-operations-underway-for-miners-trappe_c741c7467a.jpg",
+      "thumbnail_url": "/Current_news/generated/events/event_rescue-operations-underway-for-miners-trappe_c741c7467a.jpg",
+      "source": "Muninn AI illustration",
+      "author": "OpenAI GPT Image 2",
+      "license": "AI-generated content",
+      "image_role": "illustrative",
+      "image_role_label": "AI illustration",
+      "is_ai_generated": true,
+      "generation_model": "gpt-image-2",
+      "generation_quality": "low",
+      "safe_to_crop": true,
+      "allows_crop": true,
+      "focal_x": 0.5,
+      "focal_y": 0.48,
+      "focal_wide_x": 0.5,
+      "focal_wide_y": 0.48,
+      "focal_tall_x": 0.5,
+      "focal_tall_y": 0.48
+    }
+  },
+  "related_events": [
+    {
+      "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+      "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Missile Strike in Kyiv Results in Seven Deaths Amid Peace Efforts.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-07-22",
+      "last_seen_at": "2026-12-16",
+      "development_count": 162,
+      "latest_title": "Missile Strike in Kyiv Results in Seven Deaths Amid Peace Efforts",
+      "topic_label": "Iran War",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
+    },
+    {
+      "event_id": "event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae",
+      "title": "Protests Erupt in India Demanding Resignation of Election Chief",
+      "summary": "Muninn first tracked this thread on 2026-09-25: Protests Erupt in India Demanding Resignation of Election Chief. The latest development is French PM Uses Constitutional Power to Pass Social Security Bill Without Vote.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-09-25",
+      "last_seen_at": "2026-12-08",
+      "development_count": 20,
+      "latest_title": "French PM Uses Constitutional Power to Pass Social Security Bill Without Vote",
+      "topic_label": "India Elections",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae"
+    }
+  ]
+}
