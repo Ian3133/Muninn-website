@@ -15,7 +15,7 @@
     "summary": "Three individuals, including Shuwei 'Sam' Shao, have been charged with conspiring to divert Nvidia chips worth billions to China. Shao is accused of coordinating shipments and using his companies to conceal orders placed on behalf of Megaspeed, a Singaporean firm. The US Justice Department is investigating potential links between Megaspeed and the Chinese military.",
     "status": "active",
     "first_seen_at": "2026-12-08",
-    "last_seen_at": "2026-12-10",
+    "last_seen_at": "2026-12-18",
     "timeline": [
       {
         "development_id": "story_4f6e406281745b15",
@@ -160,15 +160,86 @@
         "first_seen_at": "2026-12-10",
         "last_seen_at": "2026-12-10",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_241e3409441996b5",
+        "daily_story_id": "story_241e3409441996b5",
+        "date": "2026-12-18",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Commerce Secretary Lutnick Faces Senate Scrutiny Over Nvidia Chip Sales",
+        "summary": "Commerce Secretary Howard Lutnick faced intense questioning from Senate Republicans regarding his involvement in the Nvidia national security scandal. During the hearing, he sought to deflect blame onto others, which heightened tensions among lawmakers frustrated with the situation.",
+        "topic_label": "Nvidia Chip Scandal",
+        "development_type": "policy",
+        "key_facts": [
+          "Commerce Secretary Howard Lutnick was questioned by Senate Republicans.",
+          "Lutnick attempted to deflect blame for the Nvidia national security scandal."
+        ],
+        "source_count": 3,
+        "sources": [
+          "ABC News",
+          "AP News",
+          "RTE News"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+          "https://www.rte.ie/news/business/2026/1218/1603338-lutnick-deflects-blame-for-nvidia-scandal",
+          "https://abcnews.com/Politics/key-takeaways-howard-lutnicks-senate-grilling-nvidia-chip/story?id=139013374"
+        ],
+        "source_details": [
+          {
+            "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+            "source": "AP News",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "US Commerce Secretary Lutnick deflects blame for Nvidia",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/business/2026/1218/1603338-lutnick-deflects-blame-for-nvidia-scandal",
+            "source_bias": "center"
+          },
+          {
+            "title": "Key takeaways from Lutnick's Senate grilling over Nvidia chip scandal",
+            "source": "ABC News",
+            "link": "https://abcnews.com/Politics/key-takeaways-howard-lutnicks-senate-grilling-nvidia-chip/story?id=139013374",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_4f6e406281745b15",
+          "shared_tokens": [
+            "chip",
+            "nvidia",
+            "scandal"
+          ],
+          "shared_entities": [
+            "chip_scandal",
+            "nvidia_chip"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-18",
+        "last_seen_at": "2026-12-18",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 2,
+      "public_development_count": 3,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Chinese Executive Indicted for Alleged Role in Nvidia Technology Diversion",
-    "latest_summary": "A Chinese executive, Shao Shuwei, has been indicted by US authorities for allegedly assisting Megaspeed in diverting Nvidia technology to China. In response, Megaspeed stated that it never authorized Shao to act on its behalf and is investigating the claims, considering potential legal action against him.",
+    "latest_title": "Commerce Secretary Lutnick Faces Senate Scrutiny Over Nvidia Chip Sales",
+    "latest_summary": "Commerce Secretary Howard Lutnick faced intense questioning from Senate Republicans regarding his involvement in the Nvidia national security scandal. During the hearing, he sought to deflect blame onto others, which heightened tensions among lawmakers frustrated with the situation.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": false,
@@ -178,28 +249,29 @@
       "display_title": "Charges Filed Against Executive for Diverting Nvidia Chips to China",
       "milestone_development_ids": [
         "story_4f6e406281745b15",
-        "story_7238bf0db69caed4"
+        "story_7238bf0db69caed4",
+        "story_241e3409441996b5"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-10",
-      "development_count": 2,
-      "coverage_packet_count": 2,
-      "date_count": 2,
-      "source_count": 6,
-      "independent_source_count": 5,
+      "summary_updated_at": "2026-12-18",
+      "development_count": 3,
+      "coverage_packet_count": 3,
+      "date_count": 3,
+      "source_count": 9,
+      "independent_source_count": 8,
       "first_date": "2026-12-08",
-      "latest_date": "2026-12-10",
-      "latest_update_title": "Chinese Executive Indicted for Alleged Role in Nvidia Technology Diversion",
-      "coverage_score": 0.459,
-      "recency_score": 0.5,
-      "rank_score": 0.483,
-      "context_summary": "Muninn first tracked this thread on 2026-12-08: Charges Filed Against Executive for Diverting Nvidia Chips to China. The latest development is Chinese Executive Indicted for Alleged Role in Nvidia Technology Diversion.",
+      "latest_date": "2026-12-18",
+      "latest_update_title": "Commerce Secretary Lutnick Faces Senate Scrutiny Over Nvidia Chip Sales",
+      "coverage_score": 0.708,
+      "recency_score": 1.0,
+      "rank_score": 0.877,
+      "context_summary": "Muninn first tracked this thread on 2026-12-08: Charges Filed Against Executive for Diverting Nvidia Chips to China. The latest development is Commerce Secretary Lutnick Faces Senate Scrutiny Over Nvidia Chip Sales.",
       "cta_label": ""
     },
     "event_summary": {
       "available": true,
-      "summary": "Three individuals, including Shuwei 'Sam' Shao, have been charged with conspiring to divert Nvidia chips worth billions to China. Most recently, a Chinese executive, Shao Shuwei, has been indicted by US authorities for allegedly assisting Megaspeed in diverting Nvidia technology to China.",
+      "summary": "Three individuals, including Shuwei 'Sam' Shao, have been charged with conspiring to divert Nvidia chips worth billions to China. A later development was Chinese Executive Indicted for Alleged Role in Nvidia Technology Diversion. Most recently, commerce Secretary Howard Lutnick faced intense questioning from Senate Republicans regarding his involvement in the Nvidia national security scandal.",
       "key_developments": [
         {
           "development_id": "story_4f6e406281745b15",
@@ -210,6 +282,11 @@
           "development_id": "story_7238bf0db69caed4",
           "date": "2026-12-10",
           "title": "Chinese Executive Indicted for Alleged Role in Nvidia Technology Diversion"
+        },
+        {
+          "development_id": "story_241e3409441996b5",
+          "date": "2026-12-18",
+          "title": "Commerce Secretary Lutnick Faces Senate Scrutiny Over Nvidia Chip Sales"
         }
       ],
       "sources": [
@@ -248,9 +325,27 @@
           "source": "Channel NewsAsia",
           "link": "https://www.channelnewsasia.com/singapore/megaspeed-says-never-authorised-chinese-businessman-shao-shuwei-act-behalf-6656796",
           "source_bias": "center"
+        },
+        {
+          "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "US Commerce Secretary Lutnick deflects blame for Nvidia",
+          "source": "RTE News",
+          "link": "https://www.rte.ie/news/business/2026/1218/1603338-lutnick-deflects-blame-for-nvidia-scandal",
+          "source_bias": "center"
+        },
+        {
+          "title": "Key takeaways from Lutnick's Senate grilling over Nvidia chip scandal",
+          "source": "ABC News",
+          "link": "https://abcnews.com/Politics/key-takeaways-howard-lutnicks-senate-grilling-nvidia-chip/story?id=139013374",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-10",
+      "updated_at": "2026-12-18",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "developing_event",
@@ -259,19 +354,40 @@
         "event_id": "event_bessent-criticizes-lutnick-s-department-for_3901438518",
         "title": "Bessent Criticizes Lutnick's Department for Nvidia Chip Export Oversight",
         "relationship": "related_topic",
-        "confidence": 0.757,
+        "confidence": 0.95,
         "shared_entities": [
           "china",
           "china.",
+          "commerce_secretary",
+          "howard_lutnick",
+          "lutnick_faces",
           "nvidia",
+          "nvidia_chip",
+          "secretary_howard",
+          "secretary_lutnick",
+          "senate",
           "us"
+        ]
+      },
+      {
+        "event_id": "event_lutnick-faces-bipartisan-scrutiny-over-nvidi_3b42fd50e2",
+        "title": "Lutnick Faces Bipartisan Scrutiny Over Nvidia Chips to China",
+        "relationship": "related_topic",
+        "confidence": 0.873,
+        "shared_entities": [
+          "china",
+          "commerce_secretary",
+          "howard_lutnick",
+          "lutnick_faces",
+          "nvidia_chips",
+          "secretary_howard"
         ]
       },
       {
         "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
         "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
         "relationship": "related_topic",
-        "confidence": 0.743,
+        "confidence": 0.753,
         "shared_entities": [
           "china",
           "china.",
@@ -279,24 +395,14 @@
         ]
       },
       {
-        "event_id": "event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb",
-        "title": "Chef Injured in NYC Subway Attack; 12-Year-Old Charged",
+        "event_id": "event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14",
+        "title": "Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China",
         "relationship": "related_topic",
-        "confidence": 0.718,
-        "shared_entities": [
-          "charge_filed",
-          "china",
-          "us"
-        ]
-      },
-      {
-        "event_id": "event_nvidia-investigates-ceo-s-relationship-with_f4d884be95",
-        "title": "Nvidia Investigates CEO's Relationship with Alleged Chinese Spy Alice Huang",
-        "relationship": "related_topic",
-        "confidence": 0.709,
+        "confidence": 0.75,
         "shared_entities": [
           "china",
           "china.",
+          "chip_sales",
           "us"
         ]
       }
@@ -305,41 +411,39 @@
       "available": true,
       "title": "About Nvidia Chip Scandal",
       "subject": "Nvidia Chip Scandal",
-      "summary": "This is a U.S. federal export-control prosecution alleging that three people conspired to acquire high-performance servers containing Nvidia GPUs and divert them to China without required Commerce Department licenses. The superseding indictment unsealed in December 2026 added Shuwei “Sam” Shao to a case that had previously charged Yih-Shyan “Wally” Liaw and Ruei-Tsang “Steven” Chang; the allegations remain unproven, and defendants are presumed innocent unless convicted.",
+      "summary": "The \"Nvidia Chip Scandal\" refers to U.S. criminal and export-control scrutiny over allegations that advanced server systems containing Nvidia GPUs were routed through intermediaries and diverted to China without required U.S. authorization. The matter combines a Southern District of New York prosecution involving people alleged to have worked with Singapore-based Megaspeed with congressional oversight of the Commerce Department’s administration of chip-export controls; the allegations remain unproven unless established in court.",
       "facts": [
         {
-          "label": "Case and jurisdiction",
-          "value": "The case is United States v. Liaw et al., S2 26 Cr. 100 (ER), pending in the U.S. District Court for the Southern District of New York before Judge Edgardo Ramos.",
-          "source_ids": [
-            "o1"
-          ]
+          "label": "Export-control framework",
+          "value": "The case concerns U.S. export controls administered by the Commerce Department’s Bureau of Industry and Security. Megaspeed International Pte. Ltd. was added to the Entity List in November 2026, subjecting covered exports, reexports, and transfers to a license requirement with a presumption of denial.",
+          "source_ids": []
         },
         {
-          "label": "Key dates",
-          "value": "Federal prosecutors say the alleged conspiracy began in or about 2024. Liaw and Chang were charged on or about March 17, 2026, and the superseding indictment naming Shao was unsealed on December 8, 2026.",
-          "source_ids": [
-            "o1"
-          ]
-        },
-        {
-          "label": "Parties and procedural status",
-          "value": "The charged defendants are Liaw, Chang and Shao. As of the December 8 announcement, the Justice Department said Liaw was awaiting trial, while Chang and Shao remained fugitives.",
+          "label": "Congressional oversight",
+          "value": "The Senate Banking Committee’s scrutiny concerns whether Commerce acted adequately to prevent diversion of advanced AI chips and related systems; bipartisan members requested action before Secretary Howard Lutnick’s December 17, 2026 testimony.",
           "source_ids": []
         }
       ],
-      "scope_note": "The selected Muninn timeline covers the December 8 and December 10, 2026 charging and indictment developments, not every earlier allegation, related export-control investigation, or subsequent court proceeding in the case.",
+      "scope_note": "The selected Muninn timeline covers the December 2026 criminal-charge developments and Senate scrutiny of export-control administration, not every alleged shipment, company relationship, Nvidia sales decision, or broader U.S.-China technology-policy dispute.",
       "sources": [
         {
-          "title": "Justice",
-          "publisher": "Justice",
-          "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "title": "Bis",
+          "publisher": "Bis",
+          "url": "https://www.bis.gov/regulations/ear/744",
           "source_type": "primary",
           "id": "o1"
+        },
+        {
+          "title": "Senate",
+          "publisher": "Senate",
+          "url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/",
+          "source_type": "primary",
+          "id": "o2"
         }
       ],
-      "publisher_count": 1,
-      "generated_at": "2026-12-10T03:59:44.332634+00:00",
-      "expires_at": "2026-12-17T03:59:44.332634+00:00",
+      "publisher_count": 2,
+      "generated_at": "2026-12-18T18:05:19.476260+00:00",
+      "expires_at": "2026-12-25T18:05:19.476260+00:00",
       "model": "gpt-5.6-terra",
       "provenance": "openai_web_search_source_grounded_event_overview_v1"
     },
@@ -368,52 +472,81 @@
       "action",
       "alleged",
       "allegedly",
+      "among",
       "assisting",
       "authoritie",
       "authorized",
       "behalf",
       "billion",
+      "blame",
       "charge",
       "charged",
       "china",
+      "chip",
       "chips",
       "claim",
+      "commerce",
       "companie",
       "conceal",
       "considering",
       "conspiring",
       "coordinating",
+      "deflect",
       "department",
       "diversion",
       "divert",
       "diverting",
       "executive",
+      "faced",
+      "faces",
       "filed",
       "firm",
+      "frustrated",
+      "hearing",
+      "heightened",
+      "howard",
       "including",
       "indicted",
       "individual",
+      "intense",
       "investigating",
+      "involvement",
       "justice",
       "legal",
       "links",
+      "lutnick",
       "megaspeed",
       "military",
+      "national",
       "never",
       "nvidia",
+      "onto",
       "order",
+      "other",
       "placed",
       "potential",
+      "questioning",
+      "regarding",
+      "republican",
       "response",
       "role",
+      "sales",
+      "scandal",
+      "scrutiny",
+      "secretary",
+      "security",
       "shao",
       "shipment",
       "shuwei",
       "singaporean",
+      "situation",
+      "sought",
       "stated",
       "technology",
+      "tension",
       "three",
       "using",
+      "which",
       "worth"
     ],
     "entities": [
@@ -423,19 +556,28 @@
       "china.",
       "china._shao",
       "china_executive",
+      "chip_sales",
+      "commerce_secretary",
       "diverting_nvidia",
       "executive_indicted",
+      "howard_lutnick",
       "justice_department",
+      "lutnick_faces",
       "nvidia",
+      "nvidia_chip",
       "nvidia_chips",
       "nvidia_technology",
+      "sales_commerce",
       "sam_shao",
+      "secretary_howard",
+      "secretary_lutnick",
+      "senate",
       "shao_shuwei",
       "shuwei_sam",
       "technology_diversion",
       "us"
     ],
-    "search_text": "accused action alleged alleged_role allegedly assisting authoritie authorized behalf billion charge charge_filed charged china china. china._shao china_executive chips claim companie conceal considering conspiring coordinating department diversion divert diverting diverting_nvidia executive executive_indicted filed firm including indicted individual investigating justice justice_department legal links megaspeed military never nvidia nvidia_chips nvidia_technology order placed potential response role sam_shao shao shao_shuwei shipment shuwei shuwei_sam singaporean stated technology technology_diversion three us using worth"
+    "search_text": "accused action alleged alleged_role allegedly among assisting authoritie authorized behalf billion blame charge charge_filed charged china china. china._shao china_executive chip chip_sales chips claim commerce commerce_secretary companie conceal considering conspiring coordinating deflect department diversion divert diverting diverting_nvidia executive executive_indicted faced faces filed firm frustrated hearing heightened howard howard_lutnick including indicted individual intense investigating involvement justice justice_department legal links lutnick lutnick_faces megaspeed military national never nvidia nvidia_chip nvidia_chips nvidia_technology onto order other placed potential questioning regarding republican response role sales sales_commerce sam_shao scandal scrutiny secretary secretary_howard secretary_lutnick security senate shao shao_shuwei shipment shuwei shuwei_sam singaporean situation sought stated technology technology_diversion tension three us using which worth"
   },
   "related_events": [
     {
@@ -475,14 +617,14 @@
     {
       "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
       "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Zelensky Accuses Trump of Supporting Russia Amid Peace Talks.",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Strike Destroys Historic Church in Zaporizhzhia.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-17",
-      "development_count": 165,
-      "latest_title": "Zelensky Accuses Trump of Supporting Russia Amid Peace Talks",
+      "last_seen_at": "2026-12-18",
+      "development_count": 166,
+      "latest_title": "Russian Strike Destroys Historic Church in Zaporizhzhia",
       "topic_label": "Iran War",
       "hero_image": {
         "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
@@ -507,54 +649,20 @@
       "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
     },
     {
-      "event_id": "event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb",
-      "title": "Chef Injured in NYC Subway Attack; 12-Year-Old Charged",
-      "summary": "Muninn first tracked this thread on 2026-12-05: Chef Injured in NYC Subway Attack; 12-Year-Old Charged. The latest development is Teen Charged with Murder in Fatal Subway Beating of Chef Jie Cai Liang.",
+      "event_id": "event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14",
+      "title": "Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China",
+      "summary": "Muninn first tracked this thread on 2026-11-18: Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China. The latest development is Xi Jinping Reports Trump Offered to Increase US Chip Exports to China.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
-      "first_seen_at": "2026-12-05",
+      "first_seen_at": "2026-11-18",
       "last_seen_at": "2026-12-16",
-      "development_count": 13,
-      "latest_title": "Teen Charged with Murder in Fatal Subway Beating of Chef Jie Cai Liang",
-      "topic_label": "NYC Subway Violence",
-      "hero_image": {
-        "url": "/Current_news/generated/events/event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb.jpg",
-        "source": "Muninn AI illustration",
-        "author": "OpenAI GPT Image 2",
-        "license": "AI-generated content",
-        "image_role": "illustrative",
-        "image_role_label": "AI illustration",
-        "is_ai_generated": true,
-        "generation_model": "gpt-image-2",
-        "generation_quality": "low",
-        "safe_to_crop": true,
-        "allows_crop": true,
-        "focal_x": 0.5,
-        "focal_y": 0.48,
-        "focal_wide_x": 0.5,
-        "focal_wide_y": 0.48,
-        "focal_tall_x": 0.5,
-        "focal_tall_y": 0.48
-      },
-      "href": "/timeline.html?event=event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb"
-    },
-    {
-      "event_id": "event_nvidia-investigates-ceo-s-relationship-with_f4d884be95",
-      "title": "Nvidia Investigates CEO's Relationship with Alleged Chinese Spy Alice Huang",
-      "summary": "Muninn first tracked this thread on 2026-11-09: Nvidia Investigates CEO's Relationship with Alleged Chinese Spy Alice Huang. The latest development is Nvidia CEO Jensen Huang Faces Scrutiny in Congressional Hearing.",
-      "activity_status": "active",
-      "stage": "timeline",
-      "stage_label": "Timeline",
-      "first_seen_at": "2026-11-09",
-      "last_seen_at": "2026-12-05",
       "development_count": 7,
-      "latest_title": "Nvidia CEO Jensen Huang Faces Scrutiny in Congressional Hearing",
-      "topic_label": "Corporate Espionage",
+      "latest_title": "Xi Jinping Reports Trump Offered to Increase US Chip Exports to China",
+      "topic_label": "US-Russia Relations",
       "hero_image": {
-        "url": "/Current_news/generated/events/event_nvidia-investigates-ceo-s-relationship-with_f4d884be95.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_nvidia-investigates-ceo-s-relationship-with_f4d884be95.jpg",
+        "url": "/Current_news/generated/events/event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14.jpg",
         "source": "Muninn AI illustration",
         "author": "OpenAI GPT Image 2",
         "license": "AI-generated content",
@@ -572,7 +680,7 @@
         "focal_tall_x": 0.5,
         "focal_tall_y": 0.48
       },
-      "href": "/timeline.html?event=event_nvidia-investigates-ceo-s-relationship-with_f4d884be95"
+      "href": "/timeline.html?event=event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14"
     }
   ]
 }
