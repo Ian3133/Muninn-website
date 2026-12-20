@@ -15,7 +15,7 @@
     "summary": "Following a series of deadly explosions at an explosives factory in Serbia, which resulted in at least 13 fatalities, the acting president announced increased security measures at military facilities. An investigation is ongoing, with authorities not ruling out the possibility of sabotage as a cause of the blasts.",
     "status": "active",
     "first_seen_at": "2026-12-14",
-    "last_seen_at": "2026-12-17",
+    "last_seen_at": "2026-12-20",
     "timeline": [
       {
         "development_id": "story_d9cf9538fab48af1",
@@ -142,6 +142,76 @@
         "first_seen_at": "2026-12-17",
         "last_seen_at": "2026-12-17",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_f755d639b4d329e2",
+        "daily_story_id": "story_f755d639b4d329e2",
+        "date": "2026-12-20",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Serbia Seeks International Assistance for Explosion Investigation",
+        "summary": "Serbia is requesting international help to investigate a series of explosions that occurred at an explosives factory in Baric last week. Acting President Aleksandar Cupic announced the call for assistance as the investigation continues.",
+        "topic_label": "",
+        "development_type": "investigation",
+        "key_facts": [
+          "Explosions occurred at an explosives factory in Baric, Serbia.",
+          "Serbia is seeking international assistance for the investigation.",
+          "The announcement was made by acting President Aleksandar Cupic."
+        ],
+        "source_count": 2,
+        "sources": [
+          "AP - Top News via Google News",
+          "RTE News"
+        ],
+        "source_urls": [
+          "https://www.rte.ie/news/2026/1219/1603517-serbia-international-help-explosion",
+          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5"
+        ],
+        "source_details": [
+          {
+            "title": "Serbia issues call for assistance in explosion probe",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/2026/1219/1603517-serbia-international-help-explosion",
+            "source_bias": "center"
+          },
+          {
+            "title": "Serbia seeks international help to investigate blasts at an explosives factory - AP News",
+            "source": "AP - Top News via Google News",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "explosion"
+          ],
+          "shared_incident_anchors": [
+            "serbia"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "explosion",
+            "factory",
+            "occurred",
+            "serbia"
+          ],
+          "shared_entities": [
+            "serbia"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_1bc4ec5652c66923",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-20",
+        "last_seen_at": "2026-12-20",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -164,12 +234,12 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 2,
+      "public_development_count": 3,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Residents of Barič, Serbia, Return to Damaged Homes After Factory Explosions",
-    "latest_summary": "Five days after deadly factory explosions in Barič, Serbia, residents returned to find their town in ruins, with deserted streets, wrecked vehicles, and severely damaged homes. Nearly 6,000 people were evacuated and remain unable to return permanently.",
+    "latest_title": "Serbia Seeks International Assistance for Explosion Investigation",
+    "latest_summary": "Serbia is requesting international help to investigate a series of explosions that occurred at an explosives factory in Baric last week. Acting President Aleksandar Cupic announced the call for assistance as the investigation continues.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": false,
@@ -179,28 +249,29 @@
       "display_title": "Serbia Enhances Security at Military Facilities After Deadly Explosions",
       "milestone_development_ids": [
         "story_d9cf9538fab48af1",
-        "story_1bc4ec5652c66923"
+        "story_1bc4ec5652c66923",
+        "story_f755d639b4d329e2"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-17",
-      "development_count": 2,
-      "coverage_packet_count": 2,
-      "date_count": 2,
-      "source_count": 4,
-      "independent_source_count": 4,
+      "summary_updated_at": "2026-12-20",
+      "development_count": 3,
+      "coverage_packet_count": 3,
+      "date_count": 3,
+      "source_count": 6,
+      "independent_source_count": 6,
       "first_date": "2026-12-14",
-      "latest_date": "2026-12-17",
-      "latest_update_title": "Residents of Barič, Serbia, Return to Damaged Homes After Factory Explosions",
-      "coverage_score": 0.397,
-      "recency_score": 0.778,
-      "rank_score": 0.618,
-      "context_summary": "Muninn first tracked this thread on 2026-12-14: Serbia Enhances Security at Military Facilities After Deadly Explosions. The latest development is Residents of Barič, Serbia, Return to Damaged Homes After Factory Explosions.",
+      "latest_date": "2026-12-20",
+      "latest_update_title": "Serbia Seeks International Assistance for Explosion Investigation",
+      "coverage_score": 0.595,
+      "recency_score": 1.0,
+      "rank_score": 0.83,
+      "context_summary": "Muninn first tracked this thread on 2026-12-14: Serbia Enhances Security at Military Facilities After Deadly Explosions. The latest development is Serbia Seeks International Assistance for Explosion Investigation.",
       "cta_label": ""
     },
     "event_summary": {
       "available": true,
-      "summary": "Following a series of deadly explosions at an explosives factory in Serbia, which resulted in at least 13 fatalities, the acting president announced increased security measures at military facilities. Most recently, five days after deadly factory explosions in Barič, Serbia, residents returned to find their town in ruins, with deserted streets, wrecked vehicles, and severely damaged homes.",
+      "summary": "Following a series of deadly explosions at an explosives factory in Serbia, which resulted in at least 13 fatalities, the acting president announced increased security measures at military facilities. A later development was Residents of Barič, Serbia, Return to Damaged Homes After Factory Explosions. Most recently, serbia is requesting international help to investigate a series of explosions that occurred at an explosives factory in Baric last week.",
       "key_developments": [
         {
           "development_id": "story_d9cf9538fab48af1",
@@ -211,6 +282,11 @@
           "development_id": "story_1bc4ec5652c66923",
           "date": "2026-12-17",
           "title": "Residents of Barič, Serbia, Return to Damaged Homes After Factory Explosions"
+        },
+        {
+          "development_id": "story_f755d639b4d329e2",
+          "date": "2026-12-20",
+          "title": "Serbia Seeks International Assistance for Explosion Investigation"
         }
       ],
       "sources": [
@@ -237,9 +313,21 @@
           "source": "Africanews",
           "link": "http://www.africanews.com/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts",
           "source_bias": "center"
+        },
+        {
+          "title": "Serbia issues call for assistance in explosion probe",
+          "source": "RTE News",
+          "link": "https://www.rte.ie/news/2026/1219/1603517-serbia-international-help-explosion",
+          "source_bias": "center"
+        },
+        {
+          "title": "Serbia seeks international help to investigate blasts at an explosives factory - AP News",
+          "source": "AP - Top News via Google News",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-17",
+      "updated_at": "2026-12-20",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "developing_event",
@@ -248,10 +336,11 @@
         "event_id": "event_explosion-at-serbian-factory-kills-11-injure_3a357bf891",
         "title": "Explosion at Serbian Factory Kills 11, Injures Over 1,700",
         "relationship": "related_topic",
-        "confidence": 0.734,
+        "confidence": 0.77,
         "shared_entities": [
           "bari",
           "bari_serbia",
+          "baric",
           "deadly_explosion"
         ]
       }
@@ -279,11 +368,17 @@
     "search_tokens": [
       "000",
       "acting",
+      "aleksandar",
       "announced",
+      "assistance",
       "authoritie",
       "bari",
+      "baric",
       "blast",
+      "call",
       "cause",
+      "continue",
+      "cupic",
       "damaged",
       "deadly",
       "deserted",
@@ -296,17 +391,23 @@
       "fatalitie",
       "find",
       "five",
+      "help",
       "homes",
       "increased",
+      "international",
+      "investigate",
       "investigation",
+      "last",
       "least",
       "measure",
       "military",
       "nearly",
+      "occurred",
       "ongoing",
       "permanently",
       "possibility",
       "remain",
+      "requesting",
       "resident",
       "resulted",
       "return",
@@ -315,6 +416,7 @@
       "ruling",
       "sabotage",
       "security",
+      "seeks",
       "serbia",
       "serie",
       "severely",
@@ -322,24 +424,32 @@
       "town",
       "unable",
       "vehicle",
+      "week",
       "which",
       "wrecked"
     ],
     "entities": [
+      "aleksandar_cupic",
       "bari",
       "bari_serbia",
+      "baric",
       "damaged",
       "damaged_homes",
       "deadly_explosion",
       "enhance_security",
+      "explosion_investigation",
       "factory_explosion",
+      "international_assistance",
+      "investigation_serbia",
       "military",
       "military_facilitie",
+      "seeks_international",
       "serbia",
       "serbia_enhance",
-      "serbia_return"
+      "serbia_return",
+      "serbia_seeks"
     ],
-    "search_text": "000 acting announced authoritie bari bari_serbia blast cause damaged damaged_homes deadly deadly_explosion deserted enhance enhance_security evacuated explosion explosive facilitie factory factory_explosion fatalitie find five homes increased investigation least measure military military_facilitie nearly ongoing permanently possibility remain resident resulted return returned ruins ruling sabotage security serbia serbia_enhance serbia_return serie severely street town unable vehicle which wrecked"
+    "search_text": "000 acting aleksandar aleksandar_cupic announced assistance authoritie bari bari_serbia baric blast call cause continue cupic damaged damaged_homes deadly deadly_explosion deserted enhance enhance_security evacuated explosion explosion_investigation explosive facilitie factory factory_explosion fatalitie find five help homes increased international international_assistance investigate investigation investigation_serbia last least measure military military_facilitie nearly occurred ongoing permanently possibility remain requesting resident resulted return returned ruins ruling sabotage security seeks seeks_international serbia serbia_enhance serbia_return serbia_seeks serie severely street town unable vehicle week which wrecked"
   },
   "related_events": [
     {

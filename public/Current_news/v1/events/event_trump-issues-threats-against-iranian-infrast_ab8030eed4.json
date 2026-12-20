@@ -15,7 +15,7 @@
     "summary": "US President Donald Trump has threatened to target Iranian bridges and power plants in retaliation for any attacks on ships in the Strait of Hormuz. He stated that for each ship fired upon by Iranian forces, the US would respond by destroying a corresponding piece of Iranian infrastructure. This escalation comes amid ongoing tensions in the region and rising oil prices.",
     "status": "active",
     "first_seen_at": "2026-07-22",
-    "last_seen_at": "2026-12-18",
+    "last_seen_at": "2026-12-20",
     "timeline": [
       {
         "development_id": "story_627e2a10f3d02720",
@@ -13771,15 +13771,96 @@
         "first_seen_at": "2026-12-18",
         "last_seen_at": "2026-12-18",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_6b0aa28128868abd",
+        "daily_story_id": "story_6b0aa28128868abd",
+        "date": "2026-12-20",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Russian Strikes in Zaporizhzhia Kill Four; Ukraine Targets Crimea Bridge Again",
+        "summary": "Russian attacks in Zaporizhzhia resulted in the deaths of four individuals, with strikes reported across seven regions, including Nikopol. Concurrently, Ukraine launched another assault on the Crimea bridge, a significant military target, temporarily disrupting traffic ahead of planned ceasefires for the holidays.",
+        "topic_label": "Ukraine Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "Russian attacks in Zaporizhzhia killed four people.",
+          "Strikes occurred in seven regions, including Nikopol.",
+          "Ukraine attacked the Crimea bridge, halting traffic."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "France 24 - English"
+        ],
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge"
+        ],
+        "source_details": [
+          {
+            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
+            "source": "France 24 - English",
+            "link": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "attack",
+            "strike"
+          ],
+          "shared_incident_anchors": [
+            "russia",
+            "ukraine",
+            "zaporizhzhia"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "attack",
+            "conflict",
+            "death",
+            "including",
+            "killed",
+            "resulted",
+            "russia",
+            "strike",
+            "ukraine",
+            "zaporizhzhia"
+          ],
+          "shared_entities": [
+            "russia",
+            "ukraine",
+            "zaporizhzhia"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_ce69ff8002e3a0b4",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-20",
+        "last_seen_at": "2026-12-20",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 166,
+      "public_development_count": 167,
       "questionable_development_count": 17,
       "review_required": true
     },
-    "latest_title": "Russian Strike Destroys Historic Church in Zaporizhzhia",
-    "latest_summary": "A wooden Cossack-style church on Khortytsia Island in Zaporizhzhia, Ukraine, was set ablaze following a Russian strike. Footage shows the church engulfed in flames, and Ukraine's emergency services have confirmed the destruction caused by the attack.",
+    "latest_title": "Russian Strikes in Zaporizhzhia Kill Four; Ukraine Targets Crimea Bridge Again",
+    "latest_summary": "Russian attacks in Zaporizhzhia resulted in the deaths of four individuals, with strikes reported across seven regions, including Nikopol. Concurrently, Ukraine launched another assault on the Crimea bridge, a significant military target, temporarily disrupting traffic ahead of planned ceasefires for the holidays.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -13790,29 +13871,29 @@
       "milestone_development_ids": [
         "story_627e2a10f3d02720",
         "story_8739c669701fa7d1",
-        "story_cddac945f8031097",
-        "story_19bd6aca227ed05d"
+        "story_b6739b7ed1ccd9b3",
+        "story_6b0aa28128868abd"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-18",
-      "development_count": 166,
-      "coverage_packet_count": 185,
-      "date_count": 88,
-      "source_count": 500,
+      "summary_updated_at": "2026-12-20",
+      "development_count": 167,
+      "coverage_packet_count": 186,
+      "date_count": 89,
+      "source_count": 502,
       "independent_source_count": 44,
       "first_date": "2026-07-22",
-      "latest_date": "2026-12-18",
-      "latest_update_title": "Russian Strike Destroys Historic Church in Zaporizhzhia",
+      "latest_date": "2026-12-20",
+      "latest_update_title": "Russian Strikes in Zaporizhzhia Kill Four; Ukraine Targets Crimea Bridge Again",
       "coverage_score": 1.0,
-      "recency_score": 0.875,
-      "rank_score": 0.927,
-      "context_summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Strike Destroys Historic Church in Zaporizhzhia.",
-      "cta_label": "Explore 166 developments"
+      "recency_score": 1.0,
+      "rank_score": 1.0,
+      "context_summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Strikes in Zaporizhzhia Kill Four; Ukraine Targets Crimea Bridge Again.",
+      "cta_label": "Explore 167 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "US President Donald Trump has threatened to target Iranian bridges and power plants in retaliation for any attacks on ships in the Strait of Hormuz. A later development was Houthi Missile Attack on Yemeni Training Camp Results in 53 Deaths. Most recently, a wooden Cossack-style church on Khortytsia Island in Zaporizhzhia, Ukraine, was set ablaze following a Russian strike.",
+      "summary": "US President Donald Trump has threatened to target Iranian bridges and power plants in retaliation for any attacks on ships in the Strait of Hormuz. A later development was Houthi Missile Attack on Yemeni Training Camp Results in 53 Deaths. Most recently, russian attacks in Zaporizhzhia resulted in the deaths of four individuals, with strikes reported across seven regions, including Nikopol.",
       "key_developments": [
         {
           "development_id": "story_627e2a10f3d02720",
@@ -13825,14 +13906,14 @@
           "title": "Houthis Claim Attack on Saudi Base Amid Ongoing Yemen Conflict"
         },
         {
-          "development_id": "story_cddac945f8031097",
-          "date": "2026-11-14",
-          "title": "Nationwide Flight Ground Stop in the US Due to Equipment Overload"
+          "development_id": "story_b6739b7ed1ccd9b3",
+          "date": "2026-11-15",
+          "title": "Zelenskyy Warns Starshield Restrictions Compromise Ukraine's Energy Defense Ahead of Winter"
         },
         {
-          "development_id": "story_19bd6aca227ed05d",
-          "date": "2026-12-18",
-          "title": "Russian Strike Destroys Historic Church in Zaporizhzhia"
+          "development_id": "story_6b0aa28128868abd",
+          "date": "2026-12-20",
+          "title": "Russian Strikes in Zaporizhzhia Kill Four; Ukraine Targets Crimea Bridge Again"
         }
       ],
       "sources": [
@@ -16835,13 +16916,58 @@
           "source": "Euronews",
           "link": "https://www.euronews.com/video/2026/12/18/russian-strike-destroys-historic-cossack-church-in-ukraines-zaporizhzhia",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
+          "source": "France 24 - English",
+          "link": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-18",
+      "updated_at": "2026-12-20",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
     "related_events": [
+      {
+        "event_id": "event_modi-arrives-in-miami-for-g20-summit-with-po_c6f89fe3b8",
+        "title": "Concerns Surround Trump's G20 Summit in Miami as Merz Meets Modi",
+        "relationship": "related_topic",
+        "confidence": 0.95,
+        "shared_entities": [
+          "chancellor_friedrich",
+          "china",
+          "friedrich_merz",
+          "g20",
+          "g20_summit",
+          "german_chancellor",
+          "miami",
+          "trump"
+        ]
+      },
+      {
+        "event_id": "event_trump-highlights-white-house-ballroom-amid-g_1e879fd2ef",
+        "title": "Trump Highlights White House Ballroom Amid GOP Midterm Losses",
+        "relationship": "related_topic",
+        "confidence": 0.95,
+        "shared_entities": [
+          "donald_trump",
+          "europe",
+          "gop",
+          "gop_midterm",
+          "midterm_losse",
+          "republican_party",
+          "trump",
+          "trump_administration",
+          "white_house"
+        ]
+      },
       {
         "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
         "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
@@ -16930,105 +17056,22 @@
         ]
       },
       {
-        "event_id": "event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea",
-        "title": "Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse",
+        "event_id": "event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb",
+        "title": "Chef Injured in NYC Subway Attack; 12-Year-Old Charged",
         "relationship": "related_topic",
         "confidence": 0.95,
         "shared_entities": [
-          "andy_burnham",
-          "bab",
-          "canada",
-          "capture_strategic",
-          "casualtie",
-          "casualtie_rise",
-          "civilian_casualtie",
-          "concurrently_russia",
-          "damage_russia",
-          "el-mandeb",
-          "elon_musk",
-          "fatalitie",
-          "four",
-          "gulf",
-          "houthi",
-          "houthi_capture",
-          "iran-backed_houthi",
-          "kerch_bridge",
-          "kyiv",
-          "kyiv_result",
-          "near_kyiv",
-          "north_korean",
-          "odesa",
-          "oleshky",
-          "perim_island",
-          "red",
-          "red_sea",
-          "red_sea.",
-          "region_result",
-          "russia",
-          "russia_airstrike",
-          "russia_missile",
-          "russia_ukraine",
-          "russian-occupied",
-          "saint_petersburg",
-          "saudi",
-          "saudi_airstrike",
-          "saudi_arabia",
-          "starlink",
-          "uk",
-          "ukraine",
-          "ukraine.",
-          "ukraine_drone",
-          "ukraine_zaporizhzhia",
-          "un",
-          "united_nation",
-          "us",
-          "visit_canada",
-          "volodymyr_zelensky",
-          "volodymyr_zelenskyy",
-          "yemen",
-          "yemen_houthi",
-          "yemen_result",
-          "zaporizhzhia",
-          "zaporizhzhia_ukraine",
-          "zelenskyy_visit"
-        ]
-      },
-      {
-        "event_id": "event_trump-highlights-white-house-ballroom-amid-g_1e879fd2ef",
-        "title": "Trump Highlights White House Ballroom Amid GOP Midterm Losses",
-        "relationship": "related_topic",
-        "confidence": 0.95,
-        "shared_entities": [
-          "donald_trump",
-          "europe",
-          "gop",
-          "gop_midterm",
-          "midterm_losse",
-          "republican_party",
-          "trump",
-          "trump_administration",
-          "white_house"
-        ]
-      },
-      {
-        "event_id": "event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14",
-        "title": "Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China",
-        "relationship": "related_topic",
-        "confidence": 0.95,
-        "shared_entities": [
-          "ai",
           "china",
-          "china.",
           "donald_trump",
-          "g20",
-          "prevent",
-          "russia",
-          "security_concern",
-          "shenzhen",
-          "shenzhen_china",
-          "ukraine",
-          "us",
-          "vladimir_putin"
+          "germany",
+          "iran",
+          "israel",
+          "president",
+          "scott_bessent",
+          "secretary_scott",
+          "treasury_secretary",
+          "united",
+          "us"
         ]
       }
     ],
@@ -17036,71 +17079,72 @@
       "available": true,
       "title": "About Iran War",
       "subject": "Iran War",
-      "summary": "The Iran War is the 2026 armed conflict involving the United States and Iran, with fighting and coercive measures extending beyond Iran into the Gulf and maritime routes around the Strait of Hormuz. It has combined direct military confrontation, threats to commercial navigation, regional spillover involving partners and armed groups, congressional disputes over U.S. war powers, and intermittent diplomacy aimed at restoring a ceasefire.",
+      "summary": "The Iran War is the ongoing 2026 conflict between the United States and Iran, following U.S. and Israeli military operations against Iran that began on February 28, 2026 and Iranian retaliation. A central issue has been security and control of the Strait of Hormuz, where attacks on commercial shipping, U.S. military measures, and intermittent diplomacy have affected regional security and global energy transport.",
       "facts": [
         {
-          "label": "Conflict period",
-          "value": "U.S. hostilities with Iran were reported to have begun on February 28, 2026. A June ceasefire arrangement did not end the conflict: the United Nations reported renewed military confrontations in July and continuing maritime tensions in November 2026.",
+          "label": "Start and status",
+          "value": "U.S. military action against Iran began on February 28, 2026; fighting, naval measures, and diplomatic efforts continued after a June agreement broke down and U.S. strikes resumed in July.",
+          "source_ids": [
+            "o1"
+          ]
+        },
+        {
+          "label": "Main parties and theater",
+          "value": "The conflict principally involves the United States and the Islamic Republic of Iran, with Israeli operations part of its initial phase; its effects extend across the Persian Gulf and to regional states and Iran-aligned armed groups.",
+          "source_ids": [
+            "o2"
+          ]
+        },
+        {
+          "label": "Strait of Hormuz",
+          "value": "The Strait of Hormuz, between Iran and Oman at the entrance to the Persian Gulf, has become the conflict's main maritime flashpoint. About 25% of global maritime trade in crude oil and petroleum products and about 19% of liquefied-natural-gas trade passed through it in 2025.",
+          "source_ids": [
+            "o2"
+          ]
+        },
+        {
+          "label": "Ceasefires and negotiations",
+          "value": "The United States and Iran agreed to an April ceasefire and signed a June 17 memorandum of understanding that contemplated ending military operations and facilitating commercial passage; the ceasefire was declared over after tanker attacks, and the memorandum expired on August 17.",
+          "source_ids": [
+            "o2"
+          ]
+        },
+        {
+          "label": "U.S. legal and congressional question",
+          "value": "Congress has not enacted a declaration of war or a specific authorization for U.S. hostilities against Iran; proposed measures have variously sought to authorize force or direct the President to end hostilities under the War Powers Resolution.",
           "source_ids": [
             "o1",
-            "o2"
-          ]
-        },
-        {
-          "label": "Geographic focus",
-          "value": "The conflict’s principal maritime flashpoint is the Strait of Hormuz, between Iran and Oman, which links the Persian Gulf to the Gulf of Oman and Arabian Sea. The United Nations has also identified risks in the wider Gulf and Bab al-Mandab/Red Sea area.",
-          "source_ids": [
-            "o3",
-            "o2"
-          ]
-        },
-        {
-          "label": "Economic significance",
-          "value": "The Strait of Hormuz is a major global energy chokepoint: in 2024, average oil flows through it were about 20 million barrels per day, equivalent to roughly 20% of global petroleum-liquids consumption. Disruption or threatened disruption of navigation therefore has consequences beyond the combatants.",
-          "source_ids": [
             "o3"
           ]
-        },
-        {
-          "label": "U.S. legal and congressional context",
-          "value": "Under the War Powers Resolution, absent a declaration of war, specific statutory authorization, or a statutory extension, the President must terminate the use of U.S. armed forces within the law’s prescribed period. On July 23, 2026, the House passed H.Con.Res. 89, directing the President to remove U.S. forces from hostilities with Iran, by 214–208.",
-          "source_ids": []
         }
       ],
-      "scope_note": "The selected Muninn timeline covers the July 22–27, 2026 escalation around threats, congressional action, maritime attacks, oil-market pressure and ceasefire talks; it does not attempt to document the conflict’s full origins, all military operations, casualties, or subsequent negotiations.",
+      "scope_note": "The selected timeline focuses on developments from July 22-27, 2026 involving U.S.-Iran escalation, Strait of Hormuz tensions, congressional war-powers action, oil-market effects, Houthi-linked attacks, and ceasefire discussions; it does not provide a complete account of the war's origins, all military operations, or subsequent developments.",
       "sources": [
         {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://www.un.org/sg/en/content/sg/statements/2026-07-12/statement-attributable-the-spokesperson-for-the-secretary-general-the-middle-east",
-          "source_type": "reporting",
+          "title": "Govinfo",
+          "publisher": "Govinfo",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres176ih/xhtml/BILLS-119hjres176ih.html",
+          "source_type": "primary",
           "id": "o1"
         },
         {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://dppa.un.org/en/speeches-and-statements/remarks-by-the-assistant-secretary-general-at-the-security-council-0",
+          "title": "Everycrsreport",
+          "publisher": "Everycrsreport",
+          "url": "https://www.everycrsreport.com/files/2026-08-07_R45281_3d6151e227c61c7faf43873a9e30be6b8c9a6f08.pdf#page=2",
           "source_type": "reporting",
           "id": "o2"
         },
         {
-          "title": "Eia",
-          "publisher": "Eia",
-          "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+          "title": "Govinfo",
+          "publisher": "Govinfo",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hconres105ih/xhtml/BILLS-119hconres105ih.html",
           "source_type": "primary",
           "id": "o3"
-        },
-        {
-          "title": "House",
-          "publisher": "House",
-          "url": "https://clerk.house.gov/Votes/2026282?Title=war",
-          "source_type": "primary",
-          "id": "o4"
         }
       ],
-      "publisher_count": 3,
-      "generated_at": "2026-12-11T06:28:55.773108+00:00",
-      "expires_at": "2026-12-18T06:28:55.773108+00:00",
+      "publisher_count": 2,
+      "generated_at": "2026-12-20T17:42:36.794266+00:00",
+      "expires_at": "2026-12-27T17:42:36.794266+00:00",
       "model": "gpt-5.6-terra",
       "provenance": "openai_web_search_source_grounded_event_overview_v1"
     },
@@ -17465,6 +17509,7 @@
       "crew",
       "crews",
       "crime",
+      "crimea",
       "crimean",
       "critical",
       "criticism",
@@ -17556,6 +17601,7 @@
       "displacement",
       "display",
       "disputed",
+      "disrupting",
       "disruption",
       "distanced",
       "distribution",
@@ -18094,6 +18140,7 @@
       "network",
       "never",
       "next",
+      "nikopol",
       "nine",
       "nizhny",
       "nonsense",
@@ -18547,6 +18594,7 @@
       "technician",
       "tehran",
       "temperature",
+      "temporarily",
       "temporary",
       "tens",
       "tense",
@@ -18861,6 +18909,7 @@
       "commercial_ship",
       "compromise_ukraine",
       "concurrently_russia",
+      "concurrently_ukraine",
       "condemn_russia",
       "conduct_airstrike",
       "confirm_friendly",
@@ -18869,6 +18918,7 @@
       "consider_lawsuit",
       "consider_military",
       "crescent_society",
+      "crimea_bridge",
       "crimean_bridge",
       "critique_uss",
       "crown_prince",
@@ -19211,6 +19261,7 @@
       "near_polish",
       "netanyahu_urges",
       "news._united",
+      "nikopol._concurrently",
       "nizhny",
       "nizhny_novgorod",
       "north_korean",
@@ -19429,6 +19480,7 @@
       "talks_ukraine",
       "talks_vladimir",
       "tanker_near",
+      "target_crimea",
       "target_iran",
       "target_refinerie",
       "targeted_drone",
@@ -19498,6 +19550,7 @@
       "ukraine_russia",
       "ukraine_soldier",
       "ukraine_starshield",
+      "ukraine_target",
       "ukraine_territory",
       "ukraine_war",
       "ukraine_zaporizhzhia",
@@ -19581,24 +19634,24 @@
       "zelenskyy_warns",
       "zone_around"
     ],
-    "search_text": "000 100 109 13-year-old 14-year-old 153 200 2001 2003 2006 2013 2015 2022 2025 2026 2027 2028 246 25th 260 300 400-page 450 48-hour 500 60-day 600 7-year-old 92nd 977 ability ablaze aboard abraham abraham_accord abu abu_dhabi abyei accept access access_restriction accord account accounted accusation accuse accuse_trump accused accusing achieved acknowledged across action actively activity acts additional additionally additionally_egypt address aden aden_airport aden_yemen aden_yemen. adjustment administration administration_engaged advance advocate advocate_respect advocating aerial affected affecting african aggression agree agreed agreement ahead ai aid aimed aiming aims air_force airbase aircraft airlift airline airport airport_iran airport_result airport_saudi airport_targeted airspace airstrike airstrike_cause al-qaeda alert alive allegation alleged alleged_mastermind alleged_support alleged_wedding allegedly allegedly_breache alliance allie allow allowing alongside also alternative ambition america among andy andy_burnham anger annihilate anniversary announce announced announcement announcing another anti-war anti-war_vote ap apartment apartment_building appeal appeal_denied approache approache_russia approval approximately arabia arabia._germany arabia._ukraine arabia_bahrain arabia_denounce arabia_faces arabia_investigate aramco archer area areas armed army army_defend around around_strait arrangement arrested arrived arson artificial asia asia_trip assault assault_brigade assembly assembly_iran assert asserting assertion assessing asset assistance assisted associated attack attacked attempt attempted attempting attend attendance attention attribute attribute_gop attributed attributing authoritie authoritie_request authority avenue average aviation aviation_administration avoid avoid_escalating awareness bab baghaei bahrain bahrain. bahrain_iran bahrain_qatar ballistic baloch baltic baltic_sea barrel base baseless battling becoming began began_israel begin begin_asia behind belaru believe believed benghazi benghazi_libya. benghazi_raise benjamin benjamin_netanyahu berlin bessent bias bias_claim bipartisan black black_sea blaze blessing blockade boat bolster bomb bomber bombing bombing_iran border border_crossing boston boston_marathon both both_poland breach breach_iran breache breache_finnish breakdown breakdown_ukraine brent brent_crude brics brics_leader bridge brief brigade bring bring_resident britain britain_prime broader building building_near burnham bus_station call called calls calm came camp camp_result campaign canada cancel cancel_attendance cancel_joint cancel_planned canceled cancellation capabilitie capital captivity capture capture_strategic captured cargo carrier carrying casualtie casualtie_overnight casualtie_reported casualtie_rise casualtie_russia casualty cause cause_damage cause_injurie caused causing caution caution_europe cautiou cctv ceased ceasefire ceasefire_evacuee ceasefire_negotiation ceasefire_proposed celebrate celebrated center centered central central_command centre centre_result ceremony chamber chancellor chancellor_friedrich change characterized characterizing chemical chemical_weapon chief child children china china. china._iran chose christma church circumstance citing citizen civil civilian civilian_casualtie claim claim_destruction claim_dzhokhar claim_friendly claim_missile claim_putin claim_ukraine claim_victory claimed claiming clarify clashe close closely closure coalition coalition_conduct coalition_intercept coast coastline coastline_impacting coincide coinciding collapse combat come comes command commemorate commemorate_anniversary commemorate_victim commemoration comment commented commercial commercial_ship commitment communicated communication community company compensation completed compromise compromise_ukraine concern concerning conclude concluded concurrently concurrently_russia condemn condemn_russia condemned condemning condition conduct conduct_airstrike conducted confirm confirm_friendly confirm_origin confirmed confirming conflict conflicting confront confrontation congress connected connection consecutive consequence consider consider_lawsuit consider_military considered considering constitute constraint consult context contingent continuation continue continuing contributed control convened corps corresponding cossack-style costs counter countrie court cover crash crashe crashed create credibility credible crescent crescent_society crew crews crime crimean crimean_bridge critical criticism criticize criticized critique critique_uss crossed crossing crown crown_prince crucial crude cruise curbing current currently cyber d.c. damage damage_riyadh damage_russia damaged danger dead deadliest deadline deadline_donald deadly deadly_houthi deadly_iran deal deal_deadline deal_negotiation deal_trump death debating deceased december decided decision decision_may decisive declaration declaration_iran declare declared declaring decline deepening defeat defend defend_action defending defense defense_ahead defense_alliance defense_failure defense_ministry delegation deliberate deliberating deliver delusion demand demand_compensation demanded democrat democratic denial denial_iraq denie denie_allegation denie_involvement denie_ongoing denied denounce denounce_drone deploy deploy_troop deployment deployment_duration deportation deporting deporting_iran depot describe describe_iran described despite destroy destroy_historic destroyed destroyer destroying destruction detailing determine detrimental devastating developing development dhabi diesel diesel_price dignitarie diplomat diplomatic diplomatic_effort dire direct dirty dirty_bomb disable disable_ship disabled disarmament discontent discuss discussion dismissed displacement display disputed disruption distanced distribution district diversion dnipro dnipro_river. docked document donald donald_trump dorohusk doubt down downed downed_fighter downed_qatar downing downy dozen dozen_injurie drawn drill driven drone drone_airlift drone_factory drone_shootdown drone_show drop duration dymer dzhokhar dzhokhar_tsarnaev each earlier early early-warning east east-west east-west_pipeline east._additionally eastern eastern_authoritie economic economic_warfare economy effective effectively effectiveness effort effort_russia egypt egyptian eight eighth ejected el-mandeb elderly election electorate electricity elon elon_musk embassy emergency emergency_service. emotional emphasized employed empty encouraged ended ending enemy energy energy_defense energy_facilitie energy_target engage engaged english engulfed enhance enough enter entrance envoy equipment equipment_overload escalate escalated escalating escalating_iran escalating_tension escalation esmaeil esmaeil_baghaei establish established estimate estonia eu europe europe. european european_leader evacuated evacuating evacuation evacuation_operation evacuee evaded evening event ever evidence exacerbated exact exceed exceeding exchange excluded excluding execute execute_first executed exercise exercised expanded expansion expect expected experienced experiencing expiration expired exploring explosion export export_iran-aligned export_terminal express express_concern expresse expresse_discontent expressed expressing extend extend_pause extension extensive extensive_damage external extinguish f-16 f-16. f-16_fighter f-16_near face faced faces faces_houthi faces_starlink facilitate facilitated facilitie facilitie_saudi facility factory fade fail failed failing failure fair fair_response faisaliah faisaliah_tower familie family fatal fatalitie feature february february_trump federal federal_aviation fell fight fighter fighter_jet fighter_jets fighting finland finland_defense finnish finnish_airspace fire fired firefighter firefighting fires firing firmly first first_drone first_time five five-storey flame flashpoint flight flight_ground florida florida_trump fluctuation focus focused focusing foiled foiled_missile follow followed footage force force_target foreign foreign_ministry forget form formation four framework framing freedom freedom_shield freezing fresh friday friedrich friedrich_merz friendly front front_line frontline frustration fuel full-scale funeral further future g20 g20_summit g7 gain gain_control gallon gas general general_assembly german german_chancellor germany giant girl global golf gomel gomel_belaru goods gop gop_midterm governor graham grain grain_export grid ground ground_stop group gru guantanamo guantanamo_bay guard guard_corps gulf gulf_neighbor gulf_tanker half halt halted halts handling happy health heating heels heightened heightening heinou held helicopter helicopter_allegedly help herzog high high-ranking high_drone higher highest highlight highlighted highlighting hijacker himself hinder historic historic_church historical history hodeidah holding holding_iran holiday holiday_ceasefire holiday_russia home hometown honor honored hopes hormuz hormuz._drone hormuz._iran hormuz._trump hormuz_deal hormuz_iran hormuz_stalemate hormuz_tension hospital hosted hostilitie hours house house_votes houthi houthi-run houthi_capture houthi_claim houthi_drone houthi_gain houthi_missile houthi_rebel houthis. houthis._russia however humanitarian humanitarian_hub hundred hurry hybrid ignite ignited igniting ihor ihor_terekhov. image impact impacted impacting implemented implication importance impose imposed incident incident_downed incident_involving inclined include included including increase increased increased_military increasing india india_brics indicate indicate_iran indicate_possible indicate_support indicated indicating indication indirect individual industrial inflation influence information infrastructure infrastructure_intensify initial initiate injure injured injurie injuring inquiry instead intelligence intended intense intense_drone intensifie intensified intensify intensive intensive_talks intercept intercept_houthi intercepted intercepting interception interested interfere interim international international_airport international_response internationally internet internet_access interpreting intimidate invaded invasion investigate investigate_defense investigating investigation investigation_underway involved involvement involving involving_f-16 iran iran-aligned iran-aligned_houthi iran-backed iran-backed_houthi iran. iran._houthi iran._iran iran._they iran_blockade iran_chemical iran_claim iran_denie iran_drone iran_extend iran_foreign iran_infrastructure iran_launche iran_leader iran_militia iran_negotiation iran_operation iran_pause iran_pending iran_pilot iran_post-midterm iran_promise iran_qeshm iran_red iran_respond iran_revolutionary iran_rocket iran_tanker iran_target iran_tension iran_threaten iran_war iran_wedding iranian-backed iranian-backed_houthi iraq iraq. iraq_confirm iraqi isaac isaac_herzog islamic islamic_republic. island island_ahead island_escalating island_iran islands-flagged israel israel_defense israel_katz israel_prime israel_warns issue issue_threat issue_warning issued italian italian_iran italy italy_urge itinerary january jared jared_kushner jd jet-powered jet_crashe jet_near jets jets_downed jinping jizan jizan. join joined joining joint joint_drill jong-un jordan jordanian journey judge july june juror juror_bias just kaja kaja_kalla kalla katz kerch kerch_bridge key_nuclear khalid khalid_international khalid_sheikh kharg kharg_island kharkiv kharkiv. kharkiv_bus kharkiv_ukraine khortytsia khortytsia_island kill killed kills kim_jong-un kindergarten king king_khalid kingdom known korea korea_due korean kremlin kryvyi kryvyi_rih kuhestak kuhestak_iran kushner kuwait kuwait_iran kyiv kyiv_apartment kyiv_petrol kyiv_power kyiv_region kyiv_result kyiv_shopping kyiv_target kyiv_ukraine kyiv_ukraine. label labeled labeling lack land landed landmine lane larak larak_island large-scale largest lasted late launch launche launche_retaliatory launche_targeted launched launcher launching lawsuit lead leader leader_claim leader_express leader_issue leader_reaffirm leadership leading learning least leave leaving left legislative legislative_polls legitimate length leo_xiv less libya libya._german libya_eastern life lift likely likening limit limit_trump limitation limited lincoln lincoln_deployment lindsey lindsey_graham line line_ukraine link linked lives loaded local localized locate located location locked long longest losing loss losse lost loved lull lviv lviv. lviv._houthi lviv_region made major majority make mall management manufacturer many marathon marathon_bomber march marco marco_rubio marine marine_cancel maritime mark mark_escalation marked market marking marks marshall marshall_islands-flagged masoud masoud_pezeshkian mastermind mastermind_khalid matter may_extend mayor mayor_ihor meant meanwhile meanwhile_kuwait meanwhile_saudi measure mecca mecca_defense media mediator meet meet_zelensky meeting meets member merkury merz method miami miami_trump mid-october middle middle_east middle_east. middle_eastern midterm midterm_election midterm_losse midterm_result military military_action military_aggression military_confirm military_destroy military_disable military_faces military_presence military_support militia militia_denial mines ministry missile missing mistakenly mocking mohammed mokha moment monday month morale morning moscow moscow_talks most mother mourning move moves multiple municipal munition musk mutual nation nation_general national national_opera. nationwide nationwide_flight nato nature naval near near_hormuz near_iran near_kharg near_kyiv near_polish nearly necessary need negotiate negotiating negotiation negotiator neighbor netanyahu netanyahu_urges network never news._united next nine nizhny nizhny_novgorod nonsense north north_korean notably noted notice november november_russia novgorod nuclear nuclear_talks number numerou obolon observed obstructing occur occurred october odesa odesa. odesa._rescuer odesa_result odesa_ukraine offensive offer offer_support office officially oil oleshky oleshky_reach oman ones ongoing ongoing_drone ongoing_houthi ongoing_negotiation ongoing_russia ongoing_tension ongoing_ukraine-russia ongoing_yemen online onset opera operation operation_bring operation_saves operation_trump opposition optimism opting order ordered origin originated orthodox orthodox_christma other out_compromise outage outage_russia outcome outdated outpost outside overload overnight overnight_russia overturn overwhelmed pacific pacific_archer package painful pakistan pakistan_deploy pakistani palace palau-flagged parliamentary part particularly partie party passe passe_without passed past patient pause paused pavlohrad peace peace_effort peace_talks peaceful pending pending_deal pentagon pentagon_ceremony perim perim_island perimeter period persian persian_gulf personnel petersburg petrol petrol_station pezeshkian phase philippine philippine_ahead piece pilot pipeline place plaintiff plane planned planning planning_dirty plans plant pledged plotting poignant poland poland_prompting policie policie_iran policy polish polish_border political polls polls_iran pope pope_leo ports poses position possess possibility possible possible_friendly possible_preemptive possible_upcoming post-midterm post-midterm_benjamin posture potatoe potential potential_war potentially power power_infrastructure power_outage power_regarding precautionary precision predominantly preemptive prepare prepared preparing presence present presidency president presidential presidential_palace pressing pressure prevent preventing previou previously price price_decline price_exceed price_reach price_surge primarily prime prince prince_cancel prince_mohammed prior prisoner proceed production program progress projectile prominent promise promise_retaliation prompted prompting prompting_international properly proposal propose proposed propulsion prospect protect protecting provide provided province provocation publicly punishment pursue pursuing push putin putin_claim putin_engage putin_rules putin_seeks qatar qatar_refute qatari qeshm qeshm_island question quick radar radar_system raise raise_security raised raising ramp rapid reach reach_record reach_ukraine reached reaching reaction reaffirm reaffirm_support reaffirming reality reason rebel rebel-held rebel_continue rebuke receive received recent recent_russia recognized record record_high recreated recruit red red_crescent red_sea red_sea. reduce reduce_military reduced reducing referred refinerie refinerie_despite refinerie_russia refinery reflect reflect_rejection reflecting refrain refute refute_claim regarding regarding_iran regime region region_recent region_result region_russia region_yemen regional regional_allie regulation reignited reinforcing reject rejection related release released remain remark remembering removal renewed reopen reopened reopening reported reportedly representative representing republic republic._pezeshkian republican republican_party request request_russia requested rescue rescue_operation rescued rescuer resident residential residential_areas resolution resolve resolving resort resource respect respite respond responded responding response responsibility restrict restricted restricted_zone restriction restriction_compromise result result_reflect resulted resulting resume resumed resurgence retaliate retaliation retaliatory return returned reveal revolutionary revolutionary_guard revolutionary_guards. rise risen rising rising_tension river river._additionally riyadh riyadh_airport riyadh_king riyadh_saudi riyadh_skyscraper riyadh_yemen rocket rocket_launcher role rostov rough round route rubble rubio rules rules_out russia russia-ukraine russia. russia._iran russia._missile russia._ukraine russia._zelensky russia_airstrike russia_drone russia_energy russia_germany russia_gru russia_helicopter russia_indicate russia_launche russia_missile russia_recent russia_ryazan russia_ship russia_ukraine russian-occupied ryazan sabotage safely sailor saint saint_petersburg salman samara same sanaa sanaa_yemen. sanction sapphire satellite saturday saudi saudi-led saudi-led_coalition saudi_airport saudi_airstrike saudi_arabia saudi_arabia. saudi_base saudi_coalition saudi_crown saudi_force saudi_foreign saudi_pipeline saves saves_woman saving scene scheduled school scott scott_bessent sea._meanwhile sea_coastline sea_region sea_result searching seat seated second secretary secretary_scott security security_concern security_talks seeks seeks_peace seen self-determination senior sentence sentence_appeal september september. september_video serie seriou seriously serve service servicemen serving setback seven seven-day several several_trapped severe severely shabwa shared sharing sheikh sheikh_mohammed shenzhen shenzhen_china shield shift ship ship_attempting shipping shipping_houthi ships shootdown shopping shopping_centre short-term shortened shortly shot should show show_commemorate showcase showcasing showing shows shrapnel side sides siding significant significantly since since_iran single site sites situation six six-month skip skyscraper skyscraper_yemen small small_potatoe smoke social society soldier soldier_released solidarity solution some soon sought south south_korea southern space spark spark_mourning speaking specifically speech spokesperson stability stage stalemate stalled standing stark starlink starlink_internet starshield starshield_restriction start starting stated statement stating station station_claim stepping stern steve steve_witkoff still stop strait strait_threatening strategic strategic_bab strategic_island strategy strengthen strike striking strong strong_retaliation struck submission success successfully such sudan sudan. sudan._evacuee sudden suggested suggesting suggestion summit summit_conclude summit_donald summit_trump sunday supplie supply supply_concern support supported supporting supporting_russia supreme surface surface-to-air surge surge_past surged surpassed surprise surrender surrounding suspect suspected suspected_drone suspend suspended swap swift system take taken takeover taking talks talks_european talks_passe talks_recent talks_ukraine talks_vladimir tanker tanker_near target target_iran target_refinerie targeted targeted_drone targeting technician tehran temperature temporary tens tense tension tension_iran tension_recent terekhov terminal terminal_escalate territorie territory territory_resident terror terrorism terrorist than them there thermal these they thick those though thousand threat threaten threaten_strong threatened threatening three three-day threod threod_system through throughout thursday thursday_russia thwarting tighten time time_since timeline toll tolls total toughest toward tower track traditional traffic tragic train train_near training training_camp transfer transition transmission transportation transported trapped travel treasury treasury_secretary trial trial_scheduled tribunal tribute trilateral trip troop truce truce_breakdown trump trump_administration trump_advocate trump_begin trump_cancel trump_claim trump_commemorate trump_critique trump_demand trump_describe trump_expresse trump_halts trump_indicate trump_issue trump_meet trump_threat trump_ukraine trump_war trump_warns trump_weigh truth truth_social tsarnaev tuesday tuesday_ukraine turkey twin twin_tower typically u.s. u.s.-iran u.s.-iran_peace uae. uk ukraine ukraine-poland ukraine-poland_border ukraine-russia ukraine. ukraine._both ukraine._however ukraine._resident ukraine._russia ukraine_agree ukraine_ahead ukraine_assault ukraine_condemn ukraine_drone ukraine_energy ukraine_execute ukraine_humanitarian ukraine_kyiv ukraine_military ukraine_resume ukraine_resumed ukraine_russia ukraine_soldier ukraine_starshield ukraine_territory ukraine_war ukraine_zaporizhzhia ukrainian-held ulchi ulchi_freedom umbrella un unclear under undermine undermining underway unfeasible unfolding unharmed unidentified unilateral united united_nation united_states. unmanned until upcoming upcoming_negotiation upcoming_talks upon urge urge_ukraine urged urgency urges urges_trump urging us us-brokered us-iran us-russia us-russia_security us. used using uss uss_lincoln vance vance_attribute variou vary vehicle velos velos_sapphire vessel vice victim victim_ahead victorie victory video view vile violated violating violence visit visit_canada visiting vital vladimir vladimir_putin volodymyr volodymyr_zelensky volodymyr_zelenskyy volodymyr_zelenskyy. vote vote_iran voted voter votes vowed wait wanted wants war war_began war_constraint war_crime war_decision war_policie war_power war_talks warehouse warfare warfare_declaration warned warning warns warns_iran warns_starshield warsaw warsaw-bound warship washington washington_d.c. washington_iran waterway wave weapon weapon_development wedding wedding_bombing wedding_spark wednesday week weekend weekly weekly_gain weeks weigh weigh_military well west western what when where whether which while white white_house widening widespread winter winter_approache winter_ukraine withdrawal within without without_agreement witkoff woman woman_trapped wooden worked worker working worldwide worried would wounded wounded_soldier wreckage xiv xiv_commemorate yahodyn yahodyn_dorohusk year year._discussion year_holiday years yemen yemen. yemen._zelenskyy yemen_hodeidah yemen_houthi yemen_red yemen_result yemeni yemeni_houthi yemeni_presidential yemeni_training york york._houthi zaporizhzhia zaporizhzhia_result zaporizhzhia_ukraine zelensky zelensky_accuse zelensky_caution zelensky_indicate zelenskyy zelenskyy._escalation zelenskyy_claim zelenskyy_visit zelenskyy_warns zone zone_around"
+    "search_text": "000 100 109 13-year-old 14-year-old 153 200 2001 2003 2006 2013 2015 2022 2025 2026 2027 2028 246 25th 260 300 400-page 450 48-hour 500 60-day 600 7-year-old 92nd 977 ability ablaze aboard abraham abraham_accord abu abu_dhabi abyei accept access access_restriction accord account accounted accusation accuse accuse_trump accused accusing achieved acknowledged across action actively activity acts additional additionally additionally_egypt address aden aden_airport aden_yemen aden_yemen. adjustment administration administration_engaged advance advocate advocate_respect advocating aerial affected affecting african aggression agree agreed agreement ahead ai aid aimed aiming aims air_force airbase aircraft airlift airline airport airport_iran airport_result airport_saudi airport_targeted airspace airstrike airstrike_cause al-qaeda alert alive allegation alleged alleged_mastermind alleged_support alleged_wedding allegedly allegedly_breache alliance allie allow allowing alongside also alternative ambition america among andy andy_burnham anger annihilate anniversary announce announced announcement announcing another anti-war anti-war_vote ap apartment apartment_building appeal appeal_denied approache approache_russia approval approximately arabia arabia._germany arabia._ukraine arabia_bahrain arabia_denounce arabia_faces arabia_investigate aramco archer area areas armed army army_defend around around_strait arrangement arrested arrived arson artificial asia asia_trip assault assault_brigade assembly assembly_iran assert asserting assertion assessing asset assistance assisted associated attack attacked attempt attempted attempting attend attendance attention attribute attribute_gop attributed attributing authoritie authoritie_request authority avenue average aviation aviation_administration avoid avoid_escalating awareness bab baghaei bahrain bahrain. bahrain_iran bahrain_qatar ballistic baloch baltic baltic_sea barrel base baseless battling becoming began began_israel begin begin_asia behind belaru believe believed benghazi benghazi_libya. benghazi_raise benjamin benjamin_netanyahu berlin bessent bias bias_claim bipartisan black black_sea blaze blessing blockade boat bolster bomb bomber bombing bombing_iran border border_crossing boston boston_marathon both both_poland breach breach_iran breache breache_finnish breakdown breakdown_ukraine brent brent_crude brics brics_leader bridge brief brigade bring bring_resident britain britain_prime broader building building_near burnham bus_station call called calls calm came camp camp_result campaign canada cancel cancel_attendance cancel_joint cancel_planned canceled cancellation capabilitie capital captivity capture capture_strategic captured cargo carrier carrying casualtie casualtie_overnight casualtie_reported casualtie_rise casualtie_russia casualty cause cause_damage cause_injurie caused causing caution caution_europe cautiou cctv ceased ceasefire ceasefire_evacuee ceasefire_negotiation ceasefire_proposed celebrate celebrated center centered central central_command centre centre_result ceremony chamber chancellor chancellor_friedrich change characterized characterizing chemical chemical_weapon chief child children china china. china._iran chose christma church circumstance citing citizen civil civilian civilian_casualtie claim claim_destruction claim_dzhokhar claim_friendly claim_missile claim_putin claim_ukraine claim_victory claimed claiming clarify clashe close closely closure coalition coalition_conduct coalition_intercept coast coastline coastline_impacting coincide coinciding collapse combat come comes command commemorate commemorate_anniversary commemorate_victim commemoration comment commented commercial commercial_ship commitment communicated communication community company compensation completed compromise compromise_ukraine concern concerning conclude concluded concurrently concurrently_russia concurrently_ukraine condemn condemn_russia condemned condemning condition conduct conduct_airstrike conducted confirm confirm_friendly confirm_origin confirmed confirming conflict conflicting confront confrontation congress connected connection consecutive consequence consider consider_lawsuit consider_military considered considering constitute constraint consult context contingent continuation continue continuing contributed control convened corps corresponding cossack-style costs counter countrie court cover crash crashe crashed create credibility credible crescent crescent_society crew crews crime crimea crimea_bridge crimean crimean_bridge critical criticism criticize criticized critique critique_uss crossed crossing crown crown_prince crucial crude cruise curbing current currently cyber d.c. damage damage_riyadh damage_russia damaged danger dead deadliest deadline deadline_donald deadly deadly_houthi deadly_iran deal deal_deadline deal_negotiation deal_trump death debating deceased december decided decision decision_may decisive declaration declaration_iran declare declared declaring decline deepening defeat defend defend_action defending defense defense_ahead defense_alliance defense_failure defense_ministry delegation deliberate deliberating deliver delusion demand demand_compensation demanded democrat democratic denial denial_iraq denie denie_allegation denie_involvement denie_ongoing denied denounce denounce_drone deploy deploy_troop deployment deployment_duration deportation deporting deporting_iran depot describe describe_iran described despite destroy destroy_historic destroyed destroyer destroying destruction detailing determine detrimental devastating developing development dhabi diesel diesel_price dignitarie diplomat diplomatic diplomatic_effort dire direct dirty dirty_bomb disable disable_ship disabled disarmament discontent discuss discussion dismissed displacement display disputed disrupting disruption distanced distribution district diversion dnipro dnipro_river. docked document donald donald_trump dorohusk doubt down downed downed_fighter downed_qatar downing downy dozen dozen_injurie drawn drill driven drone drone_airlift drone_factory drone_shootdown drone_show drop duration dymer dzhokhar dzhokhar_tsarnaev each earlier early early-warning east east-west east-west_pipeline east._additionally eastern eastern_authoritie economic economic_warfare economy effective effectively effectiveness effort effort_russia egypt egyptian eight eighth ejected el-mandeb elderly election electorate electricity elon elon_musk embassy emergency emergency_service. emotional emphasized employed empty encouraged ended ending enemy energy energy_defense energy_facilitie energy_target engage engaged english engulfed enhance enough enter entrance envoy equipment equipment_overload escalate escalated escalating escalating_iran escalating_tension escalation esmaeil esmaeil_baghaei establish established estimate estonia eu europe europe. european european_leader evacuated evacuating evacuation evacuation_operation evacuee evaded evening event ever evidence exacerbated exact exceed exceeding exchange excluded excluding execute execute_first executed exercise exercised expanded expansion expect expected experienced experiencing expiration expired exploring explosion export export_iran-aligned export_terminal express express_concern expresse expresse_discontent expressed expressing extend extend_pause extension extensive extensive_damage external extinguish f-16 f-16. f-16_fighter f-16_near face faced faces faces_houthi faces_starlink facilitate facilitated facilitie facilitie_saudi facility factory fade fail failed failing failure fair fair_response faisaliah faisaliah_tower familie family fatal fatalitie feature february february_trump federal federal_aviation fell fight fighter fighter_jet fighter_jets fighting finland finland_defense finnish finnish_airspace fire fired firefighter firefighting fires firing firmly first first_drone first_time five five-storey flame flashpoint flight flight_ground florida florida_trump fluctuation focus focused focusing foiled foiled_missile follow followed footage force force_target foreign foreign_ministry forget form formation four framework framing freedom freedom_shield freezing fresh friday friedrich friedrich_merz friendly front front_line frontline frustration fuel full-scale funeral further future g20 g20_summit g7 gain gain_control gallon gas general general_assembly german german_chancellor germany giant girl global golf gomel gomel_belaru goods gop gop_midterm governor graham grain grain_export grid ground ground_stop group gru guantanamo guantanamo_bay guard guard_corps gulf gulf_neighbor gulf_tanker half halt halted halts handling happy health heating heels heightened heightening heinou held helicopter helicopter_allegedly help herzog high high-ranking high_drone higher highest highlight highlighted highlighting hijacker himself hinder historic historic_church historical history hodeidah holding holding_iran holiday holiday_ceasefire holiday_russia home hometown honor honored hopes hormuz hormuz._drone hormuz._iran hormuz._trump hormuz_deal hormuz_iran hormuz_stalemate hormuz_tension hospital hosted hostilitie hours house house_votes houthi houthi-run houthi_capture houthi_claim houthi_drone houthi_gain houthi_missile houthi_rebel houthis. houthis._russia however humanitarian humanitarian_hub hundred hurry hybrid ignite ignited igniting ihor ihor_terekhov. image impact impacted impacting implemented implication importance impose imposed incident incident_downed incident_involving inclined include included including increase increased increased_military increasing india india_brics indicate indicate_iran indicate_possible indicate_support indicated indicating indication indirect individual industrial inflation influence information infrastructure infrastructure_intensify initial initiate injure injured injurie injuring inquiry instead intelligence intended intense intense_drone intensifie intensified intensify intensive intensive_talks intercept intercept_houthi intercepted intercepting interception interested interfere interim international international_airport international_response internationally internet internet_access interpreting intimidate invaded invasion investigate investigate_defense investigating investigation investigation_underway involved involvement involving involving_f-16 iran iran-aligned iran-aligned_houthi iran-backed iran-backed_houthi iran. iran._houthi iran._iran iran._they iran_blockade iran_chemical iran_claim iran_denie iran_drone iran_extend iran_foreign iran_infrastructure iran_launche iran_leader iran_militia iran_negotiation iran_operation iran_pause iran_pending iran_pilot iran_post-midterm iran_promise iran_qeshm iran_red iran_respond iran_revolutionary iran_rocket iran_tanker iran_target iran_tension iran_threaten iran_war iran_wedding iranian-backed iranian-backed_houthi iraq iraq. iraq_confirm iraqi isaac isaac_herzog islamic islamic_republic. island island_ahead island_escalating island_iran islands-flagged israel israel_defense israel_katz israel_prime israel_warns issue issue_threat issue_warning issued italian italian_iran italy italy_urge itinerary january jared jared_kushner jd jet-powered jet_crashe jet_near jets jets_downed jinping jizan jizan. join joined joining joint joint_drill jong-un jordan jordanian journey judge july june juror juror_bias just kaja kaja_kalla kalla katz kerch kerch_bridge key_nuclear khalid khalid_international khalid_sheikh kharg kharg_island kharkiv kharkiv. kharkiv_bus kharkiv_ukraine khortytsia khortytsia_island kill killed kills kim_jong-un kindergarten king king_khalid kingdom known korea korea_due korean kremlin kryvyi kryvyi_rih kuhestak kuhestak_iran kushner kuwait kuwait_iran kyiv kyiv_apartment kyiv_petrol kyiv_power kyiv_region kyiv_result kyiv_shopping kyiv_target kyiv_ukraine kyiv_ukraine. label labeled labeling lack land landed landmine lane larak larak_island large-scale largest lasted late launch launche launche_retaliatory launche_targeted launched launcher launching lawsuit lead leader leader_claim leader_express leader_issue leader_reaffirm leadership leading learning least leave leaving left legislative legislative_polls legitimate length leo_xiv less libya libya._german libya_eastern life lift likely likening limit limit_trump limitation limited lincoln lincoln_deployment lindsey lindsey_graham line line_ukraine link linked lives loaded local localized locate located location locked long longest losing loss losse lost loved lull lviv lviv. lviv._houthi lviv_region made major majority make mall management manufacturer many marathon marathon_bomber march marco marco_rubio marine marine_cancel maritime mark mark_escalation marked market marking marks marshall marshall_islands-flagged masoud masoud_pezeshkian mastermind mastermind_khalid matter may_extend mayor mayor_ihor meant meanwhile meanwhile_kuwait meanwhile_saudi measure mecca mecca_defense media mediator meet meet_zelensky meeting meets member merkury merz method miami miami_trump mid-october middle middle_east middle_east. middle_eastern midterm midterm_election midterm_losse midterm_result military military_action military_aggression military_confirm military_destroy military_disable military_faces military_presence military_support militia militia_denial mines ministry missile missing mistakenly mocking mohammed mokha moment monday month morale morning moscow moscow_talks most mother mourning move moves multiple municipal munition musk mutual nation nation_general national national_opera. nationwide nationwide_flight nato nature naval near near_hormuz near_iran near_kharg near_kyiv near_polish nearly necessary need negotiate negotiating negotiation negotiator neighbor netanyahu netanyahu_urges network never news._united next nikopol nikopol._concurrently nine nizhny nizhny_novgorod nonsense north north_korean notably noted notice november november_russia novgorod nuclear nuclear_talks number numerou obolon observed obstructing occur occurred october odesa odesa. odesa._rescuer odesa_result odesa_ukraine offensive offer offer_support office officially oil oleshky oleshky_reach oman ones ongoing ongoing_drone ongoing_houthi ongoing_negotiation ongoing_russia ongoing_tension ongoing_ukraine-russia ongoing_yemen online onset opera operation operation_bring operation_saves operation_trump opposition optimism opting order ordered origin originated orthodox orthodox_christma other out_compromise outage outage_russia outcome outdated outpost outside overload overnight overnight_russia overturn overwhelmed pacific pacific_archer package painful pakistan pakistan_deploy pakistani palace palau-flagged parliamentary part particularly partie party passe passe_without passed past patient pause paused pavlohrad peace peace_effort peace_talks peaceful pending pending_deal pentagon pentagon_ceremony perim perim_island perimeter period persian persian_gulf personnel petersburg petrol petrol_station pezeshkian phase philippine philippine_ahead piece pilot pipeline place plaintiff plane planned planning planning_dirty plans plant pledged plotting poignant poland poland_prompting policie policie_iran policy polish polish_border political polls polls_iran pope pope_leo ports poses position possess possibility possible possible_friendly possible_preemptive possible_upcoming post-midterm post-midterm_benjamin posture potatoe potential potential_war potentially power power_infrastructure power_outage power_regarding precautionary precision predominantly preemptive prepare prepared preparing presence present presidency president presidential presidential_palace pressing pressure prevent preventing previou previously price price_decline price_exceed price_reach price_surge primarily prime prince prince_cancel prince_mohammed prior prisoner proceed production program progress projectile prominent promise promise_retaliation prompted prompting prompting_international properly proposal propose proposed propulsion prospect protect protecting provide provided province provocation publicly punishment pursue pursuing push putin putin_claim putin_engage putin_rules putin_seeks qatar qatar_refute qatari qeshm qeshm_island question quick radar radar_system raise raise_security raised raising ramp rapid reach reach_record reach_ukraine reached reaching reaction reaffirm reaffirm_support reaffirming reality reason rebel rebel-held rebel_continue rebuke receive received recent recent_russia recognized record record_high recreated recruit red red_crescent red_sea red_sea. reduce reduce_military reduced reducing referred refinerie refinerie_despite refinerie_russia refinery reflect reflect_rejection reflecting refrain refute refute_claim regarding regarding_iran regime region region_recent region_result region_russia region_yemen regional regional_allie regulation reignited reinforcing reject rejection related release released remain remark remembering removal renewed reopen reopened reopening reported reportedly representative representing republic republic._pezeshkian republican republican_party request request_russia requested rescue rescue_operation rescued rescuer resident residential residential_areas resolution resolve resolving resort resource respect respite respond responded responding response responsibility restrict restricted restricted_zone restriction restriction_compromise result result_reflect resulted resulting resume resumed resurgence retaliate retaliation retaliatory return returned reveal revolutionary revolutionary_guard revolutionary_guards. rise risen rising rising_tension river river._additionally riyadh riyadh_airport riyadh_king riyadh_saudi riyadh_skyscraper riyadh_yemen rocket rocket_launcher role rostov rough round route rubble rubio rules rules_out russia russia-ukraine russia. russia._iran russia._missile russia._ukraine russia._zelensky russia_airstrike russia_drone russia_energy russia_germany russia_gru russia_helicopter russia_indicate russia_launche russia_missile russia_recent russia_ryazan russia_ship russia_ukraine russian-occupied ryazan sabotage safely sailor saint saint_petersburg salman samara same sanaa sanaa_yemen. sanction sapphire satellite saturday saudi saudi-led saudi-led_coalition saudi_airport saudi_airstrike saudi_arabia saudi_arabia. saudi_base saudi_coalition saudi_crown saudi_force saudi_foreign saudi_pipeline saves saves_woman saving scene scheduled school scott scott_bessent sea._meanwhile sea_coastline sea_region sea_result searching seat seated second secretary secretary_scott security security_concern security_talks seeks seeks_peace seen self-determination senior sentence sentence_appeal september september. september_video serie seriou seriously serve service servicemen serving setback seven seven-day several several_trapped severe severely shabwa shared sharing sheikh sheikh_mohammed shenzhen shenzhen_china shield shift ship ship_attempting shipping shipping_houthi ships shootdown shopping shopping_centre short-term shortened shortly shot should show show_commemorate showcase showcasing showing shows shrapnel side sides siding significant significantly since since_iran single site sites situation six six-month skip skyscraper skyscraper_yemen small small_potatoe smoke social society soldier soldier_released solidarity solution some soon sought south south_korea southern space spark spark_mourning speaking specifically speech spokesperson stability stage stalemate stalled standing stark starlink starlink_internet starshield starshield_restriction start starting stated statement stating station station_claim stepping stern steve steve_witkoff still stop strait strait_threatening strategic strategic_bab strategic_island strategy strengthen strike striking strong strong_retaliation struck submission success successfully such sudan sudan. sudan._evacuee sudden suggested suggesting suggestion summit summit_conclude summit_donald summit_trump sunday supplie supply supply_concern support supported supporting supporting_russia supreme surface surface-to-air surge surge_past surged surpassed surprise surrender surrounding suspect suspected suspected_drone suspend suspended swap swift system take taken takeover taking talks talks_european talks_passe talks_recent talks_ukraine talks_vladimir tanker tanker_near target target_crimea target_iran target_refinerie targeted targeted_drone targeting technician tehran temperature temporarily temporary tens tense tension tension_iran tension_recent terekhov terminal terminal_escalate territorie territory territory_resident terror terrorism terrorist than them there thermal these they thick those though thousand threat threaten threaten_strong threatened threatening three three-day threod threod_system through throughout thursday thursday_russia thwarting tighten time time_since timeline toll tolls total toughest toward tower track traditional traffic tragic train train_near training training_camp transfer transition transmission transportation transported trapped travel treasury treasury_secretary trial trial_scheduled tribunal tribute trilateral trip troop truce truce_breakdown trump trump_administration trump_advocate trump_begin trump_cancel trump_claim trump_commemorate trump_critique trump_demand trump_describe trump_expresse trump_halts trump_indicate trump_issue trump_meet trump_threat trump_ukraine trump_war trump_warns trump_weigh truth truth_social tsarnaev tuesday tuesday_ukraine turkey twin twin_tower typically u.s. u.s.-iran u.s.-iran_peace uae. uk ukraine ukraine-poland ukraine-poland_border ukraine-russia ukraine. ukraine._both ukraine._however ukraine._resident ukraine._russia ukraine_agree ukraine_ahead ukraine_assault ukraine_condemn ukraine_drone ukraine_energy ukraine_execute ukraine_humanitarian ukraine_kyiv ukraine_military ukraine_resume ukraine_resumed ukraine_russia ukraine_soldier ukraine_starshield ukraine_target ukraine_territory ukraine_war ukraine_zaporizhzhia ukrainian-held ulchi ulchi_freedom umbrella un unclear under undermine undermining underway unfeasible unfolding unharmed unidentified unilateral united united_nation united_states. unmanned until upcoming upcoming_negotiation upcoming_talks upon urge urge_ukraine urged urgency urges urges_trump urging us us-brokered us-iran us-russia us-russia_security us. used using uss uss_lincoln vance vance_attribute variou vary vehicle velos velos_sapphire vessel vice victim victim_ahead victorie victory video view vile violated violating violence visit visit_canada visiting vital vladimir vladimir_putin volodymyr volodymyr_zelensky volodymyr_zelenskyy volodymyr_zelenskyy. vote vote_iran voted voter votes vowed wait wanted wants war war_began war_constraint war_crime war_decision war_policie war_power war_talks warehouse warfare warfare_declaration warned warning warns warns_iran warns_starshield warsaw warsaw-bound warship washington washington_d.c. washington_iran waterway wave weapon weapon_development wedding wedding_bombing wedding_spark wednesday week weekend weekly weekly_gain weeks weigh weigh_military well west western what when where whether which while white white_house widening widespread winter winter_approache winter_ukraine withdrawal within without without_agreement witkoff woman woman_trapped wooden worked worker working worldwide worried would wounded wounded_soldier wreckage xiv xiv_commemorate yahodyn yahodyn_dorohusk year year._discussion year_holiday years yemen yemen. yemen._zelenskyy yemen_hodeidah yemen_houthi yemen_red yemen_result yemeni yemeni_houthi yemeni_presidential yemeni_training york york._houthi zaporizhzhia zaporizhzhia_result zaporizhzhia_ukraine zelensky zelensky_accuse zelensky_caution zelensky_indicate zelenskyy zelenskyy._escalation zelenskyy_claim zelenskyy_visit zelenskyy_warns zone zone_around"
   },
   "related_events": [
     {
-      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
-      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is G20 Summit Concludes Amidst Divisions Over Ukraine Conflict.",
+      "event_id": "event_modi-arrives-in-miami-for-g20-summit-with-po_c6f89fe3b8",
+      "title": "Concerns Surround Trump's G20 Summit in Miami as Merz Meets Modi",
+      "summary": "Muninn first tracked this thread on 2026-12-14: Concerns Surround Trump's G20 Summit in Miami as Merz Meets Modi. The latest development is G20 Summit Held at Trump's Florida Golf Resort.",
       "activity_status": "active",
-      "stage": "timeline",
-      "stage_label": "Timeline",
-      "first_seen_at": "2026-09-11",
-      "last_seen_at": "2026-12-16",
-      "development_count": 44,
-      "latest_title": "G20 Summit Concludes Amidst Divisions Over Ukraine Conflict",
-      "topic_label": "9/11 Victim Compensation",
+      "stage": "developing_event",
+      "stage_label": "Developing event",
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-15",
+      "development_count": 2,
+      "latest_title": "G20 Summit Held at Trump's Florida Golf Resort",
+      "topic_label": "G20 Summit",
       "hero_image": {
-        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "url": "/Current_news/generated/events/event_modi-arrives-in-miami-for-g20-summit-with-po_c6f89fe3b8.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_modi-arrives-in-miami-for-g20-summit-with-po_c6f89fe3b8.jpg",
         "source": "Muninn AI illustration",
         "author": "OpenAI GPT Image 2",
         "license": "AI-generated content",
@@ -19616,41 +19669,7 @@
         "focal_tall_x": 0.5,
         "focal_tall_y": 0.48
       },
-      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
-    },
-    {
-      "event_id": "event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea",
-      "title": "Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse",
-      "summary": "Muninn first tracked this thread on 2026-07-25: Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse. The latest development is Russian Strikes in Odesa and Dnipro Result in Casualties and Damage.",
-      "activity_status": "active",
-      "stage": "timeline",
-      "stage_label": "Timeline",
-      "first_seen_at": "2026-07-25",
-      "last_seen_at": "2026-12-13",
-      "development_count": 40,
-      "latest_title": "Russian Strikes in Odesa and Dnipro Result in Casualties and Damage",
-      "topic_label": "Russia-Ukraine War",
-      "hero_image": {
-        "url": "/Current_news/generated/events/event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea.jpg",
-        "source": "Muninn AI illustration",
-        "author": "OpenAI GPT Image 2",
-        "license": "AI-generated content",
-        "image_role": "illustrative",
-        "image_role_label": "AI illustration",
-        "is_ai_generated": true,
-        "generation_model": "gpt-image-2",
-        "generation_quality": "low",
-        "safe_to_crop": true,
-        "allows_crop": true,
-        "focal_x": 0.5,
-        "focal_y": 0.48,
-        "focal_wide_x": 0.5,
-        "focal_wide_y": 0.48,
-        "focal_tall_x": 0.5,
-        "focal_tall_y": 0.48
-      },
-      "href": "/timeline.html?event=event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea"
+      "href": "/timeline.html?event=event_modi-arrives-in-miami-for-g20-summit-with-po_c6f89fe3b8"
     },
     {
       "event_id": "event_trump-highlights-white-house-ballroom-amid-g_1e879fd2ef",
@@ -19687,20 +19706,20 @@
       "href": "/timeline.html?event=event_trump-highlights-white-house-ballroom-amid-g_1e879fd2ef"
     },
     {
-      "event_id": "event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14",
-      "title": "Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China",
-      "summary": "Muninn first tracked this thread on 2026-11-18: Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China. The latest development is Xi Jinping Reports Trump Offered to Increase US Chip Exports to China.",
+      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is G20 Summit Concludes Amidst Divisions Over Ukraine Conflict.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
-      "first_seen_at": "2026-11-18",
+      "first_seen_at": "2026-09-11",
       "last_seen_at": "2026-12-16",
-      "development_count": 7,
-      "latest_title": "Xi Jinping Reports Trump Offered to Increase US Chip Exports to China",
-      "topic_label": "US-Russia Relations",
+      "development_count": 44,
+      "latest_title": "G20 Summit Concludes Amidst Divisions Over Ukraine Conflict",
+      "topic_label": "9/11 Victim Compensation",
       "hero_image": {
-        "url": "/Current_news/generated/events/event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14.jpg",
+        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
         "source": "Muninn AI illustration",
         "author": "OpenAI GPT Image 2",
         "license": "AI-generated content",
@@ -19718,7 +19737,41 @@
         "focal_tall_x": 0.5,
         "focal_tall_y": 0.48
       },
-      "href": "/timeline.html?event=event_trump-and-putin-meet-ahead-of-trilateral-tal_5f767bef14"
+      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
+    },
+    {
+      "event_id": "event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb",
+      "title": "Chef Injured in NYC Subway Attack; 12-Year-Old Charged",
+      "summary": "Muninn first tracked this thread on 2026-12-05: Chef Injured in NYC Subway Attack; 12-Year-Old Charged. The latest development is Community and Family Remember Jacky Liang After Subway Attack.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-12-05",
+      "last_seen_at": "2026-12-19",
+      "development_count": 15,
+      "latest_title": "Community and Family Remember Jacky Liang After Subway Attack",
+      "topic_label": "NYC Subway Violence",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb"
     }
   ]
 }
