@@ -15,7 +15,7 @@
     "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. The Gaza Health Ministry condemned the attacks, which occurred amid ongoing uncertainty regarding a disarmament deal with Hamas. Reports indicate that the strikes targeted warehouses near a hospital, which were believed to be storing medical supplies.",
     "status": "active",
     "first_seen_at": "2026-08-01",
-    "last_seen_at": "2026-12-19",
+    "last_seen_at": "2026-12-21",
     "timeline": [
       {
         "development_id": "story_8bc317b8bc17260f",
@@ -2399,15 +2399,87 @@
         "first_seen_at": "2026-12-19",
         "last_seen_at": "2026-12-19",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_6f2a4e917d70b2f9",
+        "daily_story_id": "story_6f2a4e917d70b2f9",
+        "date": "2026-12-21",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Israeli Shells Strike UN Warehouse in Gaza, Resulting in Three Deaths",
+        "summary": "Israeli artillery shells hit a UN aid warehouse in Gaza, killing three individuals, including a child. The warehouse was reportedly sheltering displaced Palestinians at the time of the attack. Additionally, three men were killed in a separate airstrike, according to local authorities.",
+        "topic_label": "Gaza Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "Three people, including a child, were killed in the attack.",
+          "The UN warehouse was sheltering displaced individuals.",
+          "Three additional men were killed in a separate airstrike."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "CBC"
+        ],
+        "source_urls": [
+          "https://www.cbc.ca/news/world/un-warehouse-gaza-israeli-strike-9.7470319?cmp=rss",
+          "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss"
+        ],
+        "source_details": [
+          {
+            "title": "Israeli shells hit UN warehouse in Gaza killing 3, authorities say",
+            "source": "CBC",
+            "link": "https://www.cbc.ca/news/world/un-warehouse-gaza-israeli-strike-9.7470319?cmp=rss",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "At least three killed after Israel shells UNRWA building in Gaza",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_a768536ee643725b",
+          "shared_tokens": [
+            "airstrike",
+            "child",
+            "conflict",
+            "death",
+            "gaza",
+            "including",
+            "israel",
+            "killed",
+            "palestinian",
+            "reportedly",
+            "strike"
+          ],
+          "shared_entities": [
+            "gaza",
+            "israel"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-21",
+        "last_seen_at": "2026-12-21",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 27,
+      "public_development_count": 28,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Hamas Accuses Israeli PM Eisenkot of Ignoring Gaza Ceasefire",
-    "latest_summary": "A senior Hamas official has accused Israeli Prime Minister Gadi Eisenkot of showing a 'blatant disregard' for the ceasefire in Gaza. This accusation follows Eisenkot's statement that Israeli forces would remain deployed in the region for 'a very long time.' The ceasefire agreement, established in October 2025, stipulates that the disarmament of Hamas should coincide with the gradual withdrawal of Israeli troops from Palestinian territories.",
+    "latest_title": "Israeli Shells Strike UN Warehouse in Gaza, Resulting in Three Deaths",
+    "latest_summary": "Israeli artillery shells hit a UN aid warehouse in Gaza, killing three individuals, including a child. The warehouse was reportedly sheltering displaced Palestinians at the time of the attack. Additionally, three men were killed in a separate airstrike, according to local authorities.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -2418,29 +2490,29 @@
       "milestone_development_ids": [
         "story_8bc317b8bc17260f",
         "story_f65b75693ead1611",
-        "story_360f098187105aa0",
-        "story_7e07a047487729f9"
+        "story_a0dbe45e950b32c8",
+        "story_6f2a4e917d70b2f9"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-19",
-      "development_count": 27,
-      "coverage_packet_count": 34,
-      "date_count": 26,
-      "source_count": 90,
+      "summary_updated_at": "2026-12-21",
+      "development_count": 28,
+      "coverage_packet_count": 35,
+      "date_count": 27,
+      "source_count": 92,
       "independent_source_count": 25,
       "first_date": "2026-08-01",
-      "latest_date": "2026-12-19",
-      "latest_update_title": "Hamas Accuses Israeli PM Eisenkot of Ignoring Gaza Ceasefire",
+      "latest_date": "2026-12-21",
+      "latest_update_title": "Israeli Shells Strike UN Warehouse in Gaza, Resulting in Three Deaths",
       "coverage_score": 1.0,
-      "recency_score": 0.875,
-      "rank_score": 0.927,
-      "context_summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Hamas Accuses Israeli PM Eisenkot of Ignoring Gaza Ceasefire.",
-      "cta_label": "Explore 27 developments"
+      "recency_score": 1.0,
+      "rank_score": 1.0,
+      "context_summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Israeli Shells Strike UN Warehouse in Gaza, Resulting in Three Deaths.",
+      "cta_label": "Explore 28 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. A later development was Netanyahu Criticizes UN Delegates Who Walked Out During His Speech. Most recently, a senior Hamas official has accused Israeli Prime Minister Gadi Eisenkot of showing a 'blatant disregard' for the ceasefire in Gaza.",
+      "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. A later development was Israeli Airstrikes Target Hamas Commander, Resulting in Multiple Deaths. Most recently, israeli artillery shells hit a UN aid warehouse in Gaza, killing three individuals, including a child.",
       "key_developments": [
         {
           "development_id": "story_8bc317b8bc17260f",
@@ -2453,14 +2525,14 @@
           "title": "Building Collapse in Gaza Claims 21 Lives, Including Children"
         },
         {
-          "development_id": "story_360f098187105aa0",
-          "date": "2026-11-12",
-          "title": "Israeli Airstrike on Gaza Hospital Claims Six Lives, Including a Doctor and a Child"
+          "development_id": "story_a0dbe45e950b32c8",
+          "date": "2026-11-15",
+          "title": "Israeli Airstrike Kills Senior Hamas Commander Linked to October 7 Attack"
         },
         {
-          "development_id": "story_7e07a047487729f9",
-          "date": "2026-12-19",
-          "title": "Hamas Accuses Israeli PM Eisenkot of Ignoring Gaza Ceasefire"
+          "development_id": "story_6f2a4e917d70b2f9",
+          "date": "2026-12-21",
+          "title": "Israeli Shells Strike UN Warehouse in Gaza, Resulting in Three Deaths"
         }
       ],
       "sources": [
@@ -3003,9 +3075,21 @@
           "source": "Channel NewsAsia - Latest",
           "link": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
           "source_bias": "center"
+        },
+        {
+          "title": "Israeli shells hit UN warehouse in Gaza killing 3, authorities say",
+          "source": "CBC",
+          "link": "https://www.cbc.ca/news/world/un-warehouse-gaza-israeli-strike-9.7470319?cmp=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "At least three killed after Israel shells UNRWA building in Gaza",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-19",
+      "updated_at": "2026-12-21",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
@@ -3027,6 +3111,7 @@
           "nation_general",
           "netanyahu_urges",
           "seven",
+          "three",
           "un",
           "united",
           "united_nation"
@@ -3211,10 +3296,12 @@
       "area",
       "areas",
       "around",
+      "artillery",
       "assembly",
       "attack",
       "attacked",
       "august",
+      "authoritie",
       "believed",
       "benjamin",
       "birzeit",
@@ -3503,7 +3590,9 @@
       "seven",
       "several",
       "sheeran",
+      "shell",
       "shelter",
+      "sheltering",
       "shifa",
       "shot",
       "should",
@@ -3655,6 +3744,7 @@
       "gaza_including",
       "gaza_israel",
       "gaza_result",
+      "gaza_resulting",
       "gaza_strip",
       "gaza_strip.",
       "general_assembly",
@@ -3682,6 +3772,7 @@
       "israel_launche",
       "israel_prime",
       "israel_settler",
+      "israel_shell",
       "israel_tanks",
       "israel_voice",
       "jerusalem",
@@ -3736,6 +3827,7 @@
       "strip._peace",
       "tanks_cross",
       "target_hamas",
+      "three",
       "un",
       "united",
       "united_nation",
@@ -3749,7 +3841,7 @@
       "worsen_camp",
       "yellow_line"
     ],
-    "search_text": "2023 2024 2025 72-year-old abu_nahel abu_youni accusation accuse accuse_israel accused across action activist additional additionally address addresse addresse_gaza addressed addressing admission adopt agency agreement ahead aid aid_vehicle aimed airstrike airstrike_target al-beik al-din al-duyuk al-hawa al-tahta allegation already also alumni among announcement another area areas around assembly attack attacked august believed benjamin benjamin_netanyahu birzeit birzeit_university blatant board border border_msf both broader building building_collapse camp camp_condition camps carrying casualtie casualtie_including catastrophic causing ceasefire ceasefire_line ceasefire_tension central central_gaza challenge chief child child_israel children civil civilian claim claim_lives clinic coincide collapse collapsed comes commander commander_linked commander_resulting commence communicated community complete complex concern concert condemned condition condition_deteriorate condition_israel confirmed conflict constructive continue controversy coward criminal criminal_investigation criticism criticize cross cross_gaza crossed damage damaged dead deal death deceased dedicated defended defense delegate delegate_who deployed describe described despite destruction deteriorate deteriorate_ahead dire disarmament disarmament_deal discuss discusse discusse_gaza dismantled dismissed displaced displacement displacement_israel disproportionate disregard distributing doctor doctor_without domestic donald donald_trump. dozen drawn early east east._israel effort eight eisenkot eliminate emphasi emphasized engineer engineer_injure envoy envoy_discusse erupt erupt_outside escalated escalation established eu european european_union event exacerbated expected expressed faced fadda fadda_mohammed familie family family_israel fatalitie fheidat fifth fired first five five-year-old flee focus follow food food_aid force force_remove four four-year-old fragile gadi gadi_eisenkot garnering gaza gaza. gaza._israel gaza_ceasefire gaza_claim gaza_condition gaza_disarmament gaza_doctor gaza_health gaza_hospital gaza_including gaza_israel gaza_result gaza_strip gaza_strip. general general_assembly genocide gradual ground ground_operation group halting hamas hamas-led hamas-run hamas_accuse hamas_commander hamas_disarmament hamas_engineer hamas_leader head health health_ministry health_ministry. health_organization. heavy high highlight highlighting hind hind_rajab hindered his_speech horrific hospital hospital_claim housed humanitarian identified ignoring ignoring_gaza impact inadequate incident including including_children including_hamas increased incursion indicate indicating individual infestation infrastructure initiate initiate_ground initiated injure injure_other injured injurie international investigation involved israel israel_airstrike israel_force israel_initiate israel_launche israel_prime israel_settler israel_tanks israel_voice jerusalem jerusalem._they khan khan_youni kill killed killing killing_military kills labeling launche launche_criminal launched leader leader_killing leading least left like line line_causing linked lives lives_including living local long lost machinery macklemore macklemore_controversy many marks medic medical medical_complex medical_warehouse member memorial middle middle_east. militant military military_chief million ministry missing missing_person mladenov mohammed mohammed_fheidat month moral msf multi-storey multiple multiple_casualtie multiple_fatalitie multiple_palestinian naeem naeem_abu nafez nafez_sbeih nahel nasser nasser_medical nation nation_general near nearly necessary neighborhood netanyahu netanyahu_urges night nikolay nikolay_mladenov nine noted november numerou nuseirat occurred october october. october._several october_israel office officer ongoing ongoing_violence only operation organization organization._israel other outside overall overcrowded palestinian palestinian_health palestinian_woman palestinians._familie part pattern peace peace_envoy perilou person pest planning played pm political poses prepare previou previously prime production promised promoted proposed protest protest_erupt protested raising rajab regarding region reiterated remain remove remove_memorial replacing reported reportedly representative rescue rescuer response restriction result resulted resulting role samir samir_abu sanitation sapling sbeih security senior senior_hamas separate september settler seven several sheeran sheeran_addresse shelter shifa shifa_hospital shot should showing signed significant since situation soldier some southern specifically speech speech_israel spending staff stance stated statement stipulate storing strike strip strip._peace stronger structure student suffered suffering suggest supplie supply support surrounding talks tanks tanks_cross target target_hamas targeted targeting teenage tense tension tent territorie territory they threat three time toll total troop truce trump tuesday un uncertainty union united united_nation university unjustifiable urged urges urges_ceasefire variou vehicle very violation violence voice voice_concern walked walked_out walkout war warehouse warehouse_israel weapon west which while while_palestinian who_walked wing withdrawal without without_border woman women working worsen worsen_camp would wounded year yellow yellow_line youni"
+    "search_text": "2023 2024 2025 72-year-old abu_nahel abu_youni accusation accuse accuse_israel accused across action activist additional additionally address addresse addresse_gaza addressed addressing admission adopt agency agreement ahead aid aid_vehicle aimed airstrike airstrike_target al-beik al-din al-duyuk al-hawa al-tahta allegation already also alumni among announcement another area areas around artillery assembly attack attacked august authoritie believed benjamin benjamin_netanyahu birzeit birzeit_university blatant board border border_msf both broader building building_collapse camp camp_condition camps carrying casualtie casualtie_including catastrophic causing ceasefire ceasefire_line ceasefire_tension central central_gaza challenge chief child child_israel children civil civilian claim claim_lives clinic coincide collapse collapsed comes commander commander_linked commander_resulting commence communicated community complete complex concern concert condemned condition condition_deteriorate condition_israel confirmed conflict constructive continue controversy coward criminal criminal_investigation criticism criticize cross cross_gaza crossed damage damaged dead deal death deceased dedicated defended defense delegate delegate_who deployed describe described despite destruction deteriorate deteriorate_ahead dire disarmament disarmament_deal discuss discusse discusse_gaza dismantled dismissed displaced displacement displacement_israel disproportionate disregard distributing doctor doctor_without domestic donald donald_trump. dozen drawn early east east._israel effort eight eisenkot eliminate emphasi emphasized engineer engineer_injure envoy envoy_discusse erupt erupt_outside escalated escalation established eu european european_union event exacerbated expected expressed faced fadda fadda_mohammed familie family family_israel fatalitie fheidat fifth fired first five five-year-old flee focus follow food food_aid force force_remove four four-year-old fragile gadi gadi_eisenkot garnering gaza gaza. gaza._israel gaza_ceasefire gaza_claim gaza_condition gaza_disarmament gaza_doctor gaza_health gaza_hospital gaza_including gaza_israel gaza_result gaza_resulting gaza_strip gaza_strip. general general_assembly genocide gradual ground ground_operation group halting hamas hamas-led hamas-run hamas_accuse hamas_commander hamas_disarmament hamas_engineer hamas_leader head health health_ministry health_ministry. health_organization. heavy high highlight highlighting hind hind_rajab hindered his_speech horrific hospital hospital_claim housed humanitarian identified ignoring ignoring_gaza impact inadequate incident including including_children including_hamas increased incursion indicate indicating individual infestation infrastructure initiate initiate_ground initiated injure injure_other injured injurie international investigation involved israel israel_airstrike israel_force israel_initiate israel_launche israel_prime israel_settler israel_shell israel_tanks israel_voice jerusalem jerusalem._they khan khan_youni kill killed killing killing_military kills labeling launche launche_criminal launched leader leader_killing leading least left like line line_causing linked lives lives_including living local long lost machinery macklemore macklemore_controversy many marks medic medical medical_complex medical_warehouse member memorial middle middle_east. militant military military_chief million ministry missing missing_person mladenov mohammed mohammed_fheidat month moral msf multi-storey multiple multiple_casualtie multiple_fatalitie multiple_palestinian naeem naeem_abu nafez nafez_sbeih nahel nasser nasser_medical nation nation_general near nearly necessary neighborhood netanyahu netanyahu_urges night nikolay nikolay_mladenov nine noted november numerou nuseirat occurred october october. october._several october_israel office officer ongoing ongoing_violence only operation organization organization._israel other outside overall overcrowded palestinian palestinian_health palestinian_woman palestinians._familie part pattern peace peace_envoy perilou person pest planning played pm political poses prepare previou previously prime production promised promoted proposed protest protest_erupt protested raising rajab regarding region reiterated remain remove remove_memorial replacing reported reportedly representative rescue rescuer response restriction result resulted resulting role samir samir_abu sanitation sapling sbeih security senior senior_hamas separate september settler seven several sheeran sheeran_addresse shell shelter sheltering shifa shifa_hospital shot should showing signed significant since situation soldier some southern specifically speech speech_israel spending staff stance stated statement stipulate storing strike strip strip._peace stronger structure student suffered suffering suggest supplie supply support surrounding talks tanks tanks_cross target target_hamas targeted targeting teenage tense tension tent territorie territory they threat three time toll total troop truce trump tuesday un uncertainty union united united_nation university unjustifiable urged urges urges_ceasefire variou vehicle very violation violence voice voice_concern walked walked_out walkout war warehouse warehouse_israel weapon west which while while_palestinian who_walked wing withdrawal without without_border woman women working worsen worsen_camp would wounded year yellow yellow_line youni"
   },
   "related_events": [
     {

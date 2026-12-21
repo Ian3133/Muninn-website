@@ -15,7 +15,7 @@
     "summary": "Following a series of deadly explosions at an explosives factory in Serbia, which resulted in at least 13 fatalities, the acting president announced increased security measures at military facilities. An investigation is ongoing, with authorities not ruling out the possibility of sabotage as a cause of the blasts.",
     "status": "active",
     "first_seen_at": "2026-12-14",
-    "last_seen_at": "2026-12-20",
+    "last_seen_at": "2026-12-21",
     "timeline": [
       {
         "development_id": "story_d9cf9538fab48af1",
@@ -212,6 +212,89 @@
         "first_seen_at": "2026-12-20",
         "last_seen_at": "2026-12-20",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_1b57870d38fc9579",
+        "daily_story_id": "story_1b57870d38fc9579",
+        "date": "2026-12-21",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Russia Faces Accusations Over Deadly Factory Explosions in Serbia",
+        "summary": "US intelligence has reportedly linked Russia's military intelligence agency to deadly explosions at a weapons factory in Serbia. In response, Russia has denied any involvement and expressed a desire to participate in an international investigation into the incident. Serbia's government is seeking international assistance to probe the blasts, which have raised concerns of potential sabotage.",
+        "topic_label": "Serbia Factory Explosions",
+        "development_type": "investigation",
+        "key_facts": [
+          "US intelligence links Russia to explosions at a Serbian factory.",
+          "Russia denies involvement and offers to assist in the investigation.",
+          "Serbia's national security council seeks international help for the probe."
+        ],
+        "source_count": 3,
+        "sources": [
+          "Al Jazeera English",
+          "DW - English",
+          "RTE News"
+        ],
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+          "https://www.rte.ie/news/world/2026/1221/1603635-serbia-explosion-investigation",
+          "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf"
+        ],
+        "source_details": [
+          {
+            "title": "Russia accused of involvement in deadly Serbia factory blasts",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Russia offers to help Serbia munitions blast probe",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/world/2026/1221/1603635-serbia-explosion-investigation",
+            "source_bias": "center"
+          },
+          {
+            "title": "EU investigators visit Serbia to review blasts at explosives factory",
+            "source": "DW - English",
+            "link": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "explosion"
+          ],
+          "shared_incident_anchors": [
+            "serbia"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "assistance",
+            "explosion",
+            "factory",
+            "help",
+            "international",
+            "investigation",
+            "seeking",
+            "seeks",
+            "serbia"
+          ],
+          "shared_entities": [
+            "serbia"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_f755d639b4d329e2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-21",
+        "last_seen_at": "2026-12-21",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -234,44 +317,45 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 3,
+      "public_development_count": 4,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Serbia Seeks International Assistance for Explosion Investigation",
-    "latest_summary": "Serbia is requesting international help to investigate a series of explosions that occurred at an explosives factory in Baric last week. Acting President Aleksandar Cupic announced the call for assistance as the investigation continues.",
+    "latest_title": "Russia Faces Accusations Over Deadly Factory Explosions in Serbia",
+    "latest_summary": "US intelligence has reportedly linked Russia's military intelligence agency to deadly explosions at a weapons factory in Serbia. In response, Russia has denied any involvement and expressed a desire to participate in an international investigation into the incident. Serbia's government is seeking international assistance to probe the blasts, which have raised concerns of potential sabotage.",
     "presentation": {
       "has_context": true,
-      "has_full_timeline": false,
-      "stage": "developing_event",
-      "stage_label": "Developing event",
+      "has_full_timeline": true,
+      "stage": "timeline",
+      "stage_label": "Timeline",
       "base_title": "Serbia Enhances Security at Military Facilities After Deadly Explosions",
-      "display_title": "Serbia Enhances Security at Military Facilities After Deadly Explosions",
+      "display_title": "Serbia Enhances Security at Military Facilities After Deadly Explosions Timeline",
       "milestone_development_ids": [
         "story_d9cf9538fab48af1",
         "story_1bc4ec5652c66923",
-        "story_f755d639b4d329e2"
+        "story_f755d639b4d329e2",
+        "story_1b57870d38fc9579"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-20",
-      "development_count": 3,
-      "coverage_packet_count": 3,
-      "date_count": 3,
-      "source_count": 6,
-      "independent_source_count": 6,
+      "summary_updated_at": "2026-12-21",
+      "development_count": 4,
+      "coverage_packet_count": 4,
+      "date_count": 4,
+      "source_count": 9,
+      "independent_source_count": 8,
       "first_date": "2026-12-14",
-      "latest_date": "2026-12-20",
-      "latest_update_title": "Serbia Seeks International Assistance for Explosion Investigation",
-      "coverage_score": 0.595,
+      "latest_date": "2026-12-21",
+      "latest_update_title": "Russia Faces Accusations Over Deadly Factory Explosions in Serbia",
+      "coverage_score": 0.806,
       "recency_score": 1.0,
-      "rank_score": 0.83,
-      "context_summary": "Muninn first tracked this thread on 2026-12-14: Serbia Enhances Security at Military Facilities After Deadly Explosions. The latest development is Serbia Seeks International Assistance for Explosion Investigation.",
-      "cta_label": ""
+      "rank_score": 0.918,
+      "context_summary": "Muninn first tracked this thread on 2026-12-14: Serbia Enhances Security at Military Facilities After Deadly Explosions. The latest development is Russia Faces Accusations Over Deadly Factory Explosions in Serbia.",
+      "cta_label": "Explore 4 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Following a series of deadly explosions at an explosives factory in Serbia, which resulted in at least 13 fatalities, the acting president announced increased security measures at military facilities. A later development was Residents of Barič, Serbia, Return to Damaged Homes After Factory Explosions. Most recently, serbia is requesting international help to investigate a series of explosions that occurred at an explosives factory in Baric last week.",
+      "summary": "Following a series of deadly explosions at an explosives factory in Serbia, which resulted in at least 13 fatalities, the acting president announced increased security measures at military facilities. A later development was Serbia Seeks International Assistance for Explosion Investigation. Most recently, uS intelligence has reportedly linked Russia's military intelligence agency to deadly explosions at a weapons factory in Serbia.",
       "key_developments": [
         {
           "development_id": "story_d9cf9538fab48af1",
@@ -287,6 +371,11 @@
           "development_id": "story_f755d639b4d329e2",
           "date": "2026-12-20",
           "title": "Serbia Seeks International Assistance for Explosion Investigation"
+        },
+        {
+          "development_id": "story_1b57870d38fc9579",
+          "date": "2026-12-21",
+          "title": "Russia Faces Accusations Over Deadly Factory Explosions in Serbia"
         }
       ],
       "sources": [
@@ -325,23 +414,72 @@
           "source": "AP - Top News via Google News",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "Russia accused of involvement in deadly Serbia factory blasts",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Russia offers to help Serbia munitions blast probe",
+          "source": "RTE News",
+          "link": "https://www.rte.ie/news/world/2026/1221/1603635-serbia-explosion-investigation",
+          "source_bias": "center"
+        },
+        {
+          "title": "EU investigators visit Serbia to review blasts at explosives factory",
+          "source": "DW - English",
+          "link": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "provenance": "source_grounded_event_memory"
     },
-    "event_stage": "developing_event",
+    "event_stage": "timeline",
     "related_events": [
       {
         "event_id": "event_explosion-at-serbian-factory-kills-11-injure_3a357bf891",
         "title": "Explosion at Serbian Factory Kills 11, Injures Over 1,700",
         "relationship": "related_topic",
-        "confidence": 0.77,
+        "confidence": 0.772,
         "shared_entities": [
           "bari",
           "bari_serbia",
           "baric",
           "deadly_explosion"
+        ]
+      },
+      {
+        "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+        "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+        "relationship": "related_topic",
+        "confidence": 0.754,
+        "shared_entities": [
+          "russia",
+          "us"
+        ]
+      },
+      {
+        "event_id": "event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea",
+        "title": "Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse",
+        "relationship": "related_topic",
+        "confidence": 0.747,
+        "shared_entities": [
+          "russia",
+          "serbia",
+          "us"
+        ]
+      },
+      {
+        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+        "relationship": "related_topic",
+        "confidence": 0.725,
+        "shared_entities": [
+          "russia",
+          "us"
         ]
       }
     ],
@@ -367,7 +505,9 @@
     },
     "search_tokens": [
       "000",
+      "accusation",
       "acting",
+      "agency",
       "aleksandar",
       "announced",
       "assistance",
@@ -377,15 +517,20 @@
       "blast",
       "call",
       "cause",
+      "concern",
       "continue",
       "cupic",
       "damaged",
       "deadly",
+      "denied",
       "deserted",
+      "desire",
       "enhance",
       "evacuated",
       "explosion",
       "explosive",
+      "expressed",
+      "faces",
       "facilitie",
       "factory",
       "fatalitie",
@@ -393,29 +538,41 @@
       "five",
       "help",
       "homes",
+      "incident",
       "increased",
+      "intelligence",
       "international",
       "investigate",
       "investigation",
+      "involvement",
       "last",
       "least",
+      "linked",
       "measure",
       "military",
       "nearly",
       "occurred",
       "ongoing",
+      "participate",
       "permanently",
       "possibility",
+      "potential",
+      "probe",
+      "raised",
       "remain",
+      "reportedly",
       "requesting",
       "resident",
+      "response",
       "resulted",
       "return",
       "returned",
       "ruins",
       "ruling",
+      "russia",
       "sabotage",
       "security",
+      "seeking",
       "seeks",
       "serbia",
       "serie",
@@ -424,6 +581,7 @@
       "town",
       "unable",
       "vehicle",
+      "weapon",
       "week",
       "which",
       "wrecked"
@@ -436,20 +594,26 @@
       "damaged",
       "damaged_homes",
       "deadly_explosion",
+      "deadly_factory",
       "enhance_security",
       "explosion_investigation",
+      "faces_accusation",
       "factory_explosion",
       "international_assistance",
       "investigation_serbia",
       "military",
       "military_facilitie",
+      "russia",
+      "russia_faces",
       "seeks_international",
       "serbia",
+      "serbia.",
       "serbia_enhance",
       "serbia_return",
-      "serbia_seeks"
+      "serbia_seeks",
+      "us"
     ],
-    "search_text": "000 acting aleksandar aleksandar_cupic announced assistance authoritie bari bari_serbia baric blast call cause continue cupic damaged damaged_homes deadly deadly_explosion deserted enhance enhance_security evacuated explosion explosion_investigation explosive facilitie factory factory_explosion fatalitie find five help homes increased international international_assistance investigate investigation investigation_serbia last least measure military military_facilitie nearly occurred ongoing permanently possibility remain requesting resident resulted return returned ruins ruling sabotage security seeks seeks_international serbia serbia_enhance serbia_return serbia_seeks serie severely street town unable vehicle week which wrecked"
+    "search_text": "000 accusation acting agency aleksandar aleksandar_cupic announced assistance authoritie bari bari_serbia baric blast call cause concern continue cupic damaged damaged_homes deadly deadly_explosion deadly_factory denied deserted desire enhance enhance_security evacuated explosion explosion_investigation explosive expressed faces faces_accusation facilitie factory factory_explosion fatalitie find five help homes incident increased intelligence international international_assistance investigate investigation investigation_serbia involvement last least linked measure military military_facilitie nearly occurred ongoing participate permanently possibility potential probe raised remain reportedly requesting resident response resulted return returned ruins ruling russia russia_faces sabotage security seeking seeks seeks_international serbia serbia. serbia_enhance serbia_return serbia_seeks serie severely street town unable us vehicle weapon week which wrecked"
   },
   "related_events": [
     {
@@ -485,6 +649,108 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_explosion-at-serbian-factory-kills-11-injure_3a357bf891"
+    },
+    {
+      "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+      "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Strikes in Zaporizhzhia Kill Four; Ukraine Targets Crimea Bridge Again.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-07-22",
+      "last_seen_at": "2026-12-20",
+      "development_count": 167,
+      "latest_title": "Russian Strikes in Zaporizhzhia Kill Four; Ukraine Targets Crimea Bridge Again",
+      "topic_label": "Iran War",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
+    },
+    {
+      "event_id": "event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea",
+      "title": "Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse",
+      "summary": "Muninn first tracked this thread on 2026-07-25: Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse. The latest development is Russian Strikes in Odesa and Dnipro Result in Casualties and Damage.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-07-25",
+      "last_seen_at": "2026-12-13",
+      "development_count": 40,
+      "latest_title": "Russian Strikes in Odesa and Dnipro Result in Casualties and Damage",
+      "topic_label": "Russia-Ukraine War",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea"
+    },
+    {
+      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is G20 Summit Concludes Amidst Divisions Over Ukraine Conflict.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-09-11",
+      "last_seen_at": "2026-12-16",
+      "development_count": 44,
+      "latest_title": "G20 Summit Concludes Amidst Divisions Over Ukraine Conflict",
+      "topic_label": "9/11 Victim Compensation",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
     }
   ]
 }

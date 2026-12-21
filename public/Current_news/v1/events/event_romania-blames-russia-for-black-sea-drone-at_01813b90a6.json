@@ -15,7 +15,7 @@
     "summary": "Romania's president has accused Russia of conducting drone attacks on December 18 that targeted three merchant ships in the Black Sea, with one vessel reportedly set ablaze. Romanian military forces also shot down a drone in Romanian airspace amid escalating tensions in the region.",
     "status": "active",
     "first_seen_at": "2026-12-19",
-    "last_seen_at": "2026-12-20",
+    "last_seen_at": "2026-12-21",
     "timeline": [
       {
         "development_id": "story_b6fdaa5951b57caa",
@@ -190,6 +190,152 @@
         "first_seen_at": "2026-12-20",
         "last_seen_at": "2026-12-20",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_7d250da0301afe2a",
+        "daily_story_id": "story_7d250da0301afe2a",
+        "date": "2026-12-21",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Drone Strike in Southern Iraq Kills Three Iranians",
+        "summary": "A drone strike on the Baghdad-Basra highway in southern Iraq resulted in the deaths of three Iranians. Reports indicate that the US may be responsible for the attack, which is currently under investigation by Iraqi authorities. There are conflicting reports regarding the total number of casualties, with some sources stating four people were killed in the incident.",
+        "topic_label": "Iran Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "Three Iranians killed in a drone strike",
+          "Location: Baghdad-Basra highway, southern Iraq",
+          "US suspected to be behind the attack",
+          "Iraqi authorities are investigating the incident"
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "Fox News"
+        ],
+        "source_urls": [
+          "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss"
+        ],
+        "source_details": [
+          {
+            "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+            "source": "Fox News",
+            "link": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+            "source_bias": "right"
+          },
+          {
+            "title": "Four people killed in drone attack on Iraq highway",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "attack",
+            "strike"
+          ],
+          "shared_incident_anchors": [
+            "drone"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "attack",
+            "drone",
+            "responsible",
+            "strike",
+            "three",
+            "which"
+          ],
+          "shared_entities": [
+            "drone"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_b6fdaa5951b57caa",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-21",
+        "last_seen_at": "2026-12-21",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_b75590c116ab81c1",
+        "daily_story_id": "story_b75590c116ab81c1",
+        "date": "2026-12-21",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Netanyahu Warns of Consequences Following Cancellation of Iran Strike",
+        "summary": "Former Israeli Prime Minister Benjamin Netanyahu has expressed that the new government's decision to cancel a planned strike on Iran could have serious and dire ramifications for Israel. He emphasized the necessity for Israel to consider military action against Iran, stating it should proceed 'with or without US support.'",
+        "topic_label": "Iran Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "Netanyahu criticized the cancellation of the Iran strike.",
+          "He warned of serious consequences for Israel.",
+          "Netanyahu advocated for a strike on Iran regardless of US involvement."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "Sky News"
+        ],
+        "source_urls": [
+          "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss"
+        ],
+        "source_details": [
+          {
+            "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+            "source": "Sky News",
+            "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+            "source_bias": "center"
+          },
+          {
+            "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "strike"
+          ],
+          "shared_incident_anchors": [
+            "iran",
+            "us"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "conflict",
+            "iran",
+            "stating",
+            "strike"
+          ],
+          "shared_entities": [
+            "iran",
+            "us"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_7d250da0301afe2a",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-21",
+        "last_seen_at": "2026-12-21",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -221,43 +367,45 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 2,
+      "public_development_count": 4,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Romania Accuses Russia of Drone Attacks on Ships in Black Sea",
-    "latest_summary": "Romania has accused Russia of conducting drone attacks on three commercial vessels in the Black Sea, with one ship reportedly set ablaze. The Romanian president stated there is 'no doubt' about Russia's responsibility for these incidents. Additionally, an F-16 fighter jet intercepted and shot down a drone in Romanian airspace amid escalating tensions in the region.",
+    "latest_title": "Netanyahu Warns of Consequences Following Cancellation of Iran Strike",
+    "latest_summary": "Former Israeli Prime Minister Benjamin Netanyahu has expressed that the new government's decision to cancel a planned strike on Iran could have serious and dire ramifications for Israel. He emphasized the necessity for Israel to consider military action against Iran, stating it should proceed 'with or without US support.'",
     "presentation": {
       "has_context": true,
-      "has_full_timeline": false,
-      "stage": "developing_event",
-      "stage_label": "Developing event",
+      "has_full_timeline": true,
+      "stage": "timeline",
+      "stage_label": "Timeline",
       "base_title": "Romania Blames Russia for Black Sea Drone Attacks on Merchant Ships",
-      "display_title": "Romania Blames Russia for Black Sea Drone Attacks on Merchant Ships",
+      "display_title": "Romania Blames Russia for Black Sea Drone Attacks on Merchant Ships Timeline",
       "milestone_development_ids": [
         "story_b6fdaa5951b57caa",
-        "story_8ec8bf9d8d6e31a2"
+        "story_8ec8bf9d8d6e31a2",
+        "story_7d250da0301afe2a",
+        "story_b75590c116ab81c1"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-20",
-      "development_count": 2,
-      "coverage_packet_count": 3,
-      "date_count": 2,
-      "source_count": 6,
-      "independent_source_count": 6,
+      "summary_updated_at": "2026-12-21",
+      "development_count": 4,
+      "coverage_packet_count": 5,
+      "date_count": 3,
+      "source_count": 10,
+      "independent_source_count": 9,
       "first_date": "2026-12-19",
-      "latest_date": "2026-12-20",
-      "latest_update_title": "Romania Accuses Russia of Drone Attacks on Ships in Black Sea",
-      "coverage_score": 0.497,
+      "latest_date": "2026-12-21",
+      "latest_update_title": "Netanyahu Warns of Consequences Following Cancellation of Iran Strike",
+      "coverage_score": 0.778,
       "recency_score": 1.0,
-      "rank_score": 0.789,
-      "context_summary": "Muninn first tracked this thread on 2026-12-19: EU Leader Denounces Russian Drone Strikes on Ships in Black Sea. The latest development is Romania Accuses Russia of Drone Attacks on Ships in Black Sea.",
-      "cta_label": ""
+      "rank_score": 0.907,
+      "context_summary": "Muninn first tracked this thread on 2026-12-19: EU Leader Denounces Russian Drone Strikes on Ships in Black Sea. The latest development is Netanyahu Warns of Consequences Following Cancellation of Iran Strike.",
+      "cta_label": "Explore 4 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "European Council President Antonio Costa condemned drone attacks on three merchant vessels in the Black Sea, labeling them as reckless actions that threaten maritime security. Most recently, romania has accused Russia of conducting drone attacks on three commercial vessels in the Black Sea, with one ship reportedly set ablaze.",
+      "summary": "European Council President Antonio Costa condemned drone attacks on three merchant vessels in the Black Sea, labeling them as reckless actions that threaten maritime security. A later development was Drone Strike in Southern Iraq Kills Three Iranians. Most recently, former Israeli Prime Minister Benjamin Netanyahu has expressed that the new government's decision to cancel a planned strike on Iran could have serious and dire ramifications for Israel.",
       "key_developments": [
         {
           "development_id": "story_b6fdaa5951b57caa",
@@ -268,6 +416,16 @@
           "development_id": "story_8ec8bf9d8d6e31a2",
           "date": "2026-12-20",
           "title": "Romania Accuses Russia of Drone Attacks on Ships in Black Sea"
+        },
+        {
+          "development_id": "story_7d250da0301afe2a",
+          "date": "2026-12-21",
+          "title": "Drone Strike in Southern Iraq Kills Three Iranians"
+        },
+        {
+          "development_id": "story_b75590c116ab81c1",
+          "date": "2026-12-21",
+          "title": "Netanyahu Warns of Consequences Following Cancellation of Iran Strike"
         }
       ],
       "sources": [
@@ -306,55 +464,93 @@
           "source": "The Guardian",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
           "source_bias": "mixed"
+        },
+        {
+          "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+          "source": "Fox News",
+          "link": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+          "source_bias": "right"
+        },
+        {
+          "title": "Four people killed in drone attack on Iraq highway",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+          "source": "Sky News",
+          "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+          "source_bias": "center"
+        },
+        {
+          "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-21",
       "provenance": "source_grounded_event_memory"
     },
-    "event_stage": "developing_event",
+    "event_stage": "timeline",
     "related_events": [
       {
         "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
         "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
         "relationship": "related_topic",
-        "confidence": 0.93,
+        "confidence": 0.95,
         "shared_entities": [
+          "benjamin_netanyahu",
           "black",
           "black_sea",
           "eu",
           "f-16",
+          "iran",
+          "iraq",
+          "israel",
+          "israel_prime",
           "russia",
-          "russia_drone"
+          "russia_drone",
+          "us"
         ]
       },
       {
         "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
         "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
         "relationship": "related_topic",
-        "confidence": 0.725,
+        "confidence": 0.887,
         "shared_entities": [
+          "iran",
+          "israel",
+          "israel_prime",
           "russia",
-          "russia_drone"
+          "russia_drone",
+          "us"
         ]
       },
       {
-        "event_id": "event_poland-accuses-russia-of-provocative-airspac_8df8c35ca8",
-        "title": "Poland Accuses Russia of Provocative Airspace Violations",
+        "event_id": "event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199",
+        "title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses",
         "relationship": "related_topic",
-        "confidence": 0.69,
+        "confidence": 0.797,
         "shared_entities": [
-          "accuse_russia",
-          "russia"
+          "benjamin_netanyahu",
+          "eu",
+          "israel",
+          "israel_prime"
         ]
       },
       {
-        "event_id": "event_france-and-britain-denounce-russia-over-alle_69a2ffc730",
-        "title": "France and Britain Denounce Russia Over Alleged Fake Transcript",
+        "event_id": "event_netanyahu-claims-successor-scrapped-iran-att_1745dcbf7e",
+        "title": "Netanyahu Claims Successor Scrapped Iran Attack, Successor Denies Allegations",
         "relationship": "related_topic",
-        "confidence": 0.688,
+        "confidence": 0.767,
         "shared_entities": [
-          "denounce_russia",
-          "russia"
+          "benjamin_netanyahu",
+          "iran",
+          "israel",
+          "israel_prime"
         ]
       }
     ],
@@ -378,84 +574,6 @@
       "focal_tall_x": 0.5,
       "focal_tall_y": 0.48
     },
-    "search_tokens": [
-      "ablaze",
-      "accuse",
-      "accused",
-      "action",
-      "additionally",
-      "airspace",
-      "antonio",
-      "attack",
-      "black",
-      "commercial",
-      "condemned",
-      "conducting",
-      "confirmed",
-      "costa",
-      "council",
-      "denounce",
-      "doubt",
-      "down",
-      "drone",
-      "escalating",
-      "european",
-      "f-16",
-      "fighter",
-      "incident",
-      "intercepted",
-      "labeling",
-      "leader",
-      "maritime",
-      "merchant",
-      "near",
-      "nicusor",
-      "occurred",
-      "reckless",
-      "region",
-      "reportedly",
-      "responsibility",
-      "responsible",
-      "romania",
-      "romanian",
-      "russia",
-      "security",
-      "ship",
-      "ships",
-      "shot",
-      "stated",
-      "strike",
-      "tension",
-      "territorial",
-      "them",
-      "there",
-      "these",
-      "threaten",
-      "three",
-      "vessel",
-      "water",
-      "which",
-      "without"
-    ],
-    "entities": [
-      "accuse_russia",
-      "antonio_costa",
-      "black",
-      "black_sea",
-      "denounce_russia",
-      "eu",
-      "european_council",
-      "f-16",
-      "leader_denounce",
-      "nicusor_dan",
-      "romania_accuse",
-      "romanian",
-      "russia",
-      "russia_drone",
-      "sea_european",
-      "sea_romania"
-    ],
-    "search_text": "ablaze accuse accuse_russia accused action additionally airspace antonio antonio_costa attack black black_sea commercial condemned conducting confirmed costa council denounce denounce_russia doubt down drone escalating eu european european_council f-16 fighter incident intercepted labeling leader leader_denounce maritime merchant near nicusor nicusor_dan occurred reckless region reportedly responsibility responsible romania romania_accuse romanian russia russia_drone sea_european sea_romania security ship ships shot stated strike tension territorial them there these threaten three vessel water which without",
     "event_overview": {
       "available": true,
       "title": "About Black Sea Tensions",
@@ -573,7 +691,138 @@
       "expires_at": "2026-12-27T17:42:36.794266+00:00",
       "model": "gpt-5.6-terra",
       "provenance": "openai_web_search_source_grounded_event_overview_v1"
-    }
+    },
+    "search_tokens": [
+      "ablaze",
+      "accuse",
+      "accused",
+      "action",
+      "additionally",
+      "airspace",
+      "antonio",
+      "attack",
+      "authoritie",
+      "baghdad-basra",
+      "benjamin",
+      "black",
+      "cancel",
+      "cancellation",
+      "casualtie",
+      "commercial",
+      "condemned",
+      "conducting",
+      "confirmed",
+      "conflicting",
+      "consequence",
+      "consider",
+      "costa",
+      "council",
+      "currently",
+      "death",
+      "decision",
+      "denounce",
+      "dire",
+      "doubt",
+      "down",
+      "drone",
+      "emphasized",
+      "escalating",
+      "european",
+      "expressed",
+      "f-16",
+      "fighter",
+      "four",
+      "highway",
+      "incident",
+      "indicate",
+      "intercepted",
+      "investigation",
+      "iran",
+      "iraq",
+      "iraqi",
+      "israel",
+      "killed",
+      "kills",
+      "labeling",
+      "leader",
+      "maritime",
+      "merchant",
+      "military",
+      "near",
+      "necessity",
+      "netanyahu",
+      "nicusor",
+      "number",
+      "occurred",
+      "planned",
+      "prime",
+      "proceed",
+      "ramification",
+      "reckless",
+      "regarding",
+      "region",
+      "reportedly",
+      "responsibility",
+      "responsible",
+      "resulted",
+      "romania",
+      "romanian",
+      "russia",
+      "security",
+      "seriou",
+      "ship",
+      "ships",
+      "shot",
+      "should",
+      "some",
+      "southern",
+      "stated",
+      "stating",
+      "strike",
+      "support",
+      "tension",
+      "territorial",
+      "them",
+      "there",
+      "these",
+      "threaten",
+      "three",
+      "total",
+      "under",
+      "vessel",
+      "warns",
+      "water",
+      "which",
+      "without"
+    ],
+    "entities": [
+      "accuse_russia",
+      "antonio_costa",
+      "baghdad-basra",
+      "benjamin_netanyahu",
+      "black",
+      "black_sea",
+      "denounce_russia",
+      "eu",
+      "european_council",
+      "f-16",
+      "iran",
+      "iraq",
+      "israel",
+      "israel_prime",
+      "leader_denounce",
+      "netanyahu_warns",
+      "nicusor_dan",
+      "romania_accuse",
+      "romanian",
+      "russia",
+      "russia_drone",
+      "sea_european",
+      "sea_romania",
+      "southern",
+      "us"
+    ],
+    "search_text": "ablaze accuse accuse_russia accused action additionally airspace antonio antonio_costa attack authoritie baghdad-basra benjamin benjamin_netanyahu black black_sea cancel cancellation casualtie commercial condemned conducting confirmed conflicting consequence consider costa council currently death decision denounce denounce_russia dire doubt down drone emphasized escalating eu european european_council expressed f-16 fighter four highway incident indicate intercepted investigation iran iraq iraqi israel israel_prime killed kills labeling leader leader_denounce maritime merchant military near necessity netanyahu netanyahu_warns nicusor nicusor_dan number occurred planned prime proceed ramification reckless regarding region reportedly responsibility responsible resulted romania romania_accuse romanian russia russia_drone sea_european sea_romania security seriou ship ships shot should some southern stated stating strike support tension territorial them there these threaten three total under us vessel warns water which without"
   },
   "related_events": [
     {
@@ -643,6 +892,40 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
+    },
+    {
+      "event_id": "event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199",
+      "title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses",
+      "summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Israeli Shells Strike UN Warehouse in Gaza, Resulting in Three Deaths.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-08-01",
+      "last_seen_at": "2026-12-21",
+      "development_count": 28,
+      "latest_title": "Israeli Shells Strike UN Warehouse in Gaza, Resulting in Three Deaths",
+      "topic_label": "Gaza Conflict",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199"
     }
   ]
 }
