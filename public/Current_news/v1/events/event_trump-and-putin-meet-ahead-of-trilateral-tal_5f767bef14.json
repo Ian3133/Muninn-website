@@ -15,7 +15,7 @@
     "summary": "Donald Trump and Vladimir Putin met in China, shaking hands as they prepare for their first trilateral talks with Chinese President Xi Jinping. The meeting comes amid discussions on global security, energy, and finance. While the Kremlin indicated an informal meeting took place, it remains unclear how the ongoing war in Ukraine will be addressed during the talks.",
     "status": "active",
     "first_seen_at": "2026-11-18",
-    "last_seen_at": "2026-12-16",
+    "last_seen_at": "2026-12-22",
     "timeline": [
       {
         "development_id": "story_064bfdd36d6437d4",
@@ -582,15 +582,82 @@
         "first_seen_at": "2026-12-16",
         "last_seen_at": "2026-12-16",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_d1cc7447fcd1c373",
+        "daily_story_id": "story_d1cc7447fcd1c373",
+        "date": "2026-12-22",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "China Warns of Retaliation Over US AI Export Controls",
+        "summary": "China has issued a warning of potential countermeasures in response to the recent passage of a bill by the US Congress that tightens export controls on advanced AI chips. The Chinese government views these restrictions as a threat and has indicated that it will take retaliatory actions if the US proceeds with the measures.",
+        "topic_label": "US-China Relations",
+        "development_type": "development",
+        "key_facts": [
+          "China warns of countermeasures",
+          "US Congress passed bill on AI chip export controls",
+          "China views US actions as a threat"
+        ],
+        "source_count": 2,
+        "sources": [
+          "AP News",
+          "CBS News"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+          "https://www.cbsnews.com/video/china-threatens-retaliation-after-congress-passes-bill-tightening-ai-chip-export-controls"
+        ],
+        "source_details": [
+          {
+            "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+            "source": "AP News",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "China threatens retaliation after Congress passes bill tightening AI chip export controls",
+            "source": "CBS News",
+            "link": "https://www.cbsnews.com/video/china-threatens-retaliation-after-congress-passes-bill-tightening-ai-chip-export-controls",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_01109e4df313ea94",
+          "shared_tokens": [
+            "china",
+            "relation",
+            "us-china"
+          ],
+          "shared_entities": [
+            "china",
+            "relation_china",
+            "us",
+            "us-china",
+            "us-china_relation"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-22",
+        "last_seen_at": "2026-12-22",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 7,
+      "public_development_count": 8,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Xi Jinping Reports Trump Offered to Increase US Chip Exports to China",
-    "latest_summary": "During a dinner at the G20 summit, Xi Jinping stated that Donald Trump expressed the US willingness to enhance computing chip exports to China. Trump also conveyed that he does not support the views and actions of Taiwan's leader.",
+    "latest_title": "China Warns of Retaliation Over US AI Export Controls",
+    "latest_summary": "China has issued a warning of potential countermeasures in response to the recent passage of a bill by the US Congress that tightens export controls on advanced AI chips. The Chinese government views these restrictions as a threat and has indicated that it will take retaliatory actions if the US proceeds with the measures.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -601,29 +668,29 @@
       "milestone_development_ids": [
         "story_064bfdd36d6437d4",
         "story_ae86f9c9de31e6d7",
-        "story_fe253678e176dfe8",
-        "story_b231498399d5ff81"
+        "story_835e0b1280072df2",
+        "story_d1cc7447fcd1c373"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-16",
-      "development_count": 7,
-      "coverage_packet_count": 7,
-      "date_count": 7,
-      "source_count": 24,
+      "summary_updated_at": "2026-12-22",
+      "development_count": 8,
+      "coverage_packet_count": 8,
+      "date_count": 8,
+      "source_count": 26,
       "independent_source_count": 14,
       "first_date": "2026-11-18",
-      "latest_date": "2026-12-16",
-      "latest_update_title": "Xi Jinping Reports Trump Offered to Increase US Chip Exports to China",
+      "latest_date": "2026-12-22",
+      "latest_update_title": "China Warns of Retaliation Over US AI Export Controls",
       "coverage_score": 1.0,
-      "recency_score": 0.583,
-      "rank_score": 0.758,
-      "context_summary": "Muninn first tracked this thread on 2026-11-18: Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China. The latest development is Xi Jinping Reports Trump Offered to Increase US Chip Exports to China.",
-      "cta_label": "Explore 7 developments"
+      "recency_score": 1.0,
+      "rank_score": 1.0,
+      "context_summary": "Muninn first tracked this thread on 2026-11-18: Trump and Putin Meet Ahead of Trilateral Talks with Xi Jinping in China. The latest development is China Warns of Retaliation Over US AI Export Controls.",
+      "cta_label": "Explore 8 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Donald Trump and Vladimir Putin met in China, shaking hands as they prepare for their first trilateral talks with Chinese President Xi Jinping. A later development was Nvidia CEO Acknowledges Chip Diversion to China Amid National Security Concerns. Most recently, during a dinner at the G20 summit, Xi Jinping stated that Donald Trump expressed the US willingness to enhance computing chip exports to China.",
+      "summary": "Donald Trump and Vladimir Putin met in China, shaking hands as they prepare for their first trilateral talks with Chinese President Xi Jinping. A later development was Nvidia CEO Jensen Huang Testifies on China and Chip Sales Amid National Security Concerns. Most recently, china has issued a warning of potential countermeasures in response to the recent passage of a bill by the US Congress that tightens export controls on advanced AI chips.",
       "key_developments": [
         {
           "development_id": "story_064bfdd36d6437d4",
@@ -636,14 +703,14 @@
           "title": "Trump Highlights Relationships with Xi and Putin After Trilateral Meeting"
         },
         {
-          "development_id": "story_fe253678e176dfe8",
-          "date": "2026-12-03",
-          "title": "Nvidia CEO Jensen Huang Testifies on China and Chip Sales Amid National Security Concerns"
+          "development_id": "story_835e0b1280072df2",
+          "date": "2026-12-11",
+          "title": "Nvidia Announces Changes to AI Chip Sales to Prevent Diversion to China"
         },
         {
-          "development_id": "story_b231498399d5ff81",
-          "date": "2026-12-16",
-          "title": "Xi Jinping Reports Trump Offered to Increase US Chip Exports to China"
+          "development_id": "story_d1cc7447fcd1c373",
+          "date": "2026-12-22",
+          "title": "China Warns of Retaliation Over US AI Export Controls"
         }
       ],
       "sources": [
@@ -790,9 +857,21 @@
           "source": "NBC News",
           "link": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "China threatens retaliation after Congress passes bill tightening AI chip export controls",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/video/china-threatens-retaliation-after-congress-passes-bill-tightening-ai-chip-export-controls",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-22",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
@@ -843,7 +922,7 @@
         "event_id": "event_bessent-criticizes-lutnick-s-department-for_3901438518",
         "title": "Bessent Criticizes Lutnick's Department for Nvidia Chip Export Oversight",
         "relationship": "related_topic",
-        "confidence": 0.926,
+        "confidence": 0.928,
         "shared_entities": [
           "ceo",
           "ceo_jensen",
@@ -859,7 +938,7 @@
         "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
         "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
         "relationship": "related_topic",
-        "confidence": 0.909,
+        "confidence": 0.911,
         "shared_entities": [
           "ai",
           "donald_trump",
@@ -1001,6 +1080,7 @@
       "appear",
       "artificial",
       "associated",
+      "bill",
       "blindness",
       "both",
       "broader",
@@ -1020,11 +1100,14 @@
       "concern",
       "concrete",
       "conference",
+      "congress",
       "connection",
       "contrast",
+      "control",
       "convened",
       "conveyed",
       "cooperation",
+      "countermeasure",
       "current",
       "described",
       "detail",
@@ -1066,6 +1149,7 @@
       "intelligence",
       "investigation",
       "issue",
+      "issued",
       "jensen",
       "jinping",
       "joint",
@@ -1094,13 +1178,16 @@
       "overhaul",
       "part",
       "particularly",
+      "passage",
       "peace",
       "physical",
       "place",
+      "potential",
       "prepare",
       "press",
       "prevent",
       "previou",
+      "proceed",
       "provided",
       "provider",
       "putin",
@@ -1108,6 +1195,7 @@
       "raised",
       "raising",
       "reached",
+      "recent",
       "recently",
       "regarding",
       "relationship",
@@ -1115,6 +1203,10 @@
       "remark",
       "reportedly",
       "requiring",
+      "response",
+      "restriction",
+      "retaliation",
+      "retaliatory",
       "risks",
       "russia",
       "safeguard",
@@ -1140,12 +1232,16 @@
       "suspected",
       "system",
       "taiwan",
+      "take",
       "talks",
       "technology",
       "tension",
       "testifie",
       "testified",
+      "these",
       "they",
+      "threat",
+      "tighten",
       "took",
       "topic",
       "trade",
@@ -1159,6 +1255,8 @@
       "views",
       "vladimir",
       "war",
+      "warning",
+      "warns",
       "well",
       "while",
       "willful",
@@ -1175,11 +1273,14 @@
       "china._trump",
       "china_donald",
       "china_nvidia",
+      "china_warns",
       "chip_diversion",
       "chip_export",
       "chip_sales",
       "concern_jensen",
+      "control_china",
       "donald_trump",
+      "export_control",
       "g20",
       "highlight_relationship",
       "historic_trilateral",
@@ -1211,7 +1312,7 @@
       "us-china",
       "vladimir_putin"
     ],
-    "search_text": "2026 accusing acknowledge acknowledge_chip acknowledged acknowledging action addressed admission advanced affecting agreement ahead ai alleged also although announce announced appear artificial associated blindness both broader candid ceo ceo_acknowledge ceo_jensen chain change china china. china._trump china_donald china_nvidia chip chip_diversion chip_export chip_sales chips closed-door cloud comes company compliance comprehensive computing concern concern_jensen concrete conference connection contrast convened conveyed cooperation current described detail dinner discussion diversion diverted does donald donald_trump emphasized energy enhance equipment escalated export expressed fantastic finance first founder fruitful g20 global guardrail hands highlight highlight_relationship highlighted historic historic_trilateral hold hold_historic huang huang_ceo huang_testifie identify implication include increase indicated informal inspection insufficient intelligence investigation issue jensen jensen_huang jinping joint kremlin leader license like limited location made measure meet meet_ahead meeting mere monitoring national national_security necessary need noted november nvidia nvidia._nvidia nvidia_ceo offered ongoing open outcome overhaul part particularly peace physical place prepare press prevent prevent_diversion previou provided provider putin putin_meet race raised raising reached recently regarding relationship remain remark reportedly requiring risks russia russia_hold safeguard safeguarding sales same scandal secure security security_concern sensitive session shaking shenzhen shenzhen_china significant situation smuggling some stated statement summit supply support suspected system taiwan talks technology tension testifie testified they took topic trade trilateral trilateral_meeting trilateral_talks trump trump_highlight trump_offered u.s.-china ukraine unclear unresolved us us-china users views vladimir vladimir_putin war well while willful willingness"
+    "search_text": "2026 accusing acknowledge acknowledge_chip acknowledged acknowledging action addressed admission advanced affecting agreement ahead ai alleged also although announce announced appear artificial associated bill blindness both broader candid ceo ceo_acknowledge ceo_jensen chain change china china. china._trump china_donald china_nvidia china_warns chip chip_diversion chip_export chip_sales chips closed-door cloud comes company compliance comprehensive computing concern concern_jensen concrete conference congress connection contrast control control_china convened conveyed cooperation countermeasure current described detail dinner discussion diversion diverted does donald donald_trump emphasized energy enhance equipment escalated export export_control expressed fantastic finance first founder fruitful g20 global guardrail hands highlight highlight_relationship highlighted historic historic_trilateral hold hold_historic huang huang_ceo huang_testifie identify implication include increase indicated informal inspection insufficient intelligence investigation issue issued jensen jensen_huang jinping joint kremlin leader license like limited location made measure meet meet_ahead meeting mere monitoring national national_security necessary need noted november nvidia nvidia._nvidia nvidia_ceo offered ongoing open outcome overhaul part particularly passage peace physical place potential prepare press prevent prevent_diversion previou proceed provided provider putin putin_meet race raised raising reached recent recently regarding relationship remain remark reportedly requiring response restriction retaliation retaliatory risks russia russia_hold safeguard safeguarding sales same scandal secure security security_concern sensitive session shaking shenzhen shenzhen_china significant situation smuggling some stated statement summit supply support suspected system taiwan take talks technology tension testifie testified these they threat tighten took topic trade trilateral trilateral_meeting trilateral_talks trump trump_highlight trump_offered u.s.-china ukraine unclear unresolved us us-china users views vladimir vladimir_putin war warning warns well while willful willingness"
   },
   "related_events": [
     {
@@ -1251,14 +1352,14 @@
     {
       "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
       "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Strikes in Zaporizhzhia Kill Four; Ukraine Targets Crimea Bridge Again.",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Ukraine Achieves First Successful Strike with FP-7 Ballistic Missile on Russian Target.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-20",
-      "development_count": 167,
-      "latest_title": "Russian Strikes in Zaporizhzhia Kill Four; Ukraine Targets Crimea Bridge Again",
+      "last_seen_at": "2026-12-22",
+      "development_count": 168,
+      "latest_title": "Ukraine Achieves First Successful Strike with FP-7 Ballistic Missile on Russian Target",
       "topic_label": "Iran War",
       "hero_image": {
         "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
