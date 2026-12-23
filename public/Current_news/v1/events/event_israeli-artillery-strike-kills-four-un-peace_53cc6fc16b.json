@@ -15,7 +15,7 @@
     "summary": "An Israeli artillery shell reportedly struck a UN facility in southern Syria, resulting in the deaths of four peacekeepers from Nepal. The Israeli military stated that the shelling was inadvertent and expressed regret over the incident. The UN Secretary-General expressed profound sorrow over the loss of life among the peacekeepers.",
     "status": "active",
     "first_seen_at": "2026-12-16",
-    "last_seen_at": "2026-12-17",
+    "last_seen_at": "2026-12-23",
     "timeline": [
       {
         "development_id": "story_58be5c6ff8656647",
@@ -116,6 +116,81 @@
           "story_b5bf935d0b6c7d81"
         ],
         "revision_count": 1
+      },
+      {
+        "development_id": "story_09a076fa11f0b05d",
+        "daily_story_id": "story_09a076fa11f0b05d",
+        "date": "2026-12-23",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Nepal Receives Bodies of Four UN Peacekeepers Killed in Syria",
+        "summary": "The bodies of four UN peacekeepers, killed by Israeli artillery in Syria, have arrived in Nepal. Prime Minister Shah honored the fallen soldiers at Kathmandu airport, draping national flags over their coffins. Following the incident, Israel announced it would change its engagement rules for troops in Syria.",
+        "topic_label": "UN Peacekeeping",
+        "development_type": "military_action",
+        "key_facts": [
+          "Four UN peacekeepers were killed by Israeli artillery in Syria.",
+          "The bodies were received in Nepal.",
+          "Prime Minister Shah honored the soldiers at the airport.",
+          "Israel will change its engagement rules in Syria."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "Euronews"
+        ],
+        "source_urls": [
+          "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria",
+          "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss"
+        ],
+        "source_details": [
+          {
+            "title": "Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal",
+            "source": "Euronews",
+            "link": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_58be5c6ff8656647",
+          "shared_tokens": [
+            "four",
+            "incident",
+            "israel",
+            "killed",
+            "nepal",
+            "peacekeeper",
+            "peacekeeping",
+            "prime",
+            "shah",
+            "syria",
+            "troop"
+          ],
+          "shared_entities": [
+            "israel",
+            "syria",
+            "syria.",
+            "un"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-23",
+        "last_seen_at": "2026-12-23",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -139,12 +214,12 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 1,
+      "public_development_count": 2,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Israeli Strike in Syria Kills Four UN Peacekeepers from Nepal",
-    "latest_summary": "An Israeli airstrike in Syria resulted in the deaths of four Nepalese UN peacekeepers, prompting condemnation from Nepal's Prime Minister Balendra Shah, who described the attack as 'unacceptable.' The incident has raised questions regarding the presence of Israeli troops in Syria and their operations in the region.",
+    "latest_title": "Nepal Receives Bodies of Four UN Peacekeepers Killed in Syria",
+    "latest_summary": "The bodies of four UN peacekeepers, killed by Israeli artillery in Syria, have arrived in Nepal. Prime Minister Shah honored the fallen soldiers at Kathmandu airport, draping national flags over their coffins. Following the incident, Israel announced it would change its engagement rules for troops in Syria.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": false,
@@ -153,33 +228,39 @@
       "base_title": "Israeli Artillery Strike Kills Four UN Peacekeepers in Southern Syria",
       "display_title": "Israeli Artillery Strike Kills Four UN Peacekeepers in Southern Syria",
       "milestone_development_ids": [
-        "story_58be5c6ff8656647"
+        "story_58be5c6ff8656647",
+        "story_09a076fa11f0b05d"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-16",
-      "development_count": 1,
-      "coverage_packet_count": 2,
-      "date_count": 1,
-      "source_count": 5,
-      "independent_source_count": 4,
+      "summary_updated_at": "2026-12-23",
+      "development_count": 2,
+      "coverage_packet_count": 3,
+      "date_count": 2,
+      "source_count": 7,
+      "independent_source_count": 5,
       "first_date": "2026-12-16",
-      "latest_date": "2026-12-16",
-      "latest_update_title": "Israeli Strike in Syria Kills Four UN Peacekeepers from Nepal",
-      "coverage_score": 0.311,
-      "recency_score": 0.538,
-      "rank_score": 0.443,
-      "context_summary": "An Israeli airstrike in Syria resulted in the deaths of four Nepalese UN peacekeepers, prompting condemnation from Nepal's Prime Minister Balendra Shah, who described the attack as 'unacceptable.' The incident has raised questions regarding the presence of Israeli troops in Syria and their operations in the region.",
+      "latest_date": "2026-12-23",
+      "latest_update_title": "Nepal Receives Bodies of Four UN Peacekeepers Killed in Syria",
+      "coverage_score": 0.472,
+      "recency_score": 1.0,
+      "rank_score": 0.778,
+      "context_summary": "Muninn first tracked this thread on 2026-12-16: Israeli Strike in Syria Kills Four UN Peacekeepers from Nepal. The latest development is Nepal Receives Bodies of Four UN Peacekeepers Killed in Syria.",
       "cta_label": ""
     },
     "event_summary": {
       "available": true,
-      "summary": "An Israeli airstrike in Syria resulted in the deaths of four Nepalese UN peacekeepers, prompting condemnation from Nepal's Prime Minister Balendra Shah, who described the attack as 'unacceptable.' The incident has raised questions regarding the presence of Israeli troops in Syria and their operations in the region.",
+      "summary": "An Israeli airstrike in Syria resulted in the deaths of four Nepalese UN peacekeepers, prompting condemnation from Nepal's Prime Minister Balendra Shah, who described the attack as 'unacceptable.' The incident has raised questions regarding the presence of Israeli troops in Syria and their operations in the region. Most recently, the bodies of four UN peacekeepers, killed by Israeli artillery in Syria, have arrived in Nepal.",
       "key_developments": [
         {
           "development_id": "story_58be5c6ff8656647",
           "date": "2026-12-16",
           "title": "Israeli Strike in Syria Kills Four UN Peacekeepers from Nepal"
+        },
+        {
+          "development_id": "story_09a076fa11f0b05d",
+          "date": "2026-12-23",
+          "title": "Nepal Receives Bodies of Four UN Peacekeepers Killed in Syria"
         }
       ],
       "sources": [
@@ -212,9 +293,21 @@
           "source": "RTE News",
           "link": "https://www.rte.ie/news/world/2026/1217/1603214-nepal-un-israel-syria",
           "source_bias": "center"
+        },
+        {
+          "title": "Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal",
+          "source": "Euronews",
+          "link": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-23",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "developing_event",
@@ -223,17 +316,7 @@
         "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
         "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
         "relationship": "related_topic",
-        "confidence": 0.754,
-        "shared_entities": [
-          "israel",
-          "un"
-        ]
-      },
-      {
-        "event_id": "event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199",
-        "title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses",
-        "relationship": "related_topic",
-        "confidence": 0.73,
+        "confidence": 0.746,
         "shared_entities": [
           "israel",
           "un"
@@ -243,20 +326,31 @@
         "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
         "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
         "relationship": "related_topic",
-        "confidence": 0.729,
+        "confidence": 0.716,
         "shared_entities": [
           "israel",
           "un"
         ]
       },
       {
-        "event_id": "event_india-commits-1-6-billion-in-flood-relief-to_30ded17a96",
-        "title": "India Commits $1.6 Billion in Flood Relief to Nepal During Prime Minister's Visit",
+        "event_id": "event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199",
+        "title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses",
         "relationship": "related_topic",
-        "confidence": 0.67,
+        "confidence": 0.705,
         "shared_entities": [
-          "balendra_shah",
-          "nepal"
+          "israel",
+          "un"
+        ]
+      },
+      {
+        "event_id": "event_trump-to-meet-new-israeli-prime-minister-gad_b823cbe7d7",
+        "title": "Trump to Meet New Israeli Prime Minister Gadi Eisenkot Next Week",
+        "relationship": "related_topic",
+        "confidence": 0.692,
+        "shared_entities": [
+          "israel",
+          "syria",
+          "syria."
         ]
       }
     ],
@@ -281,16 +375,31 @@
       "focal_tall_y": 0.48
     },
     "search_tokens": [
+      "airport",
       "airstrike",
+      "announced",
+      "arrived",
+      "artillery",
       "attack",
       "balendra",
+      "bodie",
+      "change",
+      "coffin",
       "condemnation",
       "death",
       "described",
+      "draping",
+      "engagement",
+      "fallen",
+      "flags",
       "four",
+      "honored",
       "incident",
       "israel",
+      "kathmandu",
+      "killed",
       "kills",
+      "national",
       "nepal",
       "nepalese",
       "operation",
@@ -300,37 +409,47 @@
       "prompting",
       "question",
       "raised",
+      "receive",
       "regarding",
       "region",
       "resulted",
+      "rules",
       "shah",
+      "soldier",
       "strike",
       "syria",
       "troop",
-      "unacceptable"
+      "unacceptable",
+      "would"
     ],
     "entities": [
       "balendra_shah",
       "israel",
+      "kathmandu",
       "nepal",
+      "nepal.",
+      "nepal._prime",
       "nepal_prime",
+      "nepal_receive",
+      "receive_bodie",
       "syria",
+      "syria.",
       "un"
     ],
-    "search_text": "airstrike attack balendra balendra_shah condemnation death described four incident israel kills nepal nepal_prime nepalese operation peacekeeper presence prime prompting question raised regarding region resulted shah strike syria troop un unacceptable"
+    "search_text": "airport airstrike announced arrived artillery attack balendra balendra_shah bodie change coffin condemnation death described draping engagement fallen flags four honored incident israel kathmandu killed kills national nepal nepal. nepal._prime nepal_prime nepal_receive nepalese operation peacekeeper presence prime prompting question raised receive receive_bodie regarding region resulted rules shah soldier strike syria syria. troop un unacceptable would"
   },
   "related_events": [
     {
       "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
       "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Ukraine Achieves First Successful Strike with FP-7 Ballistic Missile on Russian Target.",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Strikes in Ukraine Kill at Least 19 Ahead of Christmas Ceasefire.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-22",
-      "development_count": 168,
-      "latest_title": "Ukraine Achieves First Successful Strike with FP-7 Ballistic Missile on Russian Target",
+      "last_seen_at": "2026-12-23",
+      "development_count": 169,
+      "latest_title": "Russian Strikes in Ukraine Kill at Least 19 Ahead of Christmas Ceasefire",
       "topic_label": "Iran War",
       "hero_image": {
         "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
@@ -353,6 +472,40 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
+    },
+    {
+      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is Russia and Ukraine Prepare for Holiday Ceasefire Amid Ongoing Strikes.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-09-11",
+      "last_seen_at": "2026-12-23",
+      "development_count": 45,
+      "latest_title": "Russia and Ukraine Prepare for Holiday Ceasefire Amid Ongoing Strikes",
+      "topic_label": "9/11 Victim Compensation",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
     },
     {
       "event_id": "event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199",
@@ -389,20 +542,20 @@
       "href": "/timeline.html?event=event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199"
     },
     {
-      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
-      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is G20 Summit Concludes Amidst Divisions Over Ukraine Conflict.",
+      "event_id": "event_trump-to-meet-new-israeli-prime-minister-gad_b823cbe7d7",
+      "title": "Trump to Meet New Israeli Prime Minister Gadi Eisenkot Next Week",
+      "summary": "Muninn first tracked this thread on 2026-12-14: Trump to Meet New Israeli Prime Minister Gadi Eisenkot Next Week. The latest development is Eisenkot Meets Trump; No Immediate Plans for Military Action Against Iran.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
-      "first_seen_at": "2026-09-11",
-      "last_seen_at": "2026-12-16",
-      "development_count": 44,
-      "latest_title": "G20 Summit Concludes Amidst Divisions Over Ukraine Conflict",
-      "topic_label": "9/11 Victim Compensation",
+      "first_seen_at": "2026-12-14",
+      "last_seen_at": "2026-12-23",
+      "development_count": 4,
+      "latest_title": "Eisenkot Meets Trump; No Immediate Plans for Military Action Against Iran",
+      "topic_label": "US-Israel Relations",
       "hero_image": {
-        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "url": "/Current_news/generated/events/event_trump-to-meet-new-israeli-prime-minister-gad_b823cbe7d7.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_trump-to-meet-new-israeli-prime-minister-gad_b823cbe7d7.jpg",
         "source": "Muninn AI illustration",
         "author": "OpenAI GPT Image 2",
         "license": "AI-generated content",
@@ -420,7 +573,7 @@
         "focal_tall_x": 0.5,
         "focal_tall_y": 0.48
       },
-      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
+      "href": "/timeline.html?event=event_trump-to-meet-new-israeli-prime-minister-gad_b823cbe7d7"
     }
   ]
 }
