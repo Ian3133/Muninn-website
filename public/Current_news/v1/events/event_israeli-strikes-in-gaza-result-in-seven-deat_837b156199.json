@@ -15,7 +15,7 @@
     "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. The Gaza Health Ministry condemned the attacks, which occurred amid ongoing uncertainty regarding a disarmament deal with Hamas. Reports indicate that the strikes targeted warehouses near a hospital, which were believed to be storing medical supplies.",
     "status": "active",
     "first_seen_at": "2026-08-01",
-    "last_seen_at": "2026-12-22",
+    "last_seen_at": "2026-12-24",
     "timeline": [
       {
         "development_id": "story_8bc317b8bc17260f",
@@ -2558,15 +2558,92 @@
         "first_seen_at": "2026-12-22",
         "last_seen_at": "2026-12-22",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_7ec6d48195e911e8",
+        "daily_story_id": "story_7ec6d48195e911e8",
+        "date": "2026-12-24",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Recent Israeli Strikes in Gaza Result in Five Deaths",
+        "summary": "Israeli airstrikes in Gaza have reportedly killed five individuals, according to the Hamas-run health ministry. This incident raises the total death toll to at least 49 since Gadi Eisenkot assumed the role of Israeli Prime Minister. The situation in Gaza is further complicated by warnings from the U.N. regarding severe winter conditions affecting the region.",
+        "topic_label": "Gaza Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "Five people killed in recent Israeli strikes on Gaza.",
+          "Total deaths in Gaza since new Israeli Prime Minister Gadi Eisenkot took power reaches at least 49.",
+          "U.N. warns of dire winter conditions in Gaza."
+        ],
+        "source_count": 2,
+        "sources": [
+          "NBC News - Top Stories",
+          "RTE News"
+        ],
+        "source_urls": [
+          "https://www.rte.ie/news/world/2026/1223/1603948-gaza-israel",
+          "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267"
+        ],
+        "source_details": [
+          {
+            "title": "Five killed in latest Israeli strikes on Gaza, say medics",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/world/2026/1223/1603948-gaza-israel",
+            "source_bias": "center"
+          },
+          {
+            "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+            "source": "NBC News - Top Stories",
+            "link": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "strike"
+          ],
+          "shared_incident_anchors": [
+            "gaza",
+            "israel"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "airstrike",
+            "conflict",
+            "death",
+            "gaza",
+            "individual",
+            "israel",
+            "killed",
+            "reportedly",
+            "strike"
+          ],
+          "shared_entities": [
+            "gaza",
+            "israel"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_6f2a4e917d70b2f9",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-24",
+        "last_seen_at": "2026-12-24",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 29,
+      "public_development_count": 30,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Israeli Attacks Result in Five Palestinian Deaths in Gaza",
-    "latest_summary": "Israeli fire and air strikes have resulted in the deaths of five Palestinians, including two women, and left 18 others wounded in Gaza. The attacks occurred across multiple locations, with reports indicating that at least three separate strikes were involved.",
+    "latest_title": "Recent Israeli Strikes in Gaza Result in Five Deaths",
+    "latest_summary": "Israeli airstrikes in Gaza have reportedly killed five individuals, according to the Hamas-run health ministry. This incident raises the total death toll to at least 49 since Gadi Eisenkot assumed the role of Israeli Prime Minister. The situation in Gaza is further complicated by warnings from the U.N. regarding severe winter conditions affecting the region.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -2576,30 +2653,30 @@
       "display_title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses Timeline",
       "milestone_development_ids": [
         "story_8bc317b8bc17260f",
-        "story_f65b75693ead1611",
+        "story_93500f83dc54f3a0",
         "story_a703b1652db85a78",
-        "story_0ab4cf74e82ad8dd"
+        "story_7ec6d48195e911e8"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-22",
-      "development_count": 29,
-      "coverage_packet_count": 36,
-      "date_count": 28,
-      "source_count": 95,
+      "summary_updated_at": "2026-12-24",
+      "development_count": 30,
+      "coverage_packet_count": 37,
+      "date_count": 29,
+      "source_count": 97,
       "independent_source_count": 26,
       "first_date": "2026-08-01",
-      "latest_date": "2026-12-22",
-      "latest_update_title": "Israeli Attacks Result in Five Palestinian Deaths in Gaza",
+      "latest_date": "2026-12-24",
+      "latest_update_title": "Recent Israeli Strikes in Gaza Result in Five Deaths",
       "coverage_score": 1.0,
-      "recency_score": 0.875,
-      "rank_score": 0.927,
-      "context_summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Israeli Attacks Result in Five Palestinian Deaths in Gaza.",
-      "cta_label": "Explore 29 developments"
+      "recency_score": 1.0,
+      "rank_score": 1.0,
+      "context_summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Recent Israeli Strikes in Gaza Result in Five Deaths.",
+      "cta_label": "Explore 30 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. A later development was Israeli Airstrikes Target Hamas Commander, Resulting in Multiple Deaths. Most recently, israeli fire and air strikes have resulted in the deaths of five Palestinians, including two women, and left 18 others wounded in Gaza.",
+      "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. A later development was Israeli Forces Remove Memorial at Birzeit University Amid Ongoing Violence in Gaza. Most recently, israeli airstrikes in Gaza have reportedly killed five individuals, according to the Hamas-run health ministry.",
       "key_developments": [
         {
           "development_id": "story_8bc317b8bc17260f",
@@ -2607,9 +2684,9 @@
           "title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses"
         },
         {
-          "development_id": "story_f65b75693ead1611",
-          "date": "2026-09-17",
-          "title": "Building Collapse in Gaza Claims 21 Lives, Including Children"
+          "development_id": "story_93500f83dc54f3a0",
+          "date": "2026-09-20",
+          "title": "Ed Sheeran Addresses Gaza Conflict During Concert Following Macklemore Controversy"
         },
         {
           "development_id": "story_a703b1652db85a78",
@@ -2617,9 +2694,9 @@
           "title": "Israeli Settler Attack Results in Death of Palestinian Woman and Injuries to Others"
         },
         {
-          "development_id": "story_0ab4cf74e82ad8dd",
-          "date": "2026-12-22",
-          "title": "Israeli Attacks Result in Five Palestinian Deaths in Gaza"
+          "development_id": "story_7ec6d48195e911e8",
+          "date": "2026-12-24",
+          "title": "Recent Israeli Strikes in Gaza Result in Five Deaths"
         }
       ],
       "sources": [
@@ -3192,9 +3269,21 @@
           "source": "NewsNation - Latest",
           "link": "https://www.newsnationnow.com/politics/ap-trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news",
           "source_bias": "center"
+        },
+        {
+          "title": "Five killed in latest Israeli strikes on Gaza, say medics",
+          "source": "RTE News",
+          "link": "https://www.rte.ie/news/world/2026/1223/1603948-gaza-israel",
+          "source_bias": "center"
+        },
+        {
+          "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+          "source": "NBC News - Top Stories",
+          "link": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-22",
+      "updated_at": "2026-12-24",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
@@ -3215,6 +3304,7 @@
           "middle_east.",
           "nation_general",
           "netanyahu_urges",
+          "october.",
           "seven",
           "three",
           "un",
@@ -3226,12 +3316,13 @@
         "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
         "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
         "relationship": "related_topic",
-        "confidence": 0.913,
+        "confidence": 0.95,
         "shared_entities": [
           "general_assembly",
           "israel",
           "israel_prime",
           "middle",
+          "u.n.",
           "un",
           "united",
           "united_nation"
@@ -3241,7 +3332,7 @@
         "event_id": "event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593",
         "title": "Gadi Eisenkot Emerges as Frontrunner to Form Israeli Government",
         "relationship": "related_topic",
-        "confidence": 0.877,
+        "confidence": 0.878,
         "shared_entities": [
           "benjamin_netanyahu",
           "gadi_eisenkot",
@@ -3381,6 +3472,7 @@
       "addressing",
       "admission",
       "adopt",
+      "affecting",
       "agency",
       "agreement",
       "ahead",
@@ -3404,6 +3496,7 @@
       "around",
       "artillery",
       "assembly",
+      "assumed",
       "attack",
       "attacked",
       "august",
@@ -3443,6 +3536,7 @@
       "community",
       "complete",
       "complex",
+      "complicated",
       "concern",
       "concert",
       "condemned",
@@ -3529,6 +3623,7 @@
       "four",
       "four-year-old",
       "fragile",
+      "further",
       "gadi",
       "garnering",
       "gaza",
@@ -3667,8 +3762,10 @@
       "proposed",
       "protest",
       "protested",
+      "raise",
       "raising",
       "rajab",
+      "recent",
       "regarding",
       "region",
       "reiterated",
@@ -3697,6 +3794,7 @@
       "settler",
       "seven",
       "several",
+      "severe",
       "sheeran",
       "shell",
       "shelter",
@@ -3771,11 +3869,13 @@
       "walkout",
       "war",
       "warehouse",
+      "warning",
       "weapon",
       "west",
       "which",
       "while",
       "wing",
+      "winter",
       "withdrawal",
       "without",
       "woman",
@@ -3858,6 +3958,7 @@
       "gaza_strip.",
       "general_assembly",
       "ground_operation",
+      "hamas-run",
       "hamas_accuse",
       "hamas_commander",
       "hamas_disarmament",
@@ -3925,7 +4026,9 @@
       "palestinians._familie",
       "peace_envoy",
       "pm",
+      "prime_minister.",
       "protest_erupt",
+      "recent_israel",
       "remove_memorial",
       "samir_abu",
       "senior_hamas",
@@ -3937,6 +4040,7 @@
       "tanks_cross",
       "target_hamas",
       "three",
+      "u.n.",
       "un",
       "united",
       "united_nation",
@@ -3950,20 +4054,20 @@
       "worsen_camp",
       "yellow_line"
     ],
-    "search_text": "2023 2024 2025 72-year-old abu_nahel abu_youni accusation accuse accuse_israel accused across action activist additional additionally address addresse addresse_gaza addressed addressing admission adopt agency agreement ahead aid aid_vehicle aimed airstrike airstrike_target al-beik al-din al-duyuk al-hawa al-tahta allegation already also alumni among announcement another area areas around artillery assembly attack attacked august authoritie believed benjamin benjamin_netanyahu birzeit birzeit_university blatant board border border_msf both broader building building_collapse camp camp_condition camps carrying casualtie casualtie_including catastrophic causing ceasefire ceasefire_line ceasefire_tension central central_gaza challenge chief child child_israel children civil civilian claim claim_lives clinic coincide collapse collapsed comes commander commander_linked commander_resulting commence communicated community complete complex concern concert condemned condition condition_deteriorate condition_israel confirmed conflict constructive continue controversy coward criminal criminal_investigation criticism criticize cross cross_gaza crossed damage damaged dead deal death deceased dedicated defended defense delegate delegate_who deployed describe described despite destruction deteriorate deteriorate_ahead dire disarmament disarmament_deal discuss discusse discusse_gaza dismantled dismissed displaced displacement displacement_israel disproportionate disregard distributing doctor doctor_without domestic donald donald_trump. dozen drawn early east east._israel effort eight eisenkot eliminate emphasi emphasized engineer engineer_injure envoy envoy_discusse erupt erupt_outside escalated escalation established eu european european_union event exacerbated expected expressed faced fadda fadda_mohammed familie family family_israel fatalitie fheidat fifth fire fired first five five-year-old flee focus follow food food_aid force force_remove four four-year-old fragile gadi gadi_eisenkot garnering gaza gaza. gaza._israel gaza_ceasefire gaza_claim gaza_condition gaza_disarmament gaza_doctor gaza_health gaza_hospital gaza_including gaza_israel gaza_result gaza_resulting gaza_strip gaza_strip. general general_assembly genocide gradual ground ground_operation group halting hamas hamas-led hamas-run hamas_accuse hamas_commander hamas_disarmament hamas_engineer hamas_leader head health health_ministry health_ministry. health_organization. heavy high highlight highlighting hind hind_rajab hindered his_speech horrific hospital hospital_claim housed humanitarian identified ignoring ignoring_gaza impact inadequate incident including including_children including_hamas increased incursion indicate indicating individual infestation infrastructure initiate initiate_ground initiated injure injure_other injured injurie international investigation involved israel israel_airstrike israel_force israel_initiate israel_launche israel_prime israel_settler israel_shell israel_tanks israel_voice jerusalem jerusalem._they khan khan_youni kill killed killing killing_military kills labeling launche launche_criminal launched leader leader_killing leading least left like line line_causing linked lives lives_including living local location long lost machinery macklemore macklemore_controversy many marks medic medical medical_complex medical_warehouse member memorial middle middle_east. militant military military_chief million ministry missing missing_person mladenov mohammed mohammed_fheidat month moral msf multi-storey multiple multiple_casualtie multiple_fatalitie multiple_palestinian naeem naeem_abu nafez nafez_sbeih nahel nasser nasser_medical nation nation_general near nearly necessary neighborhood netanyahu netanyahu_urges night nikolay nikolay_mladenov nine noted november numerou nuseirat occurred october october. october._several october_israel office officer ongoing ongoing_violence only operation organization organization._israel other outside overall overcrowded palestinian palestinian_health palestinian_woman palestinians._familie part pattern peace peace_envoy perilou person pest planning played pm political poses prepare previou previously prime production promised promoted proposed protest protest_erupt protested raising rajab regarding region reiterated remain remove remove_memorial replacing reported reportedly representative rescue rescuer response restriction result resulted resulting role samir samir_abu sanitation sapling sbeih security senior senior_hamas separate september settler seven several sheeran sheeran_addresse shell shelter sheltering shifa shifa_hospital shot should showing signed significant since situation soldier some southern specifically speech speech_israel spending staff stance stated statement stipulate storing strike strip strip._peace stronger structure student suffered suffering suggest supplie supply support surrounding talks tanks tanks_cross target target_hamas targeted targeting teenage tense tension tent territorie territory they threat three time toll total troop truce trump tuesday un uncertainty union united united_nation university unjustifiable urged urges urges_ceasefire variou vehicle very violation violence voice voice_concern walked walked_out walkout war warehouse warehouse_israel weapon west which while while_palestinian who_walked wing withdrawal without without_border woman women working worsen worsen_camp would wounded year yellow yellow_line youni"
+    "search_text": "2023 2024 2025 72-year-old abu_nahel abu_youni accusation accuse accuse_israel accused across action activist additional additionally address addresse addresse_gaza addressed addressing admission adopt affecting agency agreement ahead aid aid_vehicle aimed airstrike airstrike_target al-beik al-din al-duyuk al-hawa al-tahta allegation already also alumni among announcement another area areas around artillery assembly assumed attack attacked august authoritie believed benjamin benjamin_netanyahu birzeit birzeit_university blatant board border border_msf both broader building building_collapse camp camp_condition camps carrying casualtie casualtie_including catastrophic causing ceasefire ceasefire_line ceasefire_tension central central_gaza challenge chief child child_israel children civil civilian claim claim_lives clinic coincide collapse collapsed comes commander commander_linked commander_resulting commence communicated community complete complex complicated concern concert condemned condition condition_deteriorate condition_israel confirmed conflict constructive continue controversy coward criminal criminal_investigation criticism criticize cross cross_gaza crossed damage damaged dead deal death deceased dedicated defended defense delegate delegate_who deployed describe described despite destruction deteriorate deteriorate_ahead dire disarmament disarmament_deal discuss discusse discusse_gaza dismantled dismissed displaced displacement displacement_israel disproportionate disregard distributing doctor doctor_without domestic donald donald_trump. dozen drawn early east east._israel effort eight eisenkot eliminate emphasi emphasized engineer engineer_injure envoy envoy_discusse erupt erupt_outside escalated escalation established eu european european_union event exacerbated expected expressed faced fadda fadda_mohammed familie family family_israel fatalitie fheidat fifth fire fired first five five-year-old flee focus follow food food_aid force force_remove four four-year-old fragile further gadi gadi_eisenkot garnering gaza gaza. gaza._israel gaza_ceasefire gaza_claim gaza_condition gaza_disarmament gaza_doctor gaza_health gaza_hospital gaza_including gaza_israel gaza_result gaza_resulting gaza_strip gaza_strip. general general_assembly genocide gradual ground ground_operation group halting hamas hamas-led hamas-run hamas_accuse hamas_commander hamas_disarmament hamas_engineer hamas_leader head health health_ministry health_ministry. health_organization. heavy high highlight highlighting hind hind_rajab hindered his_speech horrific hospital hospital_claim housed humanitarian identified ignoring ignoring_gaza impact inadequate incident including including_children including_hamas increased incursion indicate indicating individual infestation infrastructure initiate initiate_ground initiated injure injure_other injured injurie international investigation involved israel israel_airstrike israel_force israel_initiate israel_launche israel_prime israel_settler israel_shell israel_tanks israel_voice jerusalem jerusalem._they khan khan_youni kill killed killing killing_military kills labeling launche launche_criminal launched leader leader_killing leading least left like line line_causing linked lives lives_including living local location long lost machinery macklemore macklemore_controversy many marks medic medical medical_complex medical_warehouse member memorial middle middle_east. militant military military_chief million ministry missing missing_person mladenov mohammed mohammed_fheidat month moral msf multi-storey multiple multiple_casualtie multiple_fatalitie multiple_palestinian naeem naeem_abu nafez nafez_sbeih nahel nasser nasser_medical nation nation_general near nearly necessary neighborhood netanyahu netanyahu_urges night nikolay nikolay_mladenov nine noted november numerou nuseirat occurred october october. october._several october_israel office officer ongoing ongoing_violence only operation organization organization._israel other outside overall overcrowded palestinian palestinian_health palestinian_woman palestinians._familie part pattern peace peace_envoy perilou person pest planning played pm political poses prepare previou previously prime prime_minister. production promised promoted proposed protest protest_erupt protested raise raising rajab recent recent_israel regarding region reiterated remain remove remove_memorial replacing reported reportedly representative rescue rescuer response restriction result resulted resulting role samir samir_abu sanitation sapling sbeih security senior senior_hamas separate september settler seven several severe sheeran sheeran_addresse shell shelter sheltering shifa shifa_hospital shot should showing signed significant since situation soldier some southern specifically speech speech_israel spending staff stance stated statement stipulate storing strike strip strip._peace stronger structure student suffered suffering suggest supplie supply support surrounding talks tanks tanks_cross target target_hamas targeted targeting teenage tense tension tent territorie territory they threat three time toll total troop truce trump tuesday u.n. un uncertainty union united united_nation university unjustifiable urged urges urges_ceasefire variou vehicle very violation violence voice voice_concern walked walked_out walkout war warehouse warehouse_israel warning weapon west which while while_palestinian who_walked wing winter withdrawal without without_border woman women working worsen worsen_camp would wounded year yellow yellow_line youni"
   },
   "related_events": [
     {
       "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
       "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Strikes in Ukraine Kill at Least 19 Ahead of Christmas Ceasefire.",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Ukraine and Russia Report Ceasefire Violations Amid Christmas Truce.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-23",
-      "development_count": 169,
-      "latest_title": "Russian Strikes in Ukraine Kill at Least 19 Ahead of Christmas Ceasefire",
+      "last_seen_at": "2026-12-24",
+      "development_count": 172,
+      "latest_title": "Ukraine and Russia Report Ceasefire Violations Amid Christmas Truce",
       "topic_label": "Iran War",
       "hero_image": {
         "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
