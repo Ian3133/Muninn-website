@@ -15,7 +15,7 @@
     "summary": "Delta Air Lines experienced significant flight delays on Sunday due to a technical issue with its automation system, primarily affecting operations at Hartsfield-Jackson Atlanta International Airport. The problem led to over 1,300 flight delays nationwide as travelers began their Thanksgiving journeys.",
     "status": "active",
     "first_seen_at": "2026-11-22",
-    "last_seen_at": "2026-12-23",
+    "last_seen_at": "2026-12-25",
     "timeline": [
       {
         "development_id": "story_249c3c12e0804079",
@@ -219,47 +219,120 @@
         "first_seen_at": "2026-12-23",
         "last_seen_at": "2026-12-23",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_94608cb7045a3531",
+        "daily_story_id": "story_94608cb7045a3531",
+        "date": "2026-12-25",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Severe Storm Causes Flight Cancellations and Power Outages on East Coast",
+        "summary": "A powerful winter storm impacted the East Coast on Christmas Eve, resulting in over 700 flight cancellations and significant disruptions to holiday travel. The storm brought heavy rain, snow, and strong winds, leading to approximately 239,000 households losing power on Christmas Day.",
+        "topic_label": "Holiday Travel Chaos",
+        "development_type": "development",
+        "key_facts": [
+          "Powerful winter storm affected the East Coast on Christmas Eve.",
+          "Over 700 flight cancellations reported.",
+          "Approximately 239,000 households lost power on Christmas Day."
+        ],
+        "source_count": 2,
+        "sources": [
+          "ABC News",
+          "France 24"
+        ],
+        "source_urls": [
+          "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+          "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos"
+        ],
+        "source_details": [
+          {
+            "title": "Hundreds of flights cancelled as storm batters the East Coast",
+            "source": "ABC News",
+            "link": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
+            "source": "France 24",
+            "link": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "storm"
+          ],
+          "shared_incident_anchors": [
+            "holiday_travel"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "christma",
+            "disruption",
+            "holiday",
+            "storm",
+            "travel",
+            "winter"
+          ],
+          "shared_entities": [
+            "holiday_travel"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_c7473183954e2c16",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-25",
+        "last_seen_at": "2026-12-25",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 3,
+      "public_development_count": 4,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Winter Storm and Holiday Crowds May Disrupt Travel Plans",
-    "latest_summary": "As over a hundred million Americans prepare to travel for the holidays, a major winter storm is expected to complicate plans. The Federal Aviation Administration has indicated that this week could be the busiest Christmas travel week in decades, raising concerns about potential delays and disruptions.",
+    "latest_title": "Severe Storm Causes Flight Cancellations and Power Outages on East Coast",
+    "latest_summary": "A powerful winter storm impacted the East Coast on Christmas Eve, resulting in over 700 flight cancellations and significant disruptions to holiday travel. The storm brought heavy rain, snow, and strong winds, leading to approximately 239,000 households losing power on Christmas Day.",
     "presentation": {
       "has_context": true,
-      "has_full_timeline": false,
-      "stage": "developing_event",
-      "stage_label": "Developing event",
+      "has_full_timeline": true,
+      "stage": "timeline",
+      "stage_label": "Timeline",
       "base_title": "Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving",
-      "display_title": "Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving",
+      "display_title": "Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving Timeline",
       "milestone_development_ids": [
         "story_249c3c12e0804079",
         "story_31fa32f2850b26cf",
-        "story_c7473183954e2c16"
+        "story_c7473183954e2c16",
+        "story_94608cb7045a3531"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-23",
-      "development_count": 3,
-      "coverage_packet_count": 3,
-      "date_count": 3,
-      "source_count": 7,
-      "independent_source_count": 5,
+      "summary_updated_at": "2026-12-25",
+      "development_count": 4,
+      "coverage_packet_count": 4,
+      "date_count": 4,
+      "source_count": 9,
+      "independent_source_count": 6,
       "first_date": "2026-11-22",
-      "latest_date": "2026-12-23",
-      "latest_update_title": "Winter Storm and Holiday Crowds May Disrupt Travel Plans",
-      "coverage_score": 0.57,
-      "recency_score": 0.875,
-      "rank_score": 0.747,
-      "context_summary": "Muninn first tracked this thread on 2026-11-22: Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving. The latest development is Winter Storm and Holiday Crowds May Disrupt Travel Plans.",
-      "cta_label": ""
+      "latest_date": "2026-12-25",
+      "latest_update_title": "Severe Storm Causes Flight Cancellations and Power Outages on East Coast",
+      "coverage_score": 0.731,
+      "recency_score": 1.0,
+      "rank_score": 0.887,
+      "context_summary": "Muninn first tracked this thread on 2026-11-22: Delta Air Lines Faces Major Flight Delays Due to Technical Issues Ahead of Thanksgiving. The latest development is Severe Storm Causes Flight Cancellations and Power Outages on East Coast.",
+      "cta_label": "Explore 4 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Delta Air Lines experienced significant flight delays on Sunday due to a technical issue with its automation system, primarily affecting operations at Hartsfield-Jackson Atlanta International Airport. A later development was Severe Weather Disrupts Thanksgiving Travel Across the US. Most recently, as over a hundred million Americans prepare to travel for the holidays, a major winter storm is expected to complicate plans.",
+      "summary": "Delta Air Lines experienced significant flight delays on Sunday due to a technical issue with its automation system, primarily affecting operations at Hartsfield-Jackson Atlanta International Airport. A later development was Winter Storm and Holiday Crowds May Disrupt Travel Plans. Most recently, a powerful winter storm impacted the East Coast on Christmas Eve, resulting in over 700 flight cancellations and significant disruptions to holiday travel.",
       "key_developments": [
         {
           "development_id": "story_249c3c12e0804079",
@@ -275,6 +348,11 @@
           "development_id": "story_c7473183954e2c16",
           "date": "2026-12-23",
           "title": "Winter Storm and Holiday Crowds May Disrupt Travel Plans"
+        },
+        {
+          "development_id": "story_94608cb7045a3531",
+          "date": "2026-12-25",
+          "title": "Severe Storm Causes Flight Cancellations and Power Outages on East Coast"
         }
       ],
       "sources": [
@@ -319,31 +397,57 @@
           "source": "NPR",
           "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "Hundreds of flights cancelled as storm batters the East Coast",
+          "source": "ABC News",
+          "link": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
+          "source": "France 24",
+          "link": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-23",
+      "updated_at": "2026-12-25",
       "provenance": "source_grounded_event_memory"
     },
-    "event_stage": "developing_event",
+    "event_stage": "timeline",
     "related_events": [
       {
         "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
         "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
         "relationship": "related_topic",
-        "confidence": 0.868,
+        "confidence": 0.946,
         "shared_entities": [
           "america",
           "aviation_administration",
+          "christma_day.",
           "federal_aviation",
+          "power_outage",
           "united",
           "us"
+        ]
+      },
+      {
+        "event_id": "event_evacuation-warnings-issued-for-los-angeles-a_4ef47e7a29",
+        "title": "Angele Ahead Storm",
+        "relationship": "related_topic",
+        "confidence": 0.765,
+        "shared_entities": [
+          "power_outage",
+          "severe_storm",
+          "storm_cause",
+          "winter_storm"
         ]
       },
       {
         "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
         "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
         "relationship": "related_topic",
-        "confidence": 0.731,
+        "confidence": 0.728,
         "shared_entities": [
           "america",
           "united",
@@ -351,23 +455,14 @@
         ]
       },
       {
-        "event_id": "event_us-issues-warning-to-companies-about-busines_4b3d71142e",
-        "title": "US Issues Warning to Companies About Business Risks in China",
+        "event_id": "event_macy-s-thanksgiving-day-parade-postponed_e20faf9056",
+        "title": "Day Storm",
         "relationship": "related_topic",
-        "confidence": 0.669,
+        "confidence": 0.72,
         "shared_entities": [
-          "america",
-          "us"
-        ]
-      },
-      {
-        "event_id": "event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb",
-        "title": "Chef Injured in NYC Subway Attack; 12-Year-Old Charged",
-        "relationship": "related_topic",
-        "confidence": 0.662,
-        "shared_entities": [
-          "united",
-          "us"
+          "east_coast",
+          "power_outage",
+          "storm_cause"
         ]
       }
     ],
@@ -392,7 +487,10 @@
       "focal_tall_y": 0.48
     },
     "search_tokens": [
+      "000",
+      "239",
       "300",
+      "700",
       "across",
       "administration",
       "affecting",
@@ -400,12 +498,17 @@
       "airport",
       "alert",
       "america",
+      "approximately",
       "atlanta",
       "automation",
       "aviation",
       "began",
+      "brought",
       "busiest",
+      "cancellation",
+      "cause",
       "christma",
+      "coast",
       "complicate",
       "complicating",
       "concern",
@@ -416,6 +519,7 @@
       "delta",
       "disrupt",
       "disruption",
+      "east",
       "expected",
       "experienced",
       "faced",
@@ -425,28 +529,39 @@
       "flight",
       "forecasted",
       "hartsfield-jackson",
+      "heavy",
       "holiday",
+      "household",
       "hundred",
+      "impacted",
       "indicated",
       "international",
       "issue",
       "journey",
+      "leading",
       "lines",
+      "losing",
       "many",
       "midwest",
       "million",
       "nationwide",
       "operation",
+      "outage",
       "particularly",
       "plans",
       "potential",
+      "power",
+      "powerful",
       "prepare",
       "primarily",
       "problem",
+      "rain",
       "raising",
+      "resulting",
       "return",
       "severe",
       "significant",
+      "snow",
       "southern",
       "storm",
       "strong",
@@ -469,12 +584,17 @@
       "america",
       "atlanta_international",
       "aviation_administration",
+      "cause_flight",
+      "christma_day.",
+      "christma_eve",
       "crowd_may",
       "delay_due",
       "delta_air",
       "disrupt_thanksgiving",
       "disrupt_travel",
+      "east_coast",
       "federal_aviation",
+      "flight_cancellation",
       "flight_delay",
       "hartsfield-jackson",
       "hartsfield-jackson_atlanta",
@@ -483,7 +603,10 @@
       "issue_ahead",
       "lines_faces",
       "may_disrupt",
+      "power_outage",
+      "severe_storm",
       "severe_weather",
+      "storm_cause",
       "technical",
       "technical_issue",
       "thanksgiving_delta",
@@ -494,20 +617,93 @@
       "weather_disrupt",
       "winter_storm"
     ],
-    "search_text": "300 across administration affecting ahead air_lines airport alert america atlanta atlanta_international automation aviation aviation_administration began busiest christma complicate complicating concern condition crowd crowd_may decade delay delay_due delta delta_air disrupt disrupt_thanksgiving disrupt_travel disruption expected experienced faced faces federal federal_aviation final flight flight_delay forecasted hartsfield-jackson hartsfield-jackson_atlanta holiday holiday_crowd hundred indicated international international_airport. issue issue_ahead journey lines lines_faces many may_disrupt midwest million nationwide operation particularly plans potential prepare primarily problem raising return severe severe_weather significant southern storm strong sunday system technical technical_issue thanksgiving thanksgiving_delta thanksgiving_travel threatened thunderstorm travel travel_across traveler united us weather weather_disrupt week winds winter winter_storm"
+    "search_text": "000 239 300 700 across administration affecting ahead air_lines airport alert america approximately atlanta atlanta_international automation aviation aviation_administration began brought busiest cancellation cause cause_flight christma christma_day. christma_eve coast complicate complicating concern condition crowd crowd_may decade delay delay_due delta delta_air disrupt disrupt_thanksgiving disrupt_travel disruption east east_coast expected experienced faced faces federal federal_aviation final flight flight_cancellation flight_delay forecasted hartsfield-jackson hartsfield-jackson_atlanta heavy holiday holiday_crowd household hundred impacted indicated international international_airport. issue issue_ahead journey leading lines lines_faces losing many may_disrupt midwest million nationwide operation outage particularly plans potential power power_outage powerful prepare primarily problem rain raising resulting return severe severe_storm severe_weather significant snow southern storm storm_cause strong sunday system technical technical_issue thanksgiving thanksgiving_delta thanksgiving_travel threatened thunderstorm travel travel_across traveler united us weather weather_disrupt week winds winter winter_storm",
+    "event_overview": {
+      "available": true,
+      "title": "About Thanksgiving Travel",
+      "subject": "Thanksgiving Travel",
+      "summary": "Thanksgiving travel is the annual surge in U.S. passenger travel around the federal Thanksgiving holiday, involving aviation, highways, rail and other transportation networks as people travel for holiday gatherings. The period is prone to congestion and disruptions because high demand coincides with late-autumn and early-winter weather; flight operations are managed for safety by the Federal Aviation Administration (FAA), while airlines make individual cancellation decisions.",
+      "facts": [
+        {
+          "label": "Geographic and transport scope",
+          "value": "The travel surge is nationwide and multimodal, though the selected developments chiefly concern commercial air travel and airport operations.",
+          "source_ids": []
+        },
+        {
+          "label": "Aviation oversight",
+          "value": "The FAA manages the National Airspace System and air-traffic operations; it works with airlines and airports during holiday demand while maintaining safety as its priority.",
+          "source_ids": [
+            "o1",
+            "o2"
+          ]
+        },
+        {
+          "label": "Delays and cancellations",
+          "value": "Weather is the leading cause of U.S. flight delays and cancellations. The FAA can impose traffic-management measures for safety, but airlines—not the FAA—make decisions to cancel individual flights.",
+          "source_ids": [
+            "o2",
+            "o3"
+          ]
+        },
+        {
+          "label": "2026 air-travel period",
+          "value": "For 2026, the FAA described Thanksgiving travel as a nine-day period and forecast more than 417,000 flights, illustrating the scale of the holiday aviation peak.",
+          "source_ids": [
+            "o2",
+            "o4"
+          ]
+        }
+      ],
+      "scope_note": "The selected Muninn timeline covers notable late-November and December 2026 disruptions affecting holiday travelers, especially airline technical problems and severe weather; it does not attempt to catalogue all Thanksgiving trips, routine delays, or every carrier and airport update.",
+      "sources": [
+        {
+          "title": "Transportation",
+          "publisher": "Transportation",
+          "url": "https://www.transportation.gov/airconsumer/fly-rights",
+          "source_type": "primary",
+          "id": "o1"
+        },
+        {
+          "title": "Faa",
+          "publisher": "Faa",
+          "url": "https://www.faa.gov/holiday-travel",
+          "source_type": "primary",
+          "id": "o2"
+        },
+        {
+          "title": "Faa",
+          "publisher": "Faa",
+          "url": "https://www.faa.gov/newsroom/trumps-transportation-department-announces-record-breaking-thanksgiving-air-travel-2026",
+          "source_type": "primary",
+          "id": "o3"
+        },
+        {
+          "title": "Faa",
+          "publisher": "Faa",
+          "url": "https://www.faa.gov/air_traffic/flight_info/hurricane_season",
+          "source_type": "primary",
+          "id": "o4"
+        }
+      ],
+      "publisher_count": 2,
+      "generated_at": "2026-12-25T19:16:30.096007+00:00",
+      "expires_at": "2027-01-01T19:16:30.096007+00:00",
+      "model": "gpt-5.6-terra",
+      "provenance": "openai_web_search_source_grounded_event_overview_v1"
+    }
   },
   "related_events": [
     {
       "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
       "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Ukraine and Russia Report Ceasefire Violations Amid Christmas Truce.",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Attack During Christmas Ceasefire Kills Two Amid Accusations.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-24",
-      "development_count": 172,
-      "latest_title": "Ukraine and Russia Report Ceasefire Violations Amid Christmas Truce",
+      "last_seen_at": "2026-12-25",
+      "development_count": 173,
+      "latest_title": "Russian Attack During Christmas Ceasefire Kills Two Amid Accusations",
       "topic_label": "Iran War",
       "hero_image": {
         "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
@@ -532,16 +728,50 @@
       "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
     },
     {
+      "event_id": "event_evacuation-warnings-issued-for-los-angeles-a_4ef47e7a29",
+      "title": "Angele Ahead Storm",
+      "summary": "Muninn first tracked this thread on 2026-12-01: Evacuation Warnings Issued for Los Angeles Ahead of Severe Winter Storm. The latest development is Severe Storm System Causes Tornadoes and Power Outages Across Southern States.",
+      "activity_status": "active",
+      "stage": "developing_event",
+      "stage_label": "Developing event",
+      "first_seen_at": "2026-12-01",
+      "last_seen_at": "2026-12-06",
+      "development_count": 3,
+      "latest_title": "Severe Storm System Causes Tornadoes and Power Outages Across Southern States",
+      "topic_label": "Angele Ahead Storm",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_evacuation-warnings-issued-for-los-angeles-a_4ef47e7a29.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_evacuation-warnings-issued-for-los-angeles-a_4ef47e7a29.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_evacuation-warnings-issued-for-los-angeles-a_4ef47e7a29"
+    },
+    {
       "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
       "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is Russia and Ukraine Prepare for Holiday Ceasefire Amid Ongoing Strikes.",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is Russia and Ukraine Agree to Christmas Ceasefire with Potential for Longer Peace.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-09-11",
-      "last_seen_at": "2026-12-23",
-      "development_count": 45,
-      "latest_title": "Russia and Ukraine Prepare for Holiday Ceasefire Amid Ongoing Strikes",
+      "last_seen_at": "2026-12-25",
+      "development_count": 47,
+      "latest_title": "Russia and Ukraine Agree to Christmas Ceasefire with Potential for Longer Peace",
       "topic_label": "9/11 Victim Compensation",
       "hero_image": {
         "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
@@ -566,20 +796,20 @@
       "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
     },
     {
-      "event_id": "event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb",
-      "title": "Chef Injured in NYC Subway Attack; 12-Year-Old Charged",
-      "summary": "Muninn first tracked this thread on 2026-12-05: Chef Injured in NYC Subway Attack; 12-Year-Old Charged. The latest development is Community and Family Remember Jacky Liang After Subway Attack.",
+      "event_id": "event_macy-s-thanksgiving-day-parade-postponed_e20faf9056",
+      "title": "Day Storm",
+      "summary": "Muninn first tracked this thread on 2026-11-25: Macy's Thanksgiving Day Parade postponed. The latest development is Golfers Return to East Potomac Course After Storm Despite Trump's Claims.",
       "activity_status": "active",
-      "stage": "timeline",
-      "stage_label": "Timeline",
-      "first_seen_at": "2026-12-05",
-      "last_seen_at": "2026-12-19",
-      "development_count": 15,
-      "latest_title": "Community and Family Remember Jacky Liang After Subway Attack",
-      "topic_label": "NYC Subway Violence",
+      "stage": "developing_event",
+      "stage_label": "Developing event",
+      "first_seen_at": "2026-11-25",
+      "last_seen_at": "2026-11-29",
+      "development_count": 3,
+      "latest_title": "Golfers Return to East Potomac Course After Storm Despite Trump's Claims",
+      "topic_label": "Day Storm",
       "hero_image": {
-        "url": "/Current_news/generated/events/event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb.jpg",
+        "url": "/Current_news/generated/events/event_macy-s-thanksgiving-day-parade-postponed_e20faf9056.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_macy-s-thanksgiving-day-parade-postponed_e20faf9056.jpg",
         "source": "Muninn AI illustration",
         "author": "OpenAI GPT Image 2",
         "license": "AI-generated content",
@@ -597,7 +827,7 @@
         "focal_tall_x": 0.5,
         "focal_tall_y": 0.48
       },
-      "href": "/timeline.html?event=event_chef-injured-in-nyc-subway-attack-12-year-ol_a3833dc0cb"
+      "href": "/timeline.html?event=event_macy-s-thanksgiving-day-parade-postponed_e20faf9056"
     }
   ]
 }
