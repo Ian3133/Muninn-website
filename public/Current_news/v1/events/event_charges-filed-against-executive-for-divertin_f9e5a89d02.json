@@ -15,7 +15,7 @@
     "summary": "Three individuals, including Shuwei 'Sam' Shao, have been charged with conspiring to divert Nvidia chips worth billions to China. Shao is accused of coordinating shipments and using his companies to conceal orders placed on behalf of Megaspeed, a Singaporean firm. The US Justice Department is investigating potential links between Megaspeed and the Chinese military.",
     "status": "active",
     "first_seen_at": "2026-12-08",
-    "last_seen_at": "2026-12-18",
+    "last_seen_at": "2026-12-28",
     "timeline": [
       {
         "development_id": "story_4f6e406281745b15",
@@ -231,47 +231,134 @@
         "first_seen_at": "2026-12-18",
         "last_seen_at": "2026-12-18",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_938942d315750e39",
+        "daily_story_id": "story_938942d315750e39",
+        "date": "2026-12-28",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Singapore Files Criminal Charges Against Megaspeed for Alleged Nvidia Chip Transfers",
+        "summary": "Singapore has brought criminal charges against Megaspeed International, accusing the company of conspiring to illegally transfer 576 servers containing Nvidia's advanced chips to another firm in Singapore. The servers are valued at approximately $161.8 million. This marks the seventh company to face charges in connection with the ongoing Nvidia chip scandal.",
+        "topic_label": "Nvidia Chip Scandal",
+        "development_type": "investigation",
+        "key_facts": [
+          "Megaspeed International charged with illegal transfer of Nvidia chips",
+          "576 servers involved, valued at $161.8 million",
+          "Seventh company charged in the Nvidia chip scandal"
+        ],
+        "source_count": 4,
+        "sources": [
+          "BBC",
+          "CBC",
+          "NBC News",
+          "NPR"
+        ],
+        "source_urls": [
+          "https://www.cbc.ca/news/business/singapore-megaspeed-charged-nvidia-chips-9.7475583?cmp=rss",
+          "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+          "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
+        ],
+        "source_details": [
+          {
+            "title": "Singapore brings criminal charges against Megaspeed for alleged illegal transfer of Nvidia chips",
+            "source": "CBC",
+            "link": "https://www.cbc.ca/news/business/singapore-megaspeed-charged-nvidia-chips-9.7475583?cmp=rss",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+            "source": "BBC",
+            "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+            "source_bias": "center"
+          },
+          {
+            "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+            "source": "NBC News",
+            "link": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+            "source": "NPR",
+            "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_4f6e406281745b15",
+          "shared_tokens": [
+            "charge",
+            "charged",
+            "chip",
+            "chips",
+            "conspiring",
+            "firm",
+            "megaspeed",
+            "nvidia",
+            "scandal"
+          ],
+          "shared_entities": [
+            "chip_scandal",
+            "nvidia_chip"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-28",
+        "last_seen_at": "2026-12-28",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 3,
+      "public_development_count": 4,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Commerce Secretary Lutnick Faces Senate Scrutiny Over Nvidia Chip Sales",
-    "latest_summary": "Commerce Secretary Howard Lutnick faced intense questioning from Senate Republicans regarding his involvement in the Nvidia national security scandal. During the hearing, he sought to deflect blame onto others, which heightened tensions among lawmakers frustrated with the situation.",
+    "latest_title": "Singapore Files Criminal Charges Against Megaspeed for Alleged Nvidia Chip Transfers",
+    "latest_summary": "Singapore has brought criminal charges against Megaspeed International, accusing the company of conspiring to illegally transfer 576 servers containing Nvidia's advanced chips to another firm in Singapore. The servers are valued at approximately $161.8 million. This marks the seventh company to face charges in connection with the ongoing Nvidia chip scandal.",
     "presentation": {
       "has_context": true,
-      "has_full_timeline": false,
-      "stage": "developing_event",
-      "stage_label": "Developing event",
+      "has_full_timeline": true,
+      "stage": "timeline",
+      "stage_label": "Timeline",
       "base_title": "Charges Filed Against Executive for Diverting Nvidia Chips to China",
-      "display_title": "Charges Filed Against Executive for Diverting Nvidia Chips to China",
+      "display_title": "Charges Filed Against Executive for Diverting Nvidia Chips to China Timeline",
       "milestone_development_ids": [
         "story_4f6e406281745b15",
         "story_7238bf0db69caed4",
-        "story_241e3409441996b5"
+        "story_241e3409441996b5",
+        "story_938942d315750e39"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-18",
-      "development_count": 3,
-      "coverage_packet_count": 3,
-      "date_count": 3,
-      "source_count": 9,
-      "independent_source_count": 8,
+      "summary_updated_at": "2026-12-28",
+      "development_count": 4,
+      "coverage_packet_count": 4,
+      "date_count": 4,
+      "source_count": 13,
+      "independent_source_count": 10,
       "first_date": "2026-12-08",
-      "latest_date": "2026-12-18",
-      "latest_update_title": "Commerce Secretary Lutnick Faces Senate Scrutiny Over Nvidia Chip Sales",
-      "coverage_score": 0.708,
-      "recency_score": 0.438,
-      "rank_score": 0.551,
-      "context_summary": "Muninn first tracked this thread on 2026-12-08: Charges Filed Against Executive for Diverting Nvidia Chips to China. The latest development is Commerce Secretary Lutnick Faces Senate Scrutiny Over Nvidia Chip Sales.",
-      "cta_label": ""
+      "latest_date": "2026-12-28",
+      "latest_update_title": "Singapore Files Criminal Charges Against Megaspeed for Alleged Nvidia Chip Transfers",
+      "coverage_score": 0.843,
+      "recency_score": 1.0,
+      "rank_score": 0.934,
+      "context_summary": "Muninn first tracked this thread on 2026-12-08: Charges Filed Against Executive for Diverting Nvidia Chips to China. The latest development is Singapore Files Criminal Charges Against Megaspeed for Alleged Nvidia Chip Transfers.",
+      "cta_label": "Explore 4 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Three individuals, including Shuwei 'Sam' Shao, have been charged with conspiring to divert Nvidia chips worth billions to China. A later development was Chinese Executive Indicted for Alleged Role in Nvidia Technology Diversion. Most recently, commerce Secretary Howard Lutnick faced intense questioning from Senate Republicans regarding his involvement in the Nvidia national security scandal.",
+      "summary": "Three individuals, including Shuwei 'Sam' Shao, have been charged with conspiring to divert Nvidia chips worth billions to China. A later development was Commerce Secretary Lutnick Faces Senate Scrutiny Over Nvidia Chip Sales. Most recently, singapore has brought criminal charges against Megaspeed International, accusing the company of conspiring to illegally transfer 576 servers containing Nvidia's advanced chips to another firm in Singapore.",
       "key_developments": [
         {
           "development_id": "story_4f6e406281745b15",
@@ -287,6 +374,11 @@
           "development_id": "story_241e3409441996b5",
           "date": "2026-12-18",
           "title": "Commerce Secretary Lutnick Faces Senate Scrutiny Over Nvidia Chip Sales"
+        },
+        {
+          "development_id": "story_938942d315750e39",
+          "date": "2026-12-28",
+          "title": "Singapore Files Criminal Charges Against Megaspeed for Alleged Nvidia Chip Transfers"
         }
       ],
       "sources": [
@@ -343,12 +435,36 @@
           "source": "ABC News",
           "link": "https://abcnews.com/Politics/key-takeaways-howard-lutnicks-senate-grilling-nvidia-chip/story?id=139013374",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "Singapore brings criminal charges against Megaspeed for alleged illegal transfer of Nvidia chips",
+          "source": "CBC",
+          "link": "https://www.cbc.ca/news/business/singapore-megaspeed-charged-nvidia-chips-9.7475583?cmp=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "source": "BBC",
+          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "source_bias": "center"
+        },
+        {
+          "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+          "source": "NPR",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-18",
+      "updated_at": "2026-12-28",
       "provenance": "source_grounded_event_memory"
     },
-    "event_stage": "developing_event",
+    "event_stage": "timeline",
     "related_events": [
       {
         "event_id": "event_bessent-criticizes-lutnick-s-department-for_3901438518",
@@ -373,7 +489,7 @@
         "event_id": "event_lutnick-faces-bipartisan-scrutiny-over-nvidi_3b42fd50e2",
         "title": "Lutnick Faces Bipartisan Scrutiny Over Nvidia Chips to China",
         "relationship": "related_topic",
-        "confidence": 0.873,
+        "confidence": 0.884,
         "shared_entities": [
           "china",
           "commerce_secretary",
@@ -399,7 +515,7 @@
         "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
         "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
         "relationship": "related_topic",
-        "confidence": 0.753,
+        "confidence": 0.752,
         "shared_entities": [
           "china",
           "china.",
@@ -411,39 +527,72 @@
       "available": true,
       "title": "About Nvidia Chip Scandal",
       "subject": "Nvidia Chip Scandal",
-      "summary": "The \"Nvidia Chip Scandal\" refers to U.S. criminal and export-control scrutiny over allegations that advanced server systems containing Nvidia GPUs were routed through intermediaries and diverted to China without required U.S. authorization. The matter combines a Southern District of New York prosecution involving people alleged to have worked with Singapore-based Megaspeed with congressional oversight of the Commerce Department’s administration of chip-export controls; the allegations remain unproven unless established in court.",
+      "summary": "The Nvidia chip scandal refers to connected U.S. and Singaporean investigations and criminal cases concerning allegations that high-performance servers containing Nvidia graphics-processing technology were obtained through intermediaries and diverted to China despite U.S. export controls. The matters involve separate legal systems and allegations against individuals and companies; the charges and indictments are accusations, and several investigations remained ongoing as of December 28, 2026.",
       "facts": [
         {
-          "label": "Export-control framework",
-          "value": "The case concerns U.S. export controls administered by the Commerce Department’s Bureau of Industry and Security. Megaspeed International Pte. Ltd. was added to the Entity List in November 2026, subjecting covered exports, reexports, and transfers to a license requirement with a presumption of denial.",
-          "source_ids": []
+          "label": "Origins and jurisdictions",
+          "value": "The Singapore Commercial Affairs Department began by investigating suspected fraud-by-false-representation offenses connected with server purchases, then expanded its work to reconstruct subsequent ownership and transfers; Singapore authorities describe the matters as complex and transnational. U.S. authorities have separately pursued alleged export-control violations in the Southern District of New York.",
+          "source_ids": [
+            "o1",
+            "o2"
+          ]
         },
         {
-          "label": "Congressional oversight",
-          "value": "The Senate Banking Committee’s scrutiny concerns whether Commerce acted adequately to prevent diversion of advanced AI chips and related systems; bipartisan members requested action before Secretary Howard Lutnick’s December 17, 2026 testimony.",
-          "source_ids": []
+          "label": "U.S. legal case",
+          "value": "On December 8, 2026, the U.S. Attorney’s Office for the Southern District of New York announced a superseding indictment alleging that Shuwei “Sam” Shao conspired with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert Nvidia-equipped high-performance servers to China in violation of U.S. export-control laws. The release says Liaw and Chang had previously been charged in March 2026; it identifies",
+          "source_ids": [
+            "o2"
+          ]
+        },
+        {
+          "label": "Singapore charges against Megaspeed",
+          "value": "On December 28, 2026, Singapore charged Megaspeed International Pte Ltd with two counts under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 read with the Penal Code 1871. Police alleged that Megaspeed conspired with Aperia International Pte Ltd to transfer 576 servers containing Nvidia chips, valued at about US$161.84 million, to Superphi Pte Ltd.",
+          "source_ids": [
+            "o1"
+          ]
+        },
+        {
+          "label": "Scale and procedural status in Singapore",
+          "value": "Singapore Police said Megaspeed was the seventh company charged in this investigation, and that five individuals and seven companies had been charged as of December 28, 2026. The police also stated that its investigations were continuing.",
+          "source_ids": [
+            "o1"
+          ]
+        },
+        {
+          "label": "Export-control context",
+          "value": "The U.S. Commerce Department’s Bureau of Industry and Security has imposed and updated controls on advanced-computing semiconductors and related equipment for China, citing concerns about their potential use in artificial intelligence, advanced computing, and military applications. Those controls provide the regulatory backdrop for the U.S. diversion allegations.",
+          "source_ids": [
+            "o3"
+          ]
         }
       ],
-      "scope_note": "The selected Muninn timeline covers the December 2026 criminal-charge developments and Senate scrutiny of export-control administration, not every alleged shipment, company relationship, Nvidia sales decision, or broader U.S.-China technology-policy dispute.",
+      "scope_note": "The selected Muninn timeline follows the December 2026 charging, indictment, congressional-scrutiny, and Singapore-prosecution developments; it does not attempt to cover every earlier investigation, corporate-compliance action, court filing, or allegation connected to advanced-chip exports.",
       "sources": [
         {
-          "title": "Bis",
-          "publisher": "Bis",
-          "url": "https://www.bis.gov/regulations/ear/744",
-          "source_type": "primary",
+          "title": "Gov",
+          "publisher": "Gov",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+          "source_type": "reporting",
           "id": "o1"
         },
         {
-          "title": "Senate",
-          "publisher": "Senate",
-          "url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/",
+          "title": "Justice",
+          "publisher": "Justice",
+          "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
           "source_type": "primary",
           "id": "o2"
+        },
+        {
+          "title": "Bis",
+          "publisher": "Bis",
+          "url": "https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military",
+          "source_type": "primary",
+          "id": "o3"
         }
       ],
-      "publisher_count": 2,
-      "generated_at": "2026-12-18T18:05:19.476260+00:00",
-      "expires_at": "2026-12-25T18:05:19.476260+00:00",
+      "publisher_count": 3,
+      "generated_at": "2026-12-28T23:16:56.388510+00:00",
+      "expires_at": "2027-01-04T23:16:56.388510+00:00",
       "model": "gpt-5.6-terra",
       "provenance": "openai_web_search_source_grounded_event_overview_v1"
     },
@@ -468,17 +617,24 @@
       "focal_tall_y": 0.48
     },
     "search_tokens": [
+      "161",
+      "576",
       "accused",
+      "accusing",
       "action",
+      "advanced",
       "alleged",
       "allegedly",
       "among",
+      "another",
+      "approximately",
       "assisting",
       "authoritie",
       "authorized",
       "behalf",
       "billion",
       "blame",
+      "brought",
       "charge",
       "charged",
       "china",
@@ -487,39 +643,50 @@
       "claim",
       "commerce",
       "companie",
+      "company",
       "conceal",
+      "connection",
       "considering",
       "conspiring",
+      "containing",
       "coordinating",
+      "criminal",
       "deflect",
       "department",
       "diversion",
       "divert",
       "diverting",
       "executive",
+      "face",
       "faced",
       "faces",
       "filed",
+      "files",
       "firm",
       "frustrated",
       "hearing",
       "heightened",
       "howard",
+      "illegally",
       "including",
       "indicted",
       "individual",
       "intense",
+      "international",
       "investigating",
       "involvement",
       "justice",
       "legal",
       "links",
       "lutnick",
+      "marks",
       "megaspeed",
       "military",
+      "million",
       "national",
       "never",
       "nvidia",
+      "ongoing",
       "onto",
       "order",
       "other",
@@ -535,9 +702,12 @@
       "scrutiny",
       "secretary",
       "security",
+      "server",
+      "seventh",
       "shao",
       "shipment",
       "shuwei",
+      "singapore",
       "singaporean",
       "situation",
       "sought",
@@ -545,11 +715,14 @@
       "technology",
       "tension",
       "three",
+      "transfer",
       "using",
+      "valued",
       "which",
       "worth"
     ],
     "entities": [
+      "alleged_nvidia",
       "alleged_role",
       "charge_filed",
       "china",
@@ -557,12 +730,16 @@
       "china._shao",
       "china_executive",
       "chip_sales",
+      "chip_transfer",
       "commerce_secretary",
+      "criminal_charge",
       "diverting_nvidia",
       "executive_indicted",
+      "files_criminal",
       "howard_lutnick",
       "justice_department",
       "lutnick_faces",
+      "megaspeed_international",
       "nvidia",
       "nvidia_chip",
       "nvidia_chips",
@@ -574,10 +751,13 @@
       "senate",
       "shao_shuwei",
       "shuwei_sam",
+      "singapore.",
+      "singapore_files",
       "technology_diversion",
+      "transfer_singapore",
       "us"
     ],
-    "search_text": "accused action alleged alleged_role allegedly among assisting authoritie authorized behalf billion blame charge charge_filed charged china china. china._shao china_executive chip chip_sales chips claim commerce commerce_secretary companie conceal considering conspiring coordinating deflect department diversion divert diverting diverting_nvidia executive executive_indicted faced faces filed firm frustrated hearing heightened howard howard_lutnick including indicted individual intense investigating involvement justice justice_department legal links lutnick lutnick_faces megaspeed military national never nvidia nvidia_chip nvidia_chips nvidia_technology onto order other placed potential questioning regarding republican response role sales sales_commerce sam_shao scandal scrutiny secretary secretary_howard secretary_lutnick security senate shao shao_shuwei shipment shuwei shuwei_sam singaporean situation sought stated technology technology_diversion tension three us using which worth"
+    "search_text": "161 576 accused accusing action advanced alleged alleged_nvidia alleged_role allegedly among another approximately assisting authoritie authorized behalf billion blame brought charge charge_filed charged china china. china._shao china_executive chip chip_sales chip_transfer chips claim commerce commerce_secretary companie company conceal connection considering conspiring containing coordinating criminal criminal_charge deflect department diversion divert diverting diverting_nvidia executive executive_indicted face faced faces filed files files_criminal firm frustrated hearing heightened howard howard_lutnick illegally including indicted individual intense international investigating involvement justice justice_department legal links lutnick lutnick_faces marks megaspeed megaspeed_international military million national never nvidia nvidia_chip nvidia_chips nvidia_technology ongoing onto order other placed potential questioning regarding republican response role sales sales_commerce sam_shao scandal scrutiny secretary secretary_howard secretary_lutnick security senate server seventh shao shao_shuwei shipment shuwei shuwei_sam singapore singapore. singapore_files singaporean situation sought stated technology technology_diversion tension three transfer transfer_singapore us using valued which worth"
   },
   "related_events": [
     {
