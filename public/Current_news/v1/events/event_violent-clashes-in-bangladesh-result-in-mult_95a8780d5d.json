@@ -298,8 +298,8 @@
       "latest_date": "2026-12-28",
       "latest_update_title": "Violence Erupts as Ousted PM Sheikh Hasina Attempts Return to Bangladesh",
       "coverage_score": 0.708,
-      "recency_score": 1.0,
-      "rank_score": 0.877,
+      "recency_score": 0.875,
+      "rank_score": 0.805,
       "context_summary": "Muninn first tracked this thread on 2026-12-20: Violent Clashes in Bangladesh Result in Multiple Deaths Amid Protests for Ousted Leader. The latest development is Violence Erupts as Ousted PM Sheikh Hasina Attempts Return to Bangladesh.",
       "cta_label": ""
     },
@@ -385,6 +385,18 @@
     "event_stage": "developing_event",
     "related_events": [
       {
+        "event_id": "event_mass-protests-erupt-in-bangladesh-over-hasin_250bb6675d",
+        "title": "Mass Protests Erupt in Bangladesh Over Hasina's Planned Return from Exile",
+        "relationship": "related_topic",
+        "confidence": 0.779,
+        "shared_entities": [
+          "bangladesh",
+          "india",
+          "sheikh_hasina",
+          "violence_erupt"
+        ]
+      },
+      {
         "event_id": "event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae",
         "title": "Protests Erupt in India Demanding Resignation of Election Chief",
         "relationship": "related_topic",
@@ -413,16 +425,6 @@
           "multiple",
           "pm"
         ]
-      },
-      {
-        "event_id": "event_sheikh-hasina-plans-potential-return-to-bang_d55b4454d9",
-        "title": "Sheikh Hasina Plans Potential Return to Bangladesh Amid Political Tensions",
-        "relationship": "related_topic",
-        "confidence": 0.691,
-        "shared_entities": [
-          "bangladesh",
-          "sheikh_hasina"
-        ]
       }
     ],
     "hero_image": {
@@ -444,6 +446,78 @@
       "focal_wide_y": 0.48,
       "focal_tall_x": 0.5,
       "focal_tall_y": 0.48
+    },
+    "event_overview": {
+      "available": true,
+      "title": "About Bangladesh Protests",
+      "subject": "Bangladesh Protests",
+      "summary": "“Bangladesh Protests” refers principally to the student-led, nationwide protest movement of mid-2024 that began over public-sector job quotas and broadened into a mass challenge to the government of Prime Minister Sheikh Hasina. The unrest culminated in Hasina’s resignation on August 5, 2024 and a subsequent political transition; later demonstrations and violence have remained tied to accountability for the crackdown, the status of her Awami League party, and her possible return from India.",
+      "facts": [
+        {
+          "label": "Political transition",
+          "value": "Sheikh Hasina resigned on August 5, 2024 amid the mass uprising. Bangladesh’s President appointed Muhammad Yunus chief adviser of an interim government on August 8, 2024.",
+          "source_ids": []
+        },
+        {
+          "label": "Human-rights inquiry and toll",
+          "value": "At the interim government’s invitation, the UN human-rights office investigated alleged violations linked to protests between July 1 and August 15, 2024. Its findings estimated that as many as 1,400 people may have been killed during that period and called for further criminal investigation of alleged serious violations.",
+          "source_ids": [
+            "o1",
+            "o2"
+          ]
+        },
+        {
+          "label": "Awami League status",
+          "value": "The Bangladesh Election Commission currently lists the Bangladesh Awami League, the party led by Hasina before her ouster, as “Suspended,” affecting its electoral status.",
+          "source_ids": [
+            "o3",
+            "o4"
+          ]
+        }
+      ],
+      "scope_note": "The selected Muninn timeline focuses on the late-December 2026 escalation surrounding pro-Hasina protests, restrictions connected to outside participation, and her attempted return; it does not comprehensively cover the full 2024 uprising, every subsequent protest, or all legal and political developments in Bangladesh.",
+      "sources": [
+        {
+          "title": "UN",
+          "publisher": "UN",
+          "url": "https://www.un.org/sg/en/content/sg/statements/2024-08-05/statement-attributable-the-spokesperson-for-the-secretary-general-bangladesh",
+          "source_type": "reporting",
+          "id": "o1"
+        },
+        {
+          "title": "Gov",
+          "publisher": "Gov",
+          "url": "https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/55368",
+          "source_type": "reporting",
+          "id": "o2"
+        },
+        {
+          "title": "UN",
+          "publisher": "UN",
+          "url": "https://bangladesh.un.org/en/278741-un-fact-finding-team-issues-call-submissions",
+          "source_type": "reporting",
+          "id": "o3"
+        },
+        {
+          "title": "UN",
+          "publisher": "UN",
+          "url": "https://bangladesh.un.org/en/289108-bangladesh-un-report-finds-brutal-systematic-repression-protests-calls-justice-serious",
+          "source_type": "reporting",
+          "id": "o4"
+        },
+        {
+          "title": "Gov",
+          "publisher": "Gov",
+          "url": "https://ecs.gov.bd/en/political-parties/details/%E0%A7%A6%E0%A7%A6%E0%A7%AC",
+          "source_type": "reporting",
+          "id": "o5"
+        }
+      ],
+      "publisher_count": 2,
+      "generated_at": "2026-12-28T23:16:56.388510+00:00",
+      "expires_at": "2027-01-04T23:16:56.388510+00:00",
+      "model": "gpt-5.6-terra",
+      "provenance": "openai_web_search_source_grounded_event_overview_v1"
     },
     "search_tokens": [
       "actor",
@@ -543,81 +617,43 @@
       "violence_erupt",
       "violent_clashe"
     ],
-    "search_text": "actor anti-government attempt attempt_return attempted bangladesh bangladesh_result bangladesh_sheikh barred blocking bollywood border cardholder citizen clashe coincided crossing death decision demanding demonstration deployed effort eight erupt exile expulsion faces failed follow force foreign foreign_participation foreigner hasina hasina_attempt highway immigration implement implement_ban imran imran_khan india india. india_implement india_oci injurie introduced khan leader leader_clashe least manage multiple oci ousted ousted_leader oversea oversea_citizen part participating participation personnel pm prime prohibit protest protest_india protester recent response result resulted resulting return rules security sentence sheikh sheikh_hasina situation strike supporter thousand took violence violence_erupt violent violent_clashe vowed",
-    "event_overview": {
-      "available": true,
-      "title": "About Bangladesh Protests",
-      "subject": "Bangladesh Protests",
-      "summary": "“Bangladesh Protests” refers principally to the student-led, nationwide protest movement of mid-2024 that began over public-sector job quotas and broadened into a mass challenge to the government of Prime Minister Sheikh Hasina. The unrest culminated in Hasina’s resignation on August 5, 2024 and a subsequent political transition; later demonstrations and violence have remained tied to accountability for the crackdown, the status of her Awami League party, and her possible return from India.",
-      "facts": [
-        {
-          "label": "Political transition",
-          "value": "Sheikh Hasina resigned on August 5, 2024 amid the mass uprising. Bangladesh’s President appointed Muhammad Yunus chief adviser of an interim government on August 8, 2024.",
-          "source_ids": []
-        },
-        {
-          "label": "Human-rights inquiry and toll",
-          "value": "At the interim government’s invitation, the UN human-rights office investigated alleged violations linked to protests between July 1 and August 15, 2024. Its findings estimated that as many as 1,400 people may have been killed during that period and called for further criminal investigation of alleged serious violations.",
-          "source_ids": [
-            "o1",
-            "o2"
-          ]
-        },
-        {
-          "label": "Awami League status",
-          "value": "The Bangladesh Election Commission currently lists the Bangladesh Awami League, the party led by Hasina before her ouster, as “Suspended,” affecting its electoral status.",
-          "source_ids": [
-            "o3",
-            "o4"
-          ]
-        }
-      ],
-      "scope_note": "The selected Muninn timeline focuses on the late-December 2026 escalation surrounding pro-Hasina protests, restrictions connected to outside participation, and her attempted return; it does not comprehensively cover the full 2024 uprising, every subsequent protest, or all legal and political developments in Bangladesh.",
-      "sources": [
-        {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://www.un.org/sg/en/content/sg/statements/2024-08-05/statement-attributable-the-spokesperson-for-the-secretary-general-bangladesh",
-          "source_type": "reporting",
-          "id": "o1"
-        },
-        {
-          "title": "Gov",
-          "publisher": "Gov",
-          "url": "https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/55368",
-          "source_type": "reporting",
-          "id": "o2"
-        },
-        {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://bangladesh.un.org/en/278741-un-fact-finding-team-issues-call-submissions",
-          "source_type": "reporting",
-          "id": "o3"
-        },
-        {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://bangladesh.un.org/en/289108-bangladesh-un-report-finds-brutal-systematic-repression-protests-calls-justice-serious",
-          "source_type": "reporting",
-          "id": "o4"
-        },
-        {
-          "title": "Gov",
-          "publisher": "Gov",
-          "url": "https://ecs.gov.bd/en/political-parties/details/%E0%A7%A6%E0%A7%A6%E0%A7%AC",
-          "source_type": "reporting",
-          "id": "o5"
-        }
-      ],
-      "publisher_count": 2,
-      "generated_at": "2026-12-28T23:16:56.388510+00:00",
-      "expires_at": "2027-01-04T23:16:56.388510+00:00",
-      "model": "gpt-5.6-terra",
-      "provenance": "openai_web_search_source_grounded_event_overview_v1"
-    }
+    "search_text": "actor anti-government attempt attempt_return attempted bangladesh bangladesh_result bangladesh_sheikh barred blocking bollywood border cardholder citizen clashe coincided crossing death decision demanding demonstration deployed effort eight erupt exile expulsion faces failed follow force foreign foreign_participation foreigner hasina hasina_attempt highway immigration implement implement_ban imran imran_khan india india. india_implement india_oci injurie introduced khan leader leader_clashe least manage multiple oci ousted ousted_leader oversea oversea_citizen part participating participation personnel pm prime prohibit protest protest_india protester recent response result resulted resulting return rules security sentence sheikh sheikh_hasina situation strike supporter thousand took violence violence_erupt violent violent_clashe vowed"
   },
   "related_events": [
+    {
+      "event_id": "event_mass-protests-erupt-in-bangladesh-over-hasin_250bb6675d",
+      "title": "Mass Protests Erupt in Bangladesh Over Hasina's Planned Return from Exile",
+      "summary": "Muninn first tracked this thread on 2026-12-26: Mass Protests Erupt in Bangladesh Over Hasina's Planned Return from Exile. The latest development is Protests Erupt in Santiago Over Mapocho River Pollution.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-12-26",
+      "last_seen_at": "2026-12-29",
+      "development_count": 7,
+      "latest_title": "Protests Erupt in Santiago Over Mapocho River Pollution",
+      "topic_label": "Israeli Protests",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_mass-protests-erupt-in-bangladesh-over-hasin_250bb6675d.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_mass-protests-erupt-in-bangladesh-over-hasin_250bb6675d.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_mass-protests-erupt-in-bangladesh-over-hasin_250bb6675d"
+    },
     {
       "event_id": "event_protests-erupt-in-india-demanding-resignatio_ce12dfc1ae",
       "title": "Protests Erupt in India Demanding Resignation of Election Chief",
@@ -689,14 +725,14 @@
     {
       "event_id": "event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199",
       "title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses",
-      "summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Gaza Health Ministry Reports 75,000 Palestinian Deaths in Ongoing Conflict.",
+      "summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Israeli Gunfire Claims Life of 10-Year-Old Girl in Gaza.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-08-01",
-      "last_seen_at": "2026-12-28",
-      "development_count": 33,
-      "latest_title": "Gaza Health Ministry Reports 75,000 Palestinian Deaths in Ongoing Conflict",
+      "last_seen_at": "2026-12-29",
+      "development_count": 35,
+      "latest_title": "Israeli Gunfire Claims Life of 10-Year-Old Girl in Gaza",
       "topic_label": "Gaza Conflict",
       "hero_image": {
         "url": "/Current_news/generated/events/event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199.jpg",

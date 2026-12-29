@@ -15,7 +15,7 @@
     "summary": "Thousands of protesters took to the streets in Bangladesh as former Prime Minister Hasina announced her intention to return from exile. Despite facing a death warrant, Hasina remains undeterred, while the current government has dismissed her plans as mere political theatre.",
     "status": "active",
     "first_seen_at": "2026-12-26",
-    "last_seen_at": "2026-12-27",
+    "last_seen_at": "2026-12-29",
     "timeline": [
       {
         "development_id": "story_7406d025067c64b8",
@@ -374,6 +374,156 @@
         "first_seen_at": "2026-12-27",
         "last_seen_at": "2026-12-27",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_4239c2039829b8c1",
+        "daily_story_id": "story_4239c2039829b8c1",
+        "date": "2026-12-29",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Bangladesh Raises Concerns Over India's Role in Hasina's Return Attempt",
+        "summary": "Bangladesh has expressed concerns that India may have facilitated a recent appearance by ousted Prime Minister Sheikh Hasina, warning that this could strain already tense bilateral relations. Meanwhile, protests have erupted across Bangladesh as Hasina announces her intention to return, despite facing a death sentence.",
+        "topic_label": "Bangladesh Politics",
+        "development_type": "policy",
+        "key_facts": [
+          "Sheikh Hasina, the ousted Prime Minister of Bangladesh, made a border appearance.",
+          "Bangladesh's government has warned of the implications of India's involvement.",
+          "Protests have occurred in Bangladesh in response to Hasina's return announcement."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "RTE News"
+        ],
+        "source_urls": [
+          "https://www.rte.ie/news/world/2026/1229/1604197-sheikh-hasina",
+          "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
+        ],
+        "source_details": [
+          {
+            "title": "Bangladesh concerned India helped stage Hasina return bid",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/world/2026/1229/1604197-sheikh-hasina",
+            "source_bias": "center"
+          },
+          {
+            "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "protest"
+          ],
+          "shared_incident_anchors": [
+            "bangladesh",
+            "hasina",
+            "return"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "bangladesh",
+            "death",
+            "despite",
+            "facing",
+            "hasina",
+            "intention",
+            "prime",
+            "protest",
+            "return"
+          ],
+          "shared_entities": [
+            "bangladesh",
+            "hasina",
+            "return"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_7406d025067c64b8",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-29",
+        "last_seen_at": "2026-12-29",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_aa1e03315d152fe0",
+        "daily_story_id": "story_aa1e03315d152fe0",
+        "date": "2026-12-29",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Protests Erupt in Santiago Over Mapocho River Pollution",
+        "summary": "Thousands of protesters gathered in Santiago, Chile, to demonstrate against Anglo American, accusing the company of polluting the Mapocho River through its copper mining operations. The demonstrators are calling for the closure of the mines and a cleanup of the river. Clashes with police were reported during the protests.",
+        "topic_label": "Environmental Protests",
+        "development_type": "development",
+        "key_facts": [
+          "Thousands protested in Santiago against Anglo American.",
+          "Protesters blame the company for polluting the Mapocho River.",
+          "Demands include closure of mines and river cleanup."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Africanews",
+          "Euronews"
+        ],
+        "source_urls": [
+          "https://www.euronews.com/video/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution",
+          "http://www.africanews.com/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution"
+        ],
+        "source_details": [
+          {
+            "title": "Chilean protesters clash with police over river pollution",
+            "source": "Euronews",
+            "link": "https://www.euronews.com/video/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Chilean protesters clash with police over river pollution",
+            "source": "Africanews",
+            "link": "http://www.africanews.com/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution",
+            "source_bias": "center"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "protest"
+          ],
+          "shared_incident_anchors": [
+            "protest_erupt"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "erupt",
+            "protest",
+            "protested",
+            "protester",
+            "thousand"
+          ],
+          "shared_entities": [
+            "protest_erupt"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_7406d025067c64b8",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-29",
+        "last_seen_at": "2026-12-29",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -395,46 +545,45 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 5,
+      "public_development_count": 7,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Violent Protests Erupt in Israel Against New Government Amid Warnings of Incitement",
-    "latest_summary": "Thousands of demonstrators rallied in Tel Aviv against Prime Minister Gadi Eisenkot's government, leading to clashes with police. The protests, called by former Prime Minister Benjamin Netanyahu, included strong anti-Arab sentiments. Eisenkot has warned against incitement and vowed to respond firmly to the violence.",
+    "latest_title": "Protests Erupt in Santiago Over Mapocho River Pollution",
+    "latest_summary": "Thousands of protesters gathered in Santiago, Chile, to demonstrate against Anglo American, accusing the company of polluting the Mapocho River through its copper mining operations. The demonstrators are calling for the closure of the mines and a cleanup of the river. Clashes with police were reported during the protests.",
     "presentation": {
       "has_context": true,
-      "has_full_timeline": false,
-      "stage": "developing_event",
-      "stage_label": "Developing event",
+      "has_full_timeline": true,
+      "stage": "timeline",
+      "stage_label": "Timeline",
       "base_title": "Mass Protests Erupt in Bangladesh Over Hasina's Planned Return from Exile",
-      "display_title": "Mass Protests Erupt in Bangladesh Over Hasina's Planned Return from Exile",
+      "display_title": "Mass Protests Erupt in Bangladesh Over Hasina's Planned Return from Exile Timeline",
       "milestone_development_ids": [
         "story_7406d025067c64b8",
-        "story_2cb0dd595b5b9744",
         "story_3663428bf35985ce",
-        "story_9e5bbe6e51df3eec",
-        "story_aa866ecef11232fe"
+        "story_aa866ecef11232fe",
+        "story_aa1e03315d152fe0"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-27",
-      "development_count": 5,
-      "coverage_packet_count": 5,
-      "date_count": 2,
-      "source_count": 11,
+      "summary_updated_at": "2026-12-29",
+      "development_count": 7,
+      "coverage_packet_count": 7,
+      "date_count": 3,
+      "source_count": 15,
       "independent_source_count": 9,
       "first_date": "2026-12-26",
-      "latest_date": "2026-12-27",
-      "latest_update_title": "Violent Protests Erupt in Israel Against New Government Amid Warnings of Incitement",
-      "coverage_score": 0.809,
-      "recency_score": 0.875,
-      "rank_score": 0.847,
-      "context_summary": "Muninn first tracked this thread on 2026-12-26: Mass Protests Erupt in Bangladesh Over Hasina's Planned Return from Exile. The latest development is Violent Protests Erupt in Israel Against New Government Amid Warnings of Incitement.",
-      "cta_label": ""
+      "latest_date": "2026-12-29",
+      "latest_update_title": "Protests Erupt in Santiago Over Mapocho River Pollution",
+      "coverage_score": 0.92,
+      "recency_score": 1.0,
+      "rank_score": 0.966,
+      "context_summary": "Muninn first tracked this thread on 2026-12-26: Mass Protests Erupt in Bangladesh Over Hasina's Planned Return from Exile. The latest development is Protests Erupt in Santiago Over Mapocho River Pollution.",
+      "cta_label": "Explore 7 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Thousands of protesters took to the streets in Bangladesh as former Prime Minister Hasina announced her intention to return from exile. A later development was Violence Erupts in Israel's Anti-Government Protests, 100 Arrested and 31 Police Injured. Most recently, thousands of demonstrators rallied in Tel Aviv against Prime Minister Gadi Eisenkot's government, leading to clashes with police.",
+      "summary": "Thousands of protesters took to the streets in Bangladesh as former Prime Minister Hasina announced her intention to return from exile. A later development was Israeli Prime Minister Oversees Killing of Hezbollah Commander Amid Domestic Turmoil. Most recently, thousands of protesters gathered in Santiago, Chile, to demonstrate against Anglo American, accusing the company of polluting the Mapocho River through its copper mining operations.",
       "key_developments": [
         {
           "development_id": "story_7406d025067c64b8",
@@ -442,24 +591,19 @@
           "title": "Mass Protests Erupt in Bangladesh Over Hasina's Planned Return from Exile"
         },
         {
-          "development_id": "story_2cb0dd595b5b9744",
-          "date": "2026-12-27",
-          "title": "Protests in Tel Aviv Escalate as Police Deploy Stun Grenades and Water Cannons"
-        },
-        {
           "development_id": "story_3663428bf35985ce",
           "date": "2026-12-27",
           "title": "Violence Erupts in Israel's Anti-Government Protests, 100 Arrested and 31 Police Injured"
         },
         {
-          "development_id": "story_9e5bbe6e51df3eec",
-          "date": "2026-12-27",
-          "title": "Israeli Prime Minister Oversees Killing of Hezbollah Commander Amid Domestic Turmoil"
-        },
-        {
           "development_id": "story_aa866ecef11232fe",
           "date": "2026-12-27",
           "title": "Violent Protests Erupt in Israel Against New Government Amid Warnings of Incitement"
+        },
+        {
+          "development_id": "story_aa1e03315d152fe0",
+          "date": "2026-12-29",
+          "title": "Protests Erupt in Santiago Over Mapocho River Pollution"
         }
       ],
       "sources": [
@@ -528,30 +672,37 @@
           "source": "RTE News",
           "link": "https://www.rte.ie/news/middle-east/2026/1226/1604083-israel-protests-world",
           "source_bias": "center"
+        },
+        {
+          "title": "Bangladesh concerned India helped stage Hasina return bid",
+          "source": "RTE News",
+          "link": "https://www.rte.ie/news/world/2026/1229/1604197-sheikh-hasina",
+          "source_bias": "center"
+        },
+        {
+          "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Chilean protesters clash with police over river pollution",
+          "source": "Euronews",
+          "link": "https://www.euronews.com/video/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Chilean protesters clash with police over river pollution",
+          "source": "Africanews",
+          "link": "http://www.africanews.com/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution",
+          "source_bias": "center"
         }
       ],
-      "updated_at": "2026-12-27",
+      "updated_at": "2026-12-29",
       "provenance": "source_grounded_event_memory"
     },
-    "event_stage": "developing_event",
+    "event_stage": "timeline",
     "related_events": [
-      {
-        "event_id": "event_protests-erupt-in-beirut-following-court-ref_e030fcf436",
-        "title": "Protests Erupt in Beirut Following Court Referral of Hezbollah Explosives Case",
-        "relationship": "related_topic",
-        "confidence": 0.95,
-        "shared_entities": [
-          "anti-government",
-          "anti-government_protest",
-          "israel",
-          "lebanon",
-          "mass_protest",
-          "protest_erupt",
-          "tel",
-          "tel_aviv",
-          "violent_protest"
-        ]
-      },
       {
         "event_id": "event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593",
         "title": "Gadi Eisenkot Emerges as Frontrunner to Form Israeli Government",
@@ -570,10 +721,27 @@
         ]
       },
       {
+        "event_id": "event_protests-erupt-in-beirut-following-court-ref_e030fcf436",
+        "title": "Protests Erupt in Beirut Following Court Referral of Hezbollah Explosives Case",
+        "relationship": "related_topic",
+        "confidence": 0.95,
+        "shared_entities": [
+          "anti-government",
+          "anti-government_protest",
+          "israel",
+          "lebanon",
+          "mass_protest",
+          "protest_erupt",
+          "tel",
+          "tel_aviv",
+          "violent_protest"
+        ]
+      },
+      {
         "event_id": "event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199",
         "title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses",
         "relationship": "related_topic",
-        "confidence": 0.861,
+        "confidence": 0.853,
         "shared_entities": [
           "benjamin_netanyahu",
           "gadi_eisenkot",
@@ -584,13 +752,14 @@
         ]
       },
       {
-        "event_id": "event_trump-invites-new-israeli-pm-eisenkot-to-whi_4d39dbe780",
-        "title": "Trump Invites New Israeli PM Eisenkot to White House Amid Netanyahu's Departure",
+        "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+        "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
         "relationship": "related_topic",
-        "confidence": 0.773,
+        "confidence": 0.849,
         "shared_entities": [
+          "america",
           "benjamin_netanyahu",
-          "gadi_eisenkot",
+          "india",
           "israel",
           "israel_prime"
         ]
@@ -728,27 +897,44 @@
     },
     "search_tokens": [
       "100",
+      "accusing",
+      "across",
       "action",
       "addressed",
+      "already",
+      "america",
+      "anglo",
+      "announce",
       "announced",
       "anti-arab",
       "anti-government",
+      "appearance",
       "approximately",
       "arrested",
+      "attempt",
       "authorized",
       "aviv",
       "bangladesh",
       "benjamin",
+      "bilateral",
       "called",
+      "calling",
       "cannon",
+      "chile",
       "claiming",
       "clashe",
+      "cleanup",
+      "closure",
       "commander",
+      "company",
+      "concern",
       "continue",
+      "copper",
       "crowd",
       "current",
       "death",
       "democracy",
+      "demonstrate",
       "demonstrator",
       "deploy",
       "despite",
@@ -758,19 +944,24 @@
       "eisenkot",
       "emphasized",
       "erupt",
+      "erupted",
       "escalate",
       "escalating",
       "exile",
+      "expressed",
+      "facilitated",
       "facing",
       "firmly",
       "fueled",
       "gadi",
+      "gathered",
       "grenade",
       "hasina",
       "hezbollah",
       "home",
       "incitement",
       "included",
+      "india",
       "individual",
       "injured",
       "injurie",
@@ -783,38 +974,57 @@
       "lebanon",
       "left",
       "legitimate",
+      "mapocho",
       "mass",
+      "meanwhile",
       "mere",
       "military",
+      "mines",
+      "mining",
       "need",
       "netanyahu",
       "officer",
       "ongoing",
+      "operation",
       "ousted",
       "oversee",
       "planned",
       "plans",
       "political",
+      "polluting",
+      "pollution",
       "prime",
       "protest",
       "protester",
+      "raise",
       "rallie",
       "rallied",
+      "recent",
       "region",
+      "relation",
       "remain",
+      "reported",
       "respond",
       "return",
+      "river",
+      "role",
+      "santiago",
       "senior",
+      "sentence",
       "sentiment",
+      "sheikh",
       "situation",
+      "strain",
       "street",
       "strong",
       "stun",
       "sustained",
+      "tense",
       "tension",
       "theatre",
       "thousand",
       "threaten",
+      "through",
       "took",
       "turmoil",
       "uncertainty",
@@ -833,11 +1043,15 @@
       "while"
     ],
     "entities": [
+      "america",
+      "anglo_america",
       "anti-arab",
       "anti-government",
       "anti-government_protest",
+      "attempt_bangladesh",
       "aviv_escalate",
       "bangladesh",
+      "bangladesh_raise",
       "benjamin_netanyahu",
       "cannon_protest",
       "deploy_stun",
@@ -845,18 +1059,30 @@
       "exile",
       "exile_thousand",
       "gadi_eisenkot",
+      "hasina",
       "hasina_planned",
+      "hasina_return",
       "hezbollah_commander",
       "incitement_thousand",
+      "india",
+      "india_role",
       "israel",
       "israel_anti-government",
       "israel_prime",
       "lebanon",
+      "mapocho_river",
       "mass_protest",
       "oversee_killing",
       "planned_return",
+      "pollution_thousand",
       "protest_arrested",
       "protest_erupt",
+      "raise_concern",
+      "return_attempt",
+      "river_pollution",
+      "santiago",
+      "santiago_chile",
+      "sheikh_hasina",
       "stun_grenade",
       "tel",
       "tel_aviv",
@@ -865,43 +1091,9 @@
       "violent_protest",
       "water_cannon"
     ],
-    "search_text": "100 action addressed announced anti-arab anti-government anti-government_protest approximately arrested authorized aviv aviv_escalate bangladesh benjamin benjamin_netanyahu called cannon cannon_protest claiming clashe commander continue crowd current death democracy demonstrator deploy deploy_stun despite dismissed distinguish domestic domestic_turmoil eisenkot emphasized erupt escalate escalating exile exile_thousand facing firmly fueled gadi gadi_eisenkot grenade hasina hasina_planned hezbollah hezbollah_commander home incitement incitement_thousand included individual injured injurie intensified intention israel israel_anti-government israel_prime killing leadership leading lebanon left legitimate mass mass_protest mere military need netanyahu officer ongoing ousted oversee oversee_killing planned planned_return plans political prime protest protest_arrested protest_erupt protester rallie rallied region remain respond return senior sentiment situation street strong stun stun_grenade sustained tel tel_aviv tension theatre thousand threaten took turmoil turmoil_israel uncertainty undeterred unrest until used violence violence_erupt violent violent_protest vowed vowing warned warning warrant water water_cannon while"
+    "search_text": "100 accusing across action addressed already america anglo anglo_america announce announced anti-arab anti-government anti-government_protest appearance approximately arrested attempt attempt_bangladesh authorized aviv aviv_escalate bangladesh bangladesh_raise benjamin benjamin_netanyahu bilateral called calling cannon cannon_protest chile claiming clashe cleanup closure commander company concern continue copper crowd current death democracy demonstrate demonstrator deploy deploy_stun despite dismissed distinguish domestic domestic_turmoil eisenkot emphasized erupt erupted escalate escalating exile exile_thousand expressed facilitated facing firmly fueled gadi gadi_eisenkot gathered grenade hasina hasina_planned hasina_return hezbollah hezbollah_commander home incitement incitement_thousand included india india_role individual injured injurie intensified intention israel israel_anti-government israel_prime killing leadership leading lebanon left legitimate mapocho mapocho_river mass mass_protest meanwhile mere military mines mining need netanyahu officer ongoing operation ousted oversee oversee_killing planned planned_return plans political polluting pollution pollution_thousand prime protest protest_arrested protest_erupt protester raise raise_concern rallie rallied recent region relation remain reported respond return return_attempt river river_pollution role santiago santiago_chile senior sentence sentiment sheikh sheikh_hasina situation strain street strong stun stun_grenade sustained tel tel_aviv tense tension theatre thousand threaten through took turmoil turmoil_israel uncertainty undeterred unrest until used violence violence_erupt violent violent_protest vowed vowing warned warning warrant water water_cannon while"
   },
   "related_events": [
-    {
-      "event_id": "event_protests-erupt-in-beirut-following-court-ref_e030fcf436",
-      "title": "Protests Erupt in Beirut Following Court Referral of Hezbollah Explosives Case",
-      "summary": "Muninn first tracked this thread on 2026-12-02: Protests Erupt in Beirut Following Court Referral of Hezbollah Explosives Case. The latest development is Hezbollah Supporters Intensify Protests in Beirut, Blocking Roads and Airport Access.",
-      "activity_status": "active",
-      "stage": "timeline",
-      "stage_label": "Timeline",
-      "first_seen_at": "2026-12-02",
-      "last_seen_at": "2026-12-23",
-      "development_count": 13,
-      "latest_title": "Hezbollah Supporters Intensify Protests in Beirut, Blocking Roads and Airport Access",
-      "topic_label": "Hezbollah Protests",
-      "hero_image": {
-        "url": "/Current_news/generated/events/event_protests-erupt-in-beirut-following-court-ref_e030fcf436.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_protests-erupt-in-beirut-following-court-ref_e030fcf436.jpg",
-        "source": "Muninn AI illustration",
-        "author": "OpenAI GPT Image 2",
-        "license": "AI-generated content",
-        "image_role": "illustrative",
-        "image_role_label": "AI illustration",
-        "is_ai_generated": true,
-        "generation_model": "gpt-image-2",
-        "generation_quality": "low",
-        "safe_to_crop": true,
-        "allows_crop": true,
-        "focal_x": 0.5,
-        "focal_y": 0.48,
-        "focal_wide_x": 0.5,
-        "focal_wide_y": 0.48,
-        "focal_tall_x": 0.5,
-        "focal_tall_y": 0.48
-      },
-      "href": "/timeline.html?event=event_protests-erupt-in-beirut-following-court-ref_e030fcf436"
-    },
     {
       "event_id": "event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593",
       "title": "Gadi Eisenkot Emerges as Frontrunner to Form Israeli Government",
@@ -937,16 +1129,50 @@
       "href": "/timeline.html?event=event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593"
     },
     {
+      "event_id": "event_protests-erupt-in-beirut-following-court-ref_e030fcf436",
+      "title": "Protests Erupt in Beirut Following Court Referral of Hezbollah Explosives Case",
+      "summary": "Muninn first tracked this thread on 2026-12-02: Protests Erupt in Beirut Following Court Referral of Hezbollah Explosives Case. The latest development is Hezbollah Supporters Intensify Protests in Beirut, Blocking Roads and Airport Access.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-12-02",
+      "last_seen_at": "2026-12-23",
+      "development_count": 13,
+      "latest_title": "Hezbollah Supporters Intensify Protests in Beirut, Blocking Roads and Airport Access",
+      "topic_label": "Hezbollah Protests",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_protests-erupt-in-beirut-following-court-ref_e030fcf436.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_protests-erupt-in-beirut-following-court-ref_e030fcf436.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_protests-erupt-in-beirut-following-court-ref_e030fcf436"
+    },
+    {
       "event_id": "event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199",
       "title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses",
-      "summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Gaza Health Ministry Reports 75,000 Palestinian Deaths in Ongoing Conflict.",
+      "summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Israeli Gunfire Claims Life of 10-Year-Old Girl in Gaza.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-08-01",
-      "last_seen_at": "2026-12-28",
-      "development_count": 33,
-      "latest_title": "Gaza Health Ministry Reports 75,000 Palestinian Deaths in Ongoing Conflict",
+      "last_seen_at": "2026-12-29",
+      "development_count": 35,
+      "latest_title": "Israeli Gunfire Claims Life of 10-Year-Old Girl in Gaza",
       "topic_label": "Gaza Conflict",
       "hero_image": {
         "url": "/Current_news/generated/events/event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199.jpg",
@@ -969,6 +1195,40 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199"
+    },
+    {
+      "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+      "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Attack During Christmas Ceasefire Kills Two Amid Accusations.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-07-22",
+      "last_seen_at": "2026-12-25",
+      "development_count": 173,
+      "latest_title": "Russian Attack During Christmas Ceasefire Kills Two Amid Accusations",
+      "topic_label": "Iran War",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
     }
   ]
 }
