@@ -15,7 +15,7 @@
     "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. The Gaza Health Ministry condemned the attacks, which occurred amid ongoing uncertainty regarding a disarmament deal with Hamas. Reports indicate that the strikes targeted warehouses near a hospital, which were believed to be storing medical supplies.",
     "status": "active",
     "first_seen_at": "2026-08-01",
-    "last_seen_at": "2026-12-29",
+    "last_seen_at": "2026-12-30",
     "timeline": [
       {
         "development_id": "story_8bc317b8bc17260f",
@@ -3127,15 +3127,104 @@
         "first_seen_at": "2026-12-29",
         "last_seen_at": "2026-12-29",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_12996b5ad1a9a590",
+        "daily_story_id": "story_12996b5ad1a9a590",
+        "date": "2026-12-30",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Israeli Military Targets Alleged Hezbollah Weapons Shipment in Northern Lebanon",
+        "summary": "The Israeli military conducted a strike in northern Lebanon, claiming to target a weapons shipment intended for Hezbollah. This marks the first such attack in the region since June. However, the Lebanese army reported that no weapons were found at the site of the strike, raising questions about the military's claims. The incident has been described by Lebanon's president as a 'dangerous escalation.'",
+        "topic_label": "Hezbollah Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "Israeli military struck a location in northern Lebanon.",
+          "The target was allegedly a weapons shipment for Hezbollah.",
+          "The Lebanese army found no weapons at the strike site.",
+          "This is the first Israeli attack in northern Lebanon since June.",
+          "Lebanon's president called the strike a 'dangerous escalation.'"
+        ],
+        "source_count": 3,
+        "sources": [
+          "Al Jazeera English",
+          "Channel NewsAsia",
+          "DW - English"
+        ],
+        "source_urls": [
+          "https://www.channelnewsasia.com/world/israeli-military-says-it-struck-weapons-shipment-in-lebanon-intended-hezbollah-6743496",
+          "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+          "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf"
+        ],
+        "source_details": [
+          {
+            "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+            "source": "Channel NewsAsia",
+            "link": "https://www.channelnewsasia.com/world/israeli-military-says-it-struck-weapons-shipment-in-lebanon-intended-hezbollah-6743496",
+            "source_bias": "center"
+          },
+          {
+            "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
+            "source": "DW - English",
+            "link": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "attack",
+            "strike"
+          ],
+          "shared_incident_anchors": [
+            "hezbollah",
+            "israel"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "attack",
+            "conducted",
+            "conflict",
+            "escalation",
+            "hezbollah",
+            "israel",
+            "lebanon",
+            "marks",
+            "since",
+            "strike"
+          ],
+          "shared_entities": [
+            "hezbollah",
+            "israel"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_37f408650a21859d",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-30",
+        "last_seen_at": "2026-12-30",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 35,
+      "public_development_count": 36,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Israeli Gunfire Claims Life of 10-Year-Old Girl in Gaza",
-    "latest_summary": "A 10-year-old Palestinian girl named Rawan al-Marnakh was killed by Israeli gunfire in northern Gaza. The incident highlights ongoing violence in the region.",
+    "latest_title": "Israeli Military Targets Alleged Hezbollah Weapons Shipment in Northern Lebanon",
+    "latest_summary": "The Israeli military conducted a strike in northern Lebanon, claiming to target a weapons shipment intended for Hezbollah. This marks the first such attack in the region since June. However, the Lebanese army reported that no weapons were found at the site of the strike, raising questions about the military's claims. The incident has been described by Lebanon's president as a 'dangerous escalation.'",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -3145,30 +3234,30 @@
       "display_title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses Timeline",
       "milestone_development_ids": [
         "story_8bc317b8bc17260f",
-        "story_c3ecc22c3869a5d7",
+        "story_00e0c24440db28ce",
         "story_7298e39a39d7cb2f",
-        "story_7c4379c069daa9df"
+        "story_12996b5ad1a9a590"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-29",
-      "development_count": 35,
-      "coverage_packet_count": 44,
-      "date_count": 32,
-      "source_count": 114,
+      "summary_updated_at": "2026-12-30",
+      "development_count": 36,
+      "coverage_packet_count": 45,
+      "date_count": 33,
+      "source_count": 117,
       "independent_source_count": 28,
       "first_date": "2026-08-01",
-      "latest_date": "2026-12-29",
-      "latest_update_title": "Israeli Gunfire Claims Life of 10-Year-Old Girl in Gaza",
+      "latest_date": "2026-12-30",
+      "latest_update_title": "Israeli Military Targets Alleged Hezbollah Weapons Shipment in Northern Lebanon",
       "coverage_score": 1.0,
       "recency_score": 1.0,
       "rank_score": 1.0,
-      "context_summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Israeli Gunfire Claims Life of 10-Year-Old Girl in Gaza.",
-      "cta_label": "Explore 35 developments"
+      "context_summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Israeli Military Targets Alleged Hezbollah Weapons Shipment in Northern Lebanon.",
+      "cta_label": "Explore 36 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. A later development was Israeli Airstrike on Gaza Hospital Claims Six Lives, Including a Doctor and a Child. Most recently, a 10-year-old Palestinian girl named Rawan al-Marnakh was killed by Israeli gunfire in northern Gaza.",
+      "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. A later development was Israeli Airstrike Kills Senior Hamas Commander Linked to October 7 Attack. Most recently, the Israeli military conducted a strike in northern Lebanon, claiming to target a weapons shipment intended for Hezbollah.",
       "key_developments": [
         {
           "development_id": "story_8bc317b8bc17260f",
@@ -3176,9 +3265,9 @@
           "title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses"
         },
         {
-          "development_id": "story_c3ecc22c3869a5d7",
-          "date": "2026-09-21",
-          "title": "Israeli Attacks in Gaza Result in Four Deaths, Including a Child"
+          "development_id": "story_00e0c24440db28ce",
+          "date": "2026-09-24",
+          "title": "Gaza Conditions Deteriorate Ahead of Netanyahu's UN Address"
         },
         {
           "development_id": "story_7298e39a39d7cb2f",
@@ -3186,9 +3275,9 @@
           "title": "Israeli Airstrikes Kill Seven in Gaza, Including Hamas Official"
         },
         {
-          "development_id": "story_7c4379c069daa9df",
-          "date": "2026-12-29",
-          "title": "Israeli Gunfire Claims Life of 10-Year-Old Girl in Gaza"
+          "development_id": "story_12996b5ad1a9a590",
+          "date": "2026-12-30",
+          "title": "Israeli Military Targets Alleged Hezbollah Weapons Shipment in Northern Lebanon"
         }
       ],
       "sources": [
@@ -3875,13 +3964,47 @@
           "source": "AP - Top News via Google News",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFdISjdMVXBLdUROLXctMW9XMHVPLXViWS1UZVpvV2tpcFBPT0RoRm5haUFFdnBNZ01xckd6U2t5TTV5ODczTmpBekU4VldsVVhreVJ6ZnF2cGJkWlZ4MXRrcC1JRUQ0QXFGX1l5V3M2bjVwWmM1ZDF2QVI4RUNHOWNXY0JrWTR3Sk9FV1dXaWtNa2NnM3pWVktjRjcxc1o2VXZaQw?oc=5",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+          "source": "Channel NewsAsia",
+          "link": "https://www.channelnewsasia.com/world/israeli-military-says-it-struck-weapons-shipment-in-lebanon-intended-hezbollah-6743496",
+          "source_bias": "center"
+        },
+        {
+          "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
+          "source": "DW - English",
+          "link": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2026-12-29",
+      "updated_at": "2026-12-30",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
     "related_events": [
+      {
+        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+        "relationship": "related_topic",
+        "confidence": 0.95,
+        "shared_entities": [
+          "general_assembly",
+          "israel",
+          "israel_prime",
+          "middle",
+          "pm",
+          "un",
+          "united",
+          "united_nation"
+        ]
+      },
       {
         "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
         "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
@@ -3912,7 +4035,7 @@
         "event_id": "event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593",
         "title": "Gadi Eisenkot Emerges as Frontrunner to Form Israeli Government",
         "relationship": "related_topic",
-        "confidence": 0.92,
+        "confidence": 0.921,
         "shared_entities": [
           "benjamin_netanyahu",
           "gadi_eisenkot",
@@ -3922,21 +4045,6 @@
           "israel_prime",
           "palestinian",
           "protest_erupt"
-        ]
-      },
-      {
-        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
-        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-        "relationship": "related_topic",
-        "confidence": 0.919,
-        "shared_entities": [
-          "general_assembly",
-          "israel",
-          "israel_prime",
-          "middle",
-          "un",
-          "united",
-          "united_nation"
         ]
       },
       {
@@ -4103,6 +4211,7 @@
       "al-marnakh",
       "al-tahta",
       "allegation",
+      "alleged",
       "already",
       "also",
       "alumni",
@@ -4111,6 +4220,7 @@
       "another",
       "area",
       "areas",
+      "army",
       "around",
       "artillery",
       "assembly",
@@ -4146,6 +4256,7 @@
       "civil",
       "civilian",
       "claim",
+      "claiming",
       "clinic",
       "coincide",
       "collapse",
@@ -4255,6 +4366,7 @@
       "follow",
       "food",
       "force",
+      "found",
       "four",
       "four-year-old",
       "fragile",
@@ -4284,6 +4396,7 @@
       "horrific",
       "hospital",
       "housed",
+      "however",
       "humanitarian",
       "identified",
       "ignoring",
@@ -4303,6 +4416,7 @@
       "injure",
       "injured",
       "injurie",
+      "intended",
       "international",
       "investigation",
       "involved",
@@ -4310,6 +4424,7 @@
       "israel-hama",
       "issa",
       "jerusalem",
+      "june",
       "khan",
       "kill",
       "killed",
@@ -4324,6 +4439,7 @@
       "leadership",
       "leading",
       "least",
+      "lebanese",
       "lebanon",
       "left",
       "life",
@@ -4411,6 +4527,7 @@
       "proposed",
       "protest",
       "protested",
+      "question",
       "raising",
       "rajab",
       "rawan",
@@ -4453,12 +4570,14 @@
       "shelter",
       "sheltering",
       "shifa",
+      "shipment",
       "shot",
       "should",
       "showing",
       "signed",
       "significant",
       "since",
+      "site",
       "sites",
       "situation",
       "soldier",
@@ -4478,6 +4597,7 @@
       "stronger",
       "structure",
       "student",
+      "such",
       "suffered",
       "suffering",
       "suggest",
@@ -4563,6 +4683,7 @@
       "al-tahta",
       "ali_damoush",
       "ali_sharaf",
+      "alleged_hezbollah",
       "beirut_israel",
       "benjamin_netanyahu",
       "bilal_abu",
@@ -4642,6 +4763,7 @@
       "hezbollah._hezbollah",
       "hezbollah_commander",
       "hezbollah_warns",
+      "hezbollah_weapon",
       "hind_rajab",
       "his_speech",
       "hospital_claim",
@@ -4658,6 +4780,7 @@
       "israel_gunfire",
       "israel_initiate",
       "israel_launche",
+      "israel_military",
       "israel_prime",
       "israel_settler",
       "israel_shell",
@@ -4666,6 +4789,7 @@
       "issa_hezbollah",
       "jerusalem",
       "jerusalem._they",
+      "june._however",
       "khan",
       "khan_youni",
       "killing_hezbollah",
@@ -4681,6 +4805,7 @@
       "middle",
       "middle_east.",
       "military_chief",
+      "military_target",
       "missing_person",
       "mohammad_ali",
       "mohammed_fheidat",
@@ -4698,6 +4823,7 @@
       "near_beirut",
       "netanyahu_urges",
       "nikolay_mladenov",
+      "northern",
       "october",
       "october.",
       "october._several",
@@ -4726,6 +4852,7 @@
       "speech_israel",
       "strip._peace",
       "tanks_cross",
+      "target_alleged",
       "target_hamas",
       "three",
       "toll_reache",
@@ -4736,6 +4863,7 @@
       "voice_concern",
       "walked_out",
       "warehouse_israel",
+      "weapon_shipment",
       "while_palestinian",
       "who_walked",
       "without_border",
@@ -4744,9 +4872,43 @@
       "year-old_girl",
       "yellow_line"
     ],
-    "search_text": "000 10-year-old 2023 2024 2025 72-year-old 830 abu_issa abu_nahel abu_youni accusation accuse accuse_israel accused across action activist additional additionally address addresse addresse_gaza addressed addressing adds admission adopt agency agreement ahead aid aid_vehicle aimed airstrike airstrike_target al-beik al-din al-duyuk al-hawa al-marnakh al-tahta ali_damoush ali_sharaf allegation already also alumni among announcement another area areas around artillery assembly associated attack attacked august authoritie began beirut beirut_israel believed benjamin benjamin_netanyahu bilal bilal_abu birzeit birzeit_university blatant board border border_msf both broader building building_collapse camp camp_condition camps carrying casualtie casualtie_including catastrophic causing ceasefire ceasefire_line ceasefire_tension central central_gaza challenge chief child child_israel children civil civil_defence. civilian claim claim_life claim_lives clinic coincide collapse collapsed comes commander commander_killing commander_linked commander_near commander_resulting commence communicated community complete complex concern concert condemned condition condition_deteriorate condition_israel conducted confirmed conflict consequence constructive continue continued controversy council coward criminal criminal_investigation crisi crisi_gaza criticism criticize cross cross_gaza crossed damage damaged damoush dangerou dead deal death deceased dedicated defence defended defense delegate delegate_who deployed describe described describing despite destruction deteriorate deteriorate_ahead devastating dire disarmament disarmament_deal discuss discusse discusse_gaza dismantled dismissed displaced displacement displacement_israel disproportionate disregard distributing doctor doctor_without domestic donald donald_trump. dozen drawn early east east._israel eastern effort eight eisenkot eisenkot._gaza eliminate emergency emphasi emphasized engineer engineer_injure envoy envoy_discusse erupt erupt_outside escalated escalation established eu european european_union event exacerbated exacerbating executive expected expressed faced fadda fadda_mohammed familie family family_israel fatalitie fheidat fifth figure fire fired first five five-year-old flee focus follow food food_aid force force_remove four four-year-old fragile gadi gadi_eisenkot gadi_eisenkot. garnering gaza gaza. gaza._israel gaza_ceasefire gaza_claim gaza_condition gaza_disarmament gaza_doctor gaza_health gaza_hospital gaza_including gaza_israel gaza_result gaza_resulting gaza_strip gaza_strip. general general_assembly genocide girl gradual ground ground_operation group gunfire gunfire_claim halting hamas hamas-led hamas-run hamas_accuse hamas_commander hamas_disarmament hamas_engineer hamas_leader head health health_ministry health_ministry. health_organization. heavy hezbollah hezbollah._hezbollah hezbollah_commander hezbollah_warns high highlight highlighting hind hind_rajab hindered his_speech horrific hospital hospital_claim housed humanitarian humanitarian_crisi identified ignoring ignoring_gaza impact inadequate incident including including_children including_hamas increased incursion indicate indicating individual infestation infrastructure initiate initiate_ground initiated injure injure_other injured injurie international investigation involved israel israel-hama israel_airstrike israel_force israel_gunfire israel_initiate israel_launche israel_prime israel_settler israel_shell israel_tanks israel_voice issa issa_hezbollah jerusalem jerusalem._they khan khan_youni kill killed killing killing_hezbollah killing_military kills labeling last launche launche_criminal launched lead leader leader_killing leadership leading least lebanon lebanon._gaza left life like line line_causing linked lives lives_including living local long lost machinery macklemore macklemore_controversy many marks medic medical medical_complex medical_warehouse member memorial middle middle_east. milestone militant military military_chief million ministry missing missing_person mladenov mohammad mohammad_ali mohammed mohammed_fheidat month moral mount mount_lebanon msf multi-storey multiple multiple_casualtie multiple_fatalitie multiple_palestinian naeem naeem_abu nafez nafez_sbeih nahel named nasser nasser_medical nation nation_general near near_beirut nearly necessary neighborhood netanyahu netanyahu_urges night nikolay nikolay_mladenov nine northern noted november numerou nuseirat occurred october october. october._several october_israel office officer ongoing ongoing_humanitarian ongoing_violence only operation organization organization._israel other outside overall overcrowded palestinian palestinian_civil palestinian_health palestinian_woman palestinians._familie part pattern peace peace_envoy perilou persisted person pest planning played pm political poses prepare previou previously prime production promised promoted proposed protest protest_erupt protested raising rajab rawan reache reached reflect regarding region regional regional_consequence reiterated remain remove remove_memorial replacing reported reportedly reporting representative rescue rescuer response restriction result resulted resulting role samir samir_abu sanitation sapling sbeih security senior senior_hamas senior_hezbollah separate september settler seven several sharaf sheeran sheeran_addresse shell shelter sheltering shifa shifa_hospital shot should showing signed significant since sites situation soldier some southern specifically speech speech_israel spending staff stance stated statement stipulate storing strike strip strip._peace stronger structure student suffered suffering suggest supplie supply support surrounding talks tanks tanks_cross target target_hamas targeted targeting teenage tense tension tent territorie territory terrorist they threat three time toll toll_reache took total treacherou troop truce trump tuesday un uncertainty under union united united_nation university unjustifiable urged urges urges_ceasefire variou vehicle very violation violence voice voice_concern walked walked_out walkout war warehouse warehouse_israel warns weapon west which while while_palestinian who_walked wing withdrawal without without_border woman women worker working worsen worsen_camp would wounded year year-old year-old_girl years yellow yellow_line youni"
+    "search_text": "000 10-year-old 2023 2024 2025 72-year-old 830 abu_issa abu_nahel abu_youni accusation accuse accuse_israel accused across action activist additional additionally address addresse addresse_gaza addressed addressing adds admission adopt agency agreement ahead aid aid_vehicle aimed airstrike airstrike_target al-beik al-din al-duyuk al-hawa al-marnakh al-tahta ali_damoush ali_sharaf allegation alleged alleged_hezbollah already also alumni among announcement another area areas army around artillery assembly associated attack attacked august authoritie began beirut beirut_israel believed benjamin benjamin_netanyahu bilal bilal_abu birzeit birzeit_university blatant board border border_msf both broader building building_collapse camp camp_condition camps carrying casualtie casualtie_including catastrophic causing ceasefire ceasefire_line ceasefire_tension central central_gaza challenge chief child child_israel children civil civil_defence. civilian claim claim_life claim_lives claiming clinic coincide collapse collapsed comes commander commander_killing commander_linked commander_near commander_resulting commence communicated community complete complex concern concert condemned condition condition_deteriorate condition_israel conducted confirmed conflict consequence constructive continue continued controversy council coward criminal criminal_investigation crisi crisi_gaza criticism criticize cross cross_gaza crossed damage damaged damoush dangerou dead deal death deceased dedicated defence defended defense delegate delegate_who deployed describe described describing despite destruction deteriorate deteriorate_ahead devastating dire disarmament disarmament_deal discuss discusse discusse_gaza dismantled dismissed displaced displacement displacement_israel disproportionate disregard distributing doctor doctor_without domestic donald donald_trump. dozen drawn early east east._israel eastern effort eight eisenkot eisenkot._gaza eliminate emergency emphasi emphasized engineer engineer_injure envoy envoy_discusse erupt erupt_outside escalated escalation established eu european european_union event exacerbated exacerbating executive expected expressed faced fadda fadda_mohammed familie family family_israel fatalitie fheidat fifth figure fire fired first five five-year-old flee focus follow food food_aid force force_remove found four four-year-old fragile gadi gadi_eisenkot gadi_eisenkot. garnering gaza gaza. gaza._israel gaza_ceasefire gaza_claim gaza_condition gaza_disarmament gaza_doctor gaza_health gaza_hospital gaza_including gaza_israel gaza_result gaza_resulting gaza_strip gaza_strip. general general_assembly genocide girl gradual ground ground_operation group gunfire gunfire_claim halting hamas hamas-led hamas-run hamas_accuse hamas_commander hamas_disarmament hamas_engineer hamas_leader head health health_ministry health_ministry. health_organization. heavy hezbollah hezbollah._hezbollah hezbollah_commander hezbollah_warns hezbollah_weapon high highlight highlighting hind hind_rajab hindered his_speech horrific hospital hospital_claim housed however humanitarian humanitarian_crisi identified ignoring ignoring_gaza impact inadequate incident including including_children including_hamas increased incursion indicate indicating individual infestation infrastructure initiate initiate_ground initiated injure injure_other injured injurie intended international investigation involved israel israel-hama israel_airstrike israel_force israel_gunfire israel_initiate israel_launche israel_military israel_prime israel_settler israel_shell israel_tanks israel_voice issa issa_hezbollah jerusalem jerusalem._they june june._however khan khan_youni kill killed killing killing_hezbollah killing_military kills labeling last launche launche_criminal launched lead leader leader_killing leadership leading least lebanese lebanon lebanon._gaza left life like line line_causing linked lives lives_including living local long lost machinery macklemore macklemore_controversy many marks medic medical medical_complex medical_warehouse member memorial middle middle_east. milestone militant military military_chief military_target million ministry missing missing_person mladenov mohammad mohammad_ali mohammed mohammed_fheidat month moral mount mount_lebanon msf multi-storey multiple multiple_casualtie multiple_fatalitie multiple_palestinian naeem naeem_abu nafez nafez_sbeih nahel named nasser nasser_medical nation nation_general near near_beirut nearly necessary neighborhood netanyahu netanyahu_urges night nikolay nikolay_mladenov nine northern noted november numerou nuseirat occurred october october. october._several october_israel office officer ongoing ongoing_humanitarian ongoing_violence only operation organization organization._israel other outside overall overcrowded palestinian palestinian_civil palestinian_health palestinian_woman palestinians._familie part pattern peace peace_envoy perilou persisted person pest planning played pm political poses prepare previou previously prime production promised promoted proposed protest protest_erupt protested question raising rajab rawan reache reached reflect regarding region regional regional_consequence reiterated remain remove remove_memorial replacing reported reportedly reporting representative rescue rescuer response restriction result resulted resulting role samir samir_abu sanitation sapling sbeih security senior senior_hamas senior_hezbollah separate september settler seven several sharaf sheeran sheeran_addresse shell shelter sheltering shifa shifa_hospital shipment shot should showing signed significant since site sites situation soldier some southern specifically speech speech_israel spending staff stance stated statement stipulate storing strike strip strip._peace stronger structure student such suffered suffering suggest supplie supply support surrounding talks tanks tanks_cross target target_alleged target_hamas targeted targeting teenage tense tension tent territorie territory terrorist they threat three time toll toll_reache took total treacherou troop truce trump tuesday un uncertainty under union united united_nation university unjustifiable urged urges urges_ceasefire variou vehicle very violation violence voice voice_concern walked walked_out walkout war warehouse warehouse_israel warns weapon weapon_shipment west which while while_palestinian who_walked wing withdrawal without without_border woman women worker working worsen worsen_camp would wounded year year-old year-old_girl years yellow yellow_line youni"
   },
   "related_events": [
+    {
+      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is New Year Ceasefire Between Ukraine and Russia Begins After POW Exchange.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-09-11",
+      "last_seen_at": "2026-12-30",
+      "development_count": 57,
+      "latest_title": "New Year Ceasefire Between Ukraine and Russia Begins After POW Exchange",
+      "topic_label": "9/11 Victim Compensation",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
+    },
     {
       "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
       "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
@@ -4814,40 +4976,6 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593"
-    },
-    {
-      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
-      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is Russian Strikes in Zaporizhzhia Kill Three Amid Ceasefire Plans.",
-      "activity_status": "active",
-      "stage": "timeline",
-      "stage_label": "Timeline",
-      "first_seen_at": "2026-09-11",
-      "last_seen_at": "2026-12-29",
-      "development_count": 56,
-      "latest_title": "Russian Strikes in Zaporizhzhia Kill Three Amid Ceasefire Plans",
-      "topic_label": "9/11 Victim Compensation",
-      "hero_image": {
-        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
-        "source": "Muninn AI illustration",
-        "author": "OpenAI GPT Image 2",
-        "license": "AI-generated content",
-        "image_role": "illustrative",
-        "image_role_label": "AI illustration",
-        "is_ai_generated": true,
-        "generation_model": "gpt-image-2",
-        "generation_quality": "low",
-        "safe_to_crop": true,
-        "allows_crop": true,
-        "focal_x": 0.5,
-        "focal_y": 0.48,
-        "focal_wide_x": 0.5,
-        "focal_wide_y": 0.48,
-        "focal_tall_x": 0.5,
-        "focal_tall_y": 0.48
-      },
-      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
     },
     {
       "event_id": "event_trump-to-meet-new-israeli-prime-minister-gad_b823cbe7d7",

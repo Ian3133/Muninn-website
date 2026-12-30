@@ -15,7 +15,7 @@
     "summary": "On December 28, 2026, protests took place outside United States embassies in Rome and Berlin, where demonstrators expressed their opposition to American airstrikes on Cuba. These protests are part of a broader diplomatic crisis between the United States and Cuba.",
     "status": "active",
     "first_seen_at": "2026-12-28",
-    "last_seen_at": "2026-12-29",
+    "last_seen_at": "2026-12-30",
     "timeline": [
       {
         "development_id": "story_5c5b75cb5219f373",
@@ -294,6 +294,84 @@
         "first_seen_at": "2026-12-29",
         "last_seen_at": "2026-12-29",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_2b84e6478999e36d",
+        "daily_story_id": "story_2b84e6478999e36d",
+        "date": "2026-12-30",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Cuban President Rejects US Pressure Amid Tensions",
+        "summary": "Cuban President Miguel Díaz-Canel declared that Cuba will never 'kneel' before the US 'empire' following recent airstrikes on Havana. He emphasized that the strikes have intensified anti-imperialist sentiments in Cuba and dismissed claims from US officials regarding the nature of the attacks, which he mocked as targeting 'pots and pans.'",
+        "topic_label": "Cuba-US Relations",
+        "development_type": "military_action",
+        "key_facts": [
+          "Miguel Díaz-Canel vowed Cuba will not submit to US pressure.",
+          "Recent airstrikes on Havana have heightened anti-imperialist feelings.",
+          "Díaz-Canel ridiculed US claims about the airstrikes."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Fox News - Latest",
+          "RTE News"
+        ],
+        "source_urls": [
+          "https://www.rte.ie/news/us/2026/1230/1604291-trump-cuba-world",
+          "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans"
+        ],
+        "source_details": [
+          {
+            "title": "Cuban president vows never to 'kneel' before US 'empire'",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/us/2026/1230/1604291-trump-cuba-world",
+            "source_bias": "center"
+          },
+          {
+            "title": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'",
+            "source": "Fox News - Latest",
+            "link": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
+            "source_bias": "right"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "strike"
+          ],
+          "shared_incident_anchors": [
+            "cuba",
+            "cuba-u",
+            "cuba-u_relation",
+            "us"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "cuba",
+            "cuba-u",
+            "recent",
+            "relation",
+            "strike",
+            "which"
+          ],
+          "shared_entities": [
+            "cuba",
+            "cuba-u",
+            "cuba-u_relation",
+            "us"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_1084c1545751704c",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-30",
+        "last_seen_at": "2026-12-30",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -315,45 +393,46 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 4,
+      "public_development_count": 5,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "US and Cuban Diplomats Clash at UN Security Council Meeting",
-    "latest_summary": "During an emergency United Nations Security Council meeting, a senior Cuban diplomat rejected accusations that Cuba posed a threat to the US homeland. This statement prompted a strong response from a US official, who asserted, 'I will not be lectured.' The meeting occurred amid protests against US airstrikes and criticism from international leaders regarding the US actions.",
+    "latest_title": "Cuban President Rejects US Pressure Amid Tensions",
+    "latest_summary": "Cuban President Miguel Díaz-Canel declared that Cuba will never 'kneel' before the US 'empire' following recent airstrikes on Havana. He emphasized that the strikes have intensified anti-imperialist sentiments in Cuba and dismissed claims from US officials regarding the nature of the attacks, which he mocked as targeting 'pots and pans.'",
     "presentation": {
       "has_context": true,
-      "has_full_timeline": false,
-      "stage": "developing_event",
-      "stage_label": "Developing event",
+      "has_full_timeline": true,
+      "stage": "timeline",
+      "stage_label": "Timeline",
       "base_title": "Demonstrations in Rome and Berlin Against US Airstrikes on Cuba",
-      "display_title": "Demonstrations in Rome and Berlin Against US Airstrikes on Cuba",
+      "display_title": "Demonstrations in Rome and Berlin Against US Airstrikes on Cuba Timeline",
       "milestone_development_ids": [
         "story_5c5b75cb5219f373",
         "story_1084c1545751704c",
         "story_1265dc37bde3827b",
-        "story_e5328ee681ebbfb8"
+        "story_e5328ee681ebbfb8",
+        "story_2b84e6478999e36d"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-29",
-      "development_count": 4,
-      "coverage_packet_count": 4,
-      "date_count": 2,
-      "source_count": 8,
-      "independent_source_count": 6,
+      "summary_updated_at": "2026-12-30",
+      "development_count": 5,
+      "coverage_packet_count": 5,
+      "date_count": 3,
+      "source_count": 10,
+      "independent_source_count": 8,
       "first_date": "2026-12-28",
-      "latest_date": "2026-12-29",
-      "latest_update_title": "US and Cuban Diplomats Clash at UN Security Council Meeting",
-      "coverage_score": 0.638,
+      "latest_date": "2026-12-30",
+      "latest_update_title": "Cuban President Rejects US Pressure Amid Tensions",
+      "coverage_score": 0.837,
       "recency_score": 1.0,
-      "rank_score": 0.848,
-      "context_summary": "Muninn first tracked this thread on 2026-12-28: Demonstrations in Rome and Berlin Against US Airstrikes on Cuba. The latest development is US and Cuban Diplomats Clash at UN Security Council Meeting.",
-      "cta_label": ""
+      "rank_score": 0.931,
+      "context_summary": "Muninn first tracked this thread on 2026-12-28: Demonstrations in Rome and Berlin Against US Airstrikes on Cuba. The latest development is Cuban President Rejects US Pressure Amid Tensions.",
+      "cta_label": "Explore 5 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "On December 28, 2026, protests took place outside United States embassies in Rome and Berlin, where demonstrators expressed their opposition to American airstrikes on Cuba. A later development was Cuba to Sever Diplomatic Ties with US After Military Strike. Most recently, during an emergency United Nations Security Council meeting, a senior Cuban diplomat rejected accusations that Cuba posed a threat to the US homeland.",
+      "summary": "On December 28, 2026, protests took place outside United States embassies in Rome and Berlin, where demonstrators expressed their opposition to American airstrikes on Cuba. A later development was Cuba to Sever Diplomatic Ties with US After Military Strike. Most recently, cuban President Miguel Díaz-Canel declared that Cuba will never 'kneel' before the US 'empire' following recent airstrikes on Havana.",
       "key_developments": [
         {
           "development_id": "story_5c5b75cb5219f373",
@@ -374,6 +453,11 @@
           "development_id": "story_e5328ee681ebbfb8",
           "date": "2026-12-29",
           "title": "US and Cuban Diplomats Clash at UN Security Council Meeting"
+        },
+        {
+          "development_id": "story_2b84e6478999e36d",
+          "date": "2026-12-30",
+          "title": "Cuban President Rejects US Pressure Amid Tensions"
         }
       ],
       "sources": [
@@ -424,20 +508,33 @@
           "source": "The Hindu",
           "link": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "Cuban president vows never to 'kneel' before US 'empire'",
+          "source": "RTE News",
+          "link": "https://www.rte.ie/news/us/2026/1230/1604291-trump-cuba-world",
+          "source_bias": "center"
+        },
+        {
+          "title": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'",
+          "source": "Fox News - Latest",
+          "link": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
+          "source_bias": "right"
         }
       ],
-      "updated_at": "2026-12-29",
+      "updated_at": "2026-12-30",
       "provenance": "source_grounded_event_memory"
     },
-    "event_stage": "developing_event",
+    "event_stage": "timeline",
     "related_events": [
       {
         "event_id": "event_us-launches-airstrikes-on-cuba-targeting-mil_6c382b3918",
         "title": "US Launches Airstrikes on Cuba Targeting Military Facilities",
         "relationship": "related_topic",
-        "confidence": 0.944,
+        "confidence": 0.95,
         "shared_entities": [
           "america",
+          "cuba",
           "cuba._cuba",
           "cuba_drone",
           "diplomatic_ties",
@@ -451,7 +548,7 @@
         "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
         "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
         "relationship": "related_topic",
-        "confidence": 0.87,
+        "confidence": 0.866,
         "shared_entities": [
           "america",
           "donald_trump",
@@ -464,7 +561,7 @@
         "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
         "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
         "relationship": "related_topic",
-        "confidence": 0.859,
+        "confidence": 0.851,
         "shared_entities": [
           "america",
           "donald_trump",
@@ -477,7 +574,7 @@
         "event_id": "event_catherine-pollard-recommended-as-interim-un_c466c6352e",
         "title": "Catherine Pollard Recommended as Interim UN Chief by Security Council",
         "relationship": "related_topic",
-        "confidence": 0.748,
+        "confidence": 0.747,
         "shared_entities": [
           "nation_security",
           "security_council",
@@ -486,6 +583,26 @@
         ]
       }
     ],
+    "hero_image": {
+      "url": "/Current_news/generated/events/event_demonstrations-in-rome-and-berlin-against-us_073d811133.jpg",
+      "thumbnail_url": "/Current_news/generated/events/event_demonstrations-in-rome-and-berlin-against-us_073d811133.jpg",
+      "source": "Muninn AI illustration",
+      "author": "OpenAI GPT Image 2",
+      "license": "AI-generated content",
+      "image_role": "illustrative",
+      "image_role_label": "AI illustration",
+      "is_ai_generated": true,
+      "generation_model": "gpt-image-2",
+      "generation_quality": "low",
+      "safe_to_crop": true,
+      "allows_crop": true,
+      "focal_x": 0.5,
+      "focal_y": 0.48,
+      "focal_wide_x": 0.5,
+      "focal_wide_y": 0.48,
+      "focal_tall_x": 0.5,
+      "focal_tall_y": 0.48
+    },
     "search_tokens": [
       "2026",
       "accusation",
@@ -493,10 +610,14 @@
       "airstrike",
       "america",
       "announced",
+      "anti-imperialist",
       "asserted",
+      "attack",
+      "az-canel",
       "berlin",
       "broader",
       "citing",
+      "claim",
       "clash",
       "comes",
       "concern",
@@ -509,16 +630,20 @@
       "cuba",
       "cuban",
       "december",
+      "declared",
       "demonstration",
       "demonstrator",
       "despite",
       "diplomat",
       "diplomatic",
+      "dismissed",
       "donald",
       "doubt",
       "drone",
       "embassie",
       "emergency",
+      "emphasized",
+      "empire",
       "erupted",
       "escalation",
       "expert",
@@ -526,29 +651,39 @@
       "florida",
       "force",
       "further",
+      "havana",
       "homeland",
       "immediate",
       "indicating",
+      "intensified",
       "international",
       "justified",
+      "kneel",
       "leader",
       "lectured",
       "legal",
       "meeting",
+      "miguel",
       "military",
       "missile",
+      "mocked",
       "nation",
+      "nature",
       "naval",
       "need",
       "neutralize",
+      "never",
       "occurred",
       "ongoing",
       "opposition",
       "outside",
+      "pans",
       "part",
       "place",
       "pose",
       "posed",
+      "pots",
+      "pressure",
       "program",
       "prompted",
       "protest",
@@ -558,17 +693,20 @@
       "reaching",
       "recent",
       "regarding",
+      "reject",
       "rejected",
       "remove",
       "response",
       "rome",
       "security",
       "senior",
+      "sentiment",
       "sever",
       "shipyard",
       "statement",
       "strike",
       "strong",
+      "targeting",
       "tension",
       "there",
       "these",
@@ -589,6 +727,7 @@
       "america",
       "concern_raised",
       "council_meeting",
+      "cuba",
       "cuba._concern",
       "cuba._cuba",
       "cuba._these",
@@ -605,30 +744,107 @@
       "security_council",
       "sever",
       "sever_diplomatic",
+      "tension_cuban",
       "un",
       "united_nation",
       "us"
     ],
-    "search_text": "2026 accusation action airstrike america announced asserted berlin broader citing clash comes concern concern_raised considered constitutionality context council council_meeting crisi criticism cuba cuba._concern cuba._cuba cuba._these cuba_drone cuban cuban_diplomat december demonstration demonstrator despite diplomat diplomat_clash diplomatic diplomatic_ties donald donald_trump doubt drone drone_program embassie emergency erupted escalation expert expressed florida force further homeland immediate indicating international justified leader lectured legal meeting military military_response missile nation nation_security naval need neutralize occurred ongoing opposition outside part place pose posed program prompted protest questioning raised range reaching recent regarding rejected remove response response_expert rome security security_council senior sever sever_diplomatic shipyard statement strike strong tension there these threat ties took torpedoe trump un united united_nation us warned where which while york",
-    "hero_image": {
-      "url": "/Current_news/generated/events/event_demonstrations-in-rome-and-berlin-against-us_073d811133.jpg",
-      "thumbnail_url": "/Current_news/generated/events/event_demonstrations-in-rome-and-berlin-against-us_073d811133.jpg",
-      "source": "Muninn AI illustration",
-      "author": "OpenAI GPT Image 2",
-      "license": "AI-generated content",
-      "image_role": "illustrative",
-      "image_role_label": "AI illustration",
-      "is_ai_generated": true,
-      "generation_model": "gpt-image-2",
-      "generation_quality": "low",
-      "safe_to_crop": true,
-      "allows_crop": true,
-      "focal_x": 0.5,
-      "focal_y": 0.48,
-      "focal_wide_x": 0.5,
-      "focal_wide_y": 0.48,
-      "focal_tall_x": 0.5,
-      "focal_tall_y": 0.48
+    "search_text": "2026 accusation action airstrike america announced anti-imperialist asserted attack az-canel berlin broader citing claim clash comes concern concern_raised considered constitutionality context council council_meeting crisi criticism cuba cuba._concern cuba._cuba cuba._these cuba_drone cuban cuban_diplomat december declared demonstration demonstrator despite diplomat diplomat_clash diplomatic diplomatic_ties dismissed donald donald_trump doubt drone drone_program embassie emergency emphasized empire erupted escalation expert expressed florida force further havana homeland immediate indicating intensified international justified kneel leader lectured legal meeting miguel military military_response missile mocked nation nation_security nature naval need neutralize never occurred ongoing opposition outside pans part place pose posed pots pressure program prompted protest questioning raised range reaching recent regarding reject rejected remove response response_expert rome security security_council senior sentiment sever sever_diplomatic shipyard statement strike strong targeting tension tension_cuban there these threat ties took torpedoe trump un united united_nation us warned where which while york",
+    "event_overview": {
+      "available": true,
+      "title": "About US-Cuba Relations",
+      "subject": "US-Cuba Relations",
+      "summary": "This event concerns a late-December 2026 escalation in U.S.-Cuba relations that prompted public demonstrations in European capitals and diplomatic exchanges involving the United Nations. It unfolds against a long-running bilateral relationship shaped by the 1961 break in relations, the reopening of embassies in 2015, and extensive U.S. sanctions authorities that continue to regulate many Cuba-related transactions.",
+      "facts": [
+        {
+          "label": "Parties and diplomatic relationship",
+          "value": "The United States and Cuba severed diplomatic relations on January 3, 1961, and restored them on July 20, 2015, when their respective interests sections were elevated to embassies. The U.S. Embassy in Havana continued to operate in 2026.",
+          "source_ids": [
+            "o1",
+            "o2"
+          ]
+        },
+        {
+          "label": "Sanctions framework",
+          "value": "U.S. Cuba policy includes statutory and regulatory sanctions. The Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996 codified the embargo then in effect, while the Treasury Department administers Cuba-related restrictions and licensing through the Cuban Assets Control Regulations and other authorities.",
+          "source_ids": [
+            "o3",
+            "o4"
+          ]
+        },
+        {
+          "label": "Current regulatory scope",
+          "value": "The Treasury Department states that some Cuba-related activity is permitted under general or specific OFAC licenses, but restrictions apply to persons subject to U.S. jurisdiction and to specified transactions involving Cuba; additional Cuba sanctions regulations took effect on September 30, 2026.",
+          "source_ids": [
+            "o5",
+            "o6"
+          ]
+        },
+        {
+          "label": "International legal context",
+          "value": "Both the United States and Cuba are subject to the UN Charter framework: Article 2(4) requires members to refrain from the threat or use of force against another state's territorial integrity or political independence, while Article 51 recognizes an inherent right of self-defense following an armed attack and requires measures taken to be reported to the Security Council.",
+          "source_ids": [
+            "o7"
+          ]
+        }
+      ],
+      "scope_note": "The selected Muninn timeline follows the immediate December 28-30, 2026 public, diplomatic, and security-related developments surrounding this escalation; it does not provide a complete history of U.S.-Cuba relations, sanctions policy, or all international reactions.",
+      "sources": [
+        {
+          "title": "State",
+          "publisher": "State",
+          "url": "https://history.state.gov/countries/cuba",
+          "source_type": "primary",
+          "id": "o1"
+        },
+        {
+          "title": "State",
+          "publisher": "State",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/cuba.html",
+          "source_type": "primary",
+          "id": "o2"
+        },
+        {
+          "title": "House",
+          "publisher": "House",
+          "url": "https://uscode.house.gov/us/usc/119-162not155/t22/chapter69A.html",
+          "source_type": "primary",
+          "id": "o3"
+        },
+        {
+          "title": "Treasury",
+          "publisher": "Treasury",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/cuba-sanctions/",
+          "source_type": "primary",
+          "id": "o4"
+        },
+        {
+          "title": "Treasury",
+          "publisher": "Treasury",
+          "url": "https://ofac.treasury.gov/faqs/1253",
+          "source_type": "primary",
+          "id": "o5"
+        },
+        {
+          "title": "Treasury",
+          "publisher": "Treasury",
+          "url": "https://ofac.treasury.gov/recent-actions/20260929_33/",
+          "source_type": "primary",
+          "id": "o6"
+        },
+        {
+          "title": "UN",
+          "publisher": "UN",
+          "url": "https://www.un.org/en/about-us/un-charter/full-text",
+          "source_type": "reporting",
+          "id": "o7"
+        }
+      ],
+      "publisher_count": 4,
+      "generated_at": "2026-12-30T23:39:59.763050+00:00",
+      "expires_at": "2027-01-06T23:39:59.763050+00:00",
+      "model": "gpt-5.6-terra",
+      "provenance": "openai_web_search_source_grounded_event_overview_v1"
     }
   },
   "related_events": [
@@ -703,14 +919,14 @@
     {
       "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
       "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is Russian Strikes in Zaporizhzhia Kill Three Amid Ceasefire Plans.",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is New Year Ceasefire Between Ukraine and Russia Begins After POW Exchange.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-09-11",
-      "last_seen_at": "2026-12-29",
-      "development_count": 56,
-      "latest_title": "Russian Strikes in Zaporizhzhia Kill Three Amid Ceasefire Plans",
+      "last_seen_at": "2026-12-30",
+      "development_count": 57,
+      "latest_title": "New Year Ceasefire Between Ukraine and Russia Begins After POW Exchange",
       "topic_label": "9/11 Victim Compensation",
       "hero_image": {
         "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
