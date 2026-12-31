@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "resource_type": "event",
+  "event_id": "event_new-york-prepares-for-new-year-s-eve-celebra_4675a9c6db",
+  "publication": {
+    "status": "published",
+    "permalink": "/timeline.html?event=event_new-york-prepares-for-new-year-s-eve-celebra_4675a9c6db",
+    "share_expires_at": null
+  },
+  "event": {
+    "event_id": "event_new-york-prepares-for-new-year-s-eve-celebra_4675a9c6db",
+    "title": "New York Prepares for New Year's Eve Celebrations with Security Measures",
+    "canonical_title": "New York Prepares for New Year's Eve Celebrations with Security Measures",
+    "topic_label": "New Year Celebrations",
+    "summary": "New York City is preparing for the New Year's Eve countdown in Times Square, expecting around one million attendees. Security measures are being heightened to ensure the safety of the large crowd as millions more will watch the event from home. The iconic ball drop at midnight marks the highlight of the celebrations.",
+    "status": "active",
+    "first_seen_at": "2026-12-30",
+    "last_seen_at": "2026-12-31",
+    "timeline": [
+      {
+        "development_id": "story_14c842b69943375a",
+        "daily_story_id": "story_14c842b69943375a",
+        "date": "2026-12-30",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "New York Prepares for New Year's Eve Celebrations with Security Measures",
+        "summary": "New York City is preparing for the New Year's Eve countdown in Times Square, expecting around one million attendees. Security measures are being heightened to ensure the safety of the large crowd as millions more will watch the event from home. The iconic ball drop at midnight marks the highlight of the celebrations.",
+        "topic_label": "New Year Celebrations",
+        "development_type": "development",
+        "key_facts": [
+          "Approximately one million people expected in Times Square for New Year's Eve.",
+          "Security preparations are being intensified for the event.",
+          "The ball drop at midnight is the main event of the celebration."
+        ],
+        "source_count": 2,
+        "sources": [
+          "CBS News - Latest",
+          "France 24 - English"
+        ],
+        "source_urls": [
+          "https://www.france24.com/en/new-york-gears-up-for-iconic-new-year-s-eve-countdown",
+          "https://www.cbsnews.com/video/nyc-tightens-security-in-times-square-ahead-of-new-years-eve-celebrations"
+        ],
+        "source_details": [
+          {
+            "title": "New York gears up for iconic New Year’s Eve countdown",
+            "source": "France 24 - English",
+            "link": "https://www.france24.com/en/new-york-gears-up-for-iconic-new-year-s-eve-countdown",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "New York City tightens security in Times Square ahead of New Year's Eve celebrations",
+            "source": "CBS News - Latest",
+            "link": "https://www.cbsnews.com/video/nyc-tightens-security-in-times-square-ahead-of-new-years-eve-celebrations",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 1.0,
+        "match_evidence": {
+          "score": 1.0,
+          "method": "new_event",
+          "shared_tokens": [],
+          "shared_entities": []
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-30",
+        "last_seen_at": "2026-12-30",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_8cc68f2276123624",
+        "daily_story_id": "story_8cc68f2276123624",
+        "date": "2026-12-31",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "New Zealand Celebrates New Year 2027 with Fireworks at Auckland's Sky Tower",
+        "summary": "Auckland, New Zealand, welcomed the New Year 2027 with a vibrant fireworks display at the Sky Tower, becoming one of the first major cities globally to celebrate the occasion. The event featured a spectacular light show, marking the start of New Year festivities that will continue around the world.",
+        "topic_label": "New Year Celebrations",
+        "development_type": "development",
+        "key_facts": [
+          "Auckland's Sky Tower featured a fireworks display.",
+          "New Zealand was among the first to welcome the New Year 2027."
+        ],
+        "source_count": 3,
+        "sources": [
+          "ABC News - Top Stories",
+          "Euronews",
+          "PBS News - Headlines"
+        ],
+        "source_urls": [
+          "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
+          "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
+          "https://abcnews.com/video/139278772"
+        ],
+        "source_details": [
+          {
+            "title": "New Zealand welcomes 2027 with fireworks over Auckland's Sky Tower",
+            "source": "Euronews",
+            "link": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
+            "source": "PBS News - Headlines",
+            "link": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "WATCH: Happy New Year from Auckland, New Zealand",
+            "source": "ABC News - Top Stories",
+            "link": "https://abcnews.com/video/139278772",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_14c842b69943375a",
+          "shared_tokens": [
+            "around",
+            "celebration",
+            "event",
+            "year"
+          ],
+          "shared_entities": [
+            "year_celebration"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-31",
+        "last_seen_at": "2026-12-31",
+        "integrity_status": "trusted"
+      }
+    ],
+    "integrity": {
+      "public_development_count": 2,
+      "questionable_development_count": 0,
+      "review_required": false
+    },
+    "latest_title": "New Zealand Celebrates New Year 2027 with Fireworks at Auckland's Sky Tower",
+    "latest_summary": "Auckland, New Zealand, welcomed the New Year 2027 with a vibrant fireworks display at the Sky Tower, becoming one of the first major cities globally to celebrate the occasion. The event featured a spectacular light show, marking the start of New Year festivities that will continue around the world.",
+    "presentation": {
+      "has_context": true,
+      "has_full_timeline": false,
+      "stage": "developing_event",
+      "stage_label": "Developing event",
+      "base_title": "New York Prepares for New Year's Eve Celebrations with Security Measures",
+      "display_title": "New York Prepares for New Year's Eve Celebrations with Security Measures",
+      "milestone_development_ids": [
+        "story_14c842b69943375a",
+        "story_8cc68f2276123624"
+      ],
+      "summary_available": true,
+      "summary_label": "Read the story so far",
+      "summary_updated_at": "2026-12-31",
+      "development_count": 2,
+      "coverage_packet_count": 2,
+      "date_count": 2,
+      "source_count": 5,
+      "independent_source_count": 5,
+      "first_date": "2026-12-30",
+      "latest_date": "2026-12-31",
+      "latest_update_title": "New Zealand Celebrates New Year 2027 with Fireworks at Auckland's Sky Tower",
+      "coverage_score": 0.447,
+      "recency_score": 1.0,
+      "rank_score": 0.768,
+      "context_summary": "Muninn first tracked this thread on 2026-12-30: New York Prepares for New Year's Eve Celebrations with Security Measures. The latest development is New Zealand Celebrates New Year 2027 with Fireworks at Auckland's Sky Tower.",
+      "cta_label": ""
+    },
+    "event_summary": {
+      "available": true,
+      "summary": "New York City is preparing for the New Year's Eve countdown in Times Square, expecting around one million attendees. Most recently, auckland, New Zealand, welcomed the New Year 2027 with a vibrant fireworks display at the Sky Tower, becoming one of the first major cities globally to celebrate the occasion.",
+      "key_developments": [
+        {
+          "development_id": "story_14c842b69943375a",
+          "date": "2026-12-30",
+          "title": "New York Prepares for New Year's Eve Celebrations with Security Measures"
+        },
+        {
+          "development_id": "story_8cc68f2276123624",
+          "date": "2026-12-31",
+          "title": "New Zealand Celebrates New Year 2027 with Fireworks at Auckland's Sky Tower"
+        }
+      ],
+      "sources": [
+        {
+          "title": "New York gears up for iconic New Year’s Eve countdown",
+          "source": "France 24 - English",
+          "link": "https://www.france24.com/en/new-york-gears-up-for-iconic-new-year-s-eve-countdown",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "New York City tightens security in Times Square ahead of New Year's Eve celebrations",
+          "source": "CBS News - Latest",
+          "link": "https://www.cbsnews.com/video/nyc-tightens-security-in-times-square-ahead-of-new-years-eve-celebrations",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "New Zealand welcomes 2027 with fireworks over Auckland's Sky Tower",
+          "source": "Euronews",
+          "link": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
+          "source": "PBS News - Headlines",
+          "link": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "WATCH: Happy New Year from Auckland, New Zealand",
+          "source": "ABC News - Top Stories",
+          "link": "https://abcnews.com/video/139278772",
+          "source_bias": "lean-left"
+        }
+      ],
+      "updated_at": "2026-12-31",
+      "provenance": "source_grounded_event_memory"
+    },
+    "event_stage": "developing_event",
+    "related_events": [
+      {
+        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+        "relationship": "related_topic",
+        "confidence": 0.684,
+        "shared_entities": [
+          "security_measure",
+          "year_eve"
+        ]
+      }
+    ],
+    "search_tokens": [
+      "2027",
+      "around",
+      "attendee",
+      "auckland",
+      "ball",
+      "becoming",
+      "celebrate",
+      "celebration",
+      "citie",
+      "continue",
+      "countdown",
+      "crowd",
+      "display",
+      "drop",
+      "ensure",
+      "event",
+      "expecting",
+      "featured",
+      "festivitie",
+      "firework",
+      "first",
+      "globally",
+      "heightened",
+      "highlight",
+      "home",
+      "iconic",
+      "large",
+      "light",
+      "marking",
+      "marks",
+      "measure",
+      "midnight",
+      "million",
+      "occasion",
+      "prepare",
+      "preparing",
+      "safety",
+      "security",
+      "show",
+      "spectacular",
+      "square",
+      "start",
+      "times",
+      "tower",
+      "vibrant",
+      "watch",
+      "welcomed",
+      "year",
+      "york",
+      "zealand"
+    ],
+    "entities": [
+      "auckland",
+      "auckland_sky",
+      "eve_celebration",
+      "security_measure",
+      "sky",
+      "sky_tower",
+      "times",
+      "times_square",
+      "tower_auckland",
+      "year_eve",
+      "york_prepare",
+      "zealand_celebrate"
+    ],
+    "search_text": "2027 around attendee auckland auckland_sky ball becoming celebrate celebration citie continue countdown crowd display drop ensure eve_celebration event expecting featured festivitie firework first globally heightened highlight home iconic large light marking marks measure midnight million occasion prepare preparing safety security security_measure show sky sky_tower spectacular square start times times_square tower tower_auckland vibrant watch welcomed year year_eve york york_prepare zealand zealand_celebrate",
+    "event_overview": {
+      "available": true,
+      "title": "About New Year Celebrations",
+      "subject": "New Year Celebrations",
+      "summary": "New Year celebrations are annual public and private observances marking the transition from December 31 to January 1, staged at local midnight across successive time zones. Major city events commonly combine countdowns, lighting or fireworks displays, live entertainment, broadcast coverage, crowd-management rules and heightened public-safety operations.",
+      "facts": [
+        {
+          "label": "Annual timing",
+          "value": "The observance centers on local midnight between December 31 and January 1; the 2026–27 Auckland programme was scheduled from the evening of December 31, 2026 into January 1, 2027.",
+          "source_ids": [
+            "o1"
+          ]
+        },
+        {
+          "label": "Times Square tradition",
+          "value": "New York’s principal public celebration is the Times Square Ball Drop at One Times Square. The Ball begins a 60-second descent at 11:59 p.m.; the annual Ball-drop tradition dates to 1907, except for 1942 and 1943, when it was suspended during wartime dimouts.",
+          "source_ids": [
+            "o2",
+            "o3"
+          ]
+        },
+        {
+          "label": "Access and administration in New York",
+          "value": "The outdoor Times Square celebration is free and unticketed, with viewing areas filled on a first-come, first-served basis. New York City manages access restrictions and community impacts, while the Times Square Alliance is a principal event partner.",
+          "source_ids": [
+            "o4",
+            "o5"
+          ]
+        },
+        {
+          "label": "Public-safety format",
+          "value": "Because of the scale and density of the Times Square gathering, the city uses a secured event area, controlled entry points, street closures, capacity limits and NYPD screening and counterterrorism resources.",
+          "source_ids": [
+            "o6"
+          ]
+        },
+        {
+          "label": "Auckland’s midnight programme",
+          "value": "Auckland’s city-centre observance includes a Sky Tower countdown and fireworks display, coordinated with Vector Lights on the Auckland Harbour Bridge; the 2026 programme was presented in association with Auckland Council, NZ Transport Agency and Visit Auckland.",
+          "source_ids": [
+            "o1",
+            "o7"
+          ]
+        }
+      ],
+      "scope_note": "The selected Muninn timeline follows the 2026–27 transition through New York’s event preparations and Auckland’s midnight celebration, rather than attempting to catalogue New Year observances worldwide or every local programme.",
+      "sources": [
+        {
+          "title": "Govt",
+          "publisher": "Govt",
+          "url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+          "source_type": "reporting",
+          "id": "o1"
+        },
+        {
+          "title": "Nyc",
+          "publisher": "Nyc",
+          "url": "https://portal.311.nyc.gov/article/?kanumber=KA-03276",
+          "source_type": "primary",
+          "id": "o2"
+        },
+        {
+          "title": "Timessquarenyc",
+          "publisher": "Timessquarenyc",
+          "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball?os=..",
+          "source_type": "reporting",
+          "id": "o3"
+        },
+        {
+          "title": "Timessquarenyc",
+          "publisher": "Timessquarenyc",
+          "url": "https://www.timessquarenyc.org/nye/nye-faq",
+          "source_type": "reporting",
+          "id": "o4"
+        },
+        {
+          "title": "Nyc",
+          "publisher": "Nyc",
+          "url": "https://www.nyc.gov/site/cecm/cultural-events/community-notices.page",
+          "source_type": "primary",
+          "id": "o5"
+        },
+        {
+          "title": "Nyc",
+          "publisher": "Nyc",
+          "url": "https://www.nyc.gov/mayors-office/news/2026/12/transcript--mayor-mamdani-briefs-new-yorkers-on-new-year-s-eve-s",
+          "source_type": "primary",
+          "id": "o6"
+        },
+        {
+          "title": "Govt",
+          "publisher": "Govt",
+          "url": "https://ourauckland.aucklandcouncil.govt.nz/news/2025/12/new-year-s-eve-celebrations-in-central-auckland/",
+          "source_type": "reporting",
+          "id": "o7"
+        }
+      ],
+      "publisher_count": 3,
+      "generated_at": "2026-12-31T20:30:00.109444+00:00",
+      "expires_at": "2027-01-07T20:30:00.109444+00:00",
+      "model": "gpt-5.6-terra",
+      "provenance": "openai_web_search_source_grounded_event_overview_v1"
+    },
+    "hero_image": {
+      "url": "/Current_news/generated/events/event_new-york-prepares-for-new-year-s-eve-celebra_4675a9c6db.jpg",
+      "thumbnail_url": "/Current_news/generated/events/event_new-york-prepares-for-new-year-s-eve-celebra_4675a9c6db.jpg",
+      "source": "Muninn AI illustration",
+      "author": "OpenAI GPT Image 2",
+      "license": "AI-generated content",
+      "image_role": "illustrative",
+      "image_role_label": "AI illustration",
+      "is_ai_generated": true,
+      "generation_model": "gpt-image-2",
+      "generation_quality": "low",
+      "safe_to_crop": true,
+      "allows_crop": true,
+      "focal_x": 0.5,
+      "focal_y": 0.48,
+      "focal_wide_x": 0.5,
+      "focal_wide_y": 0.48,
+      "focal_tall_x": 0.5,
+      "focal_tall_y": 0.48
+    }
+  },
+  "related_events": [
+    {
+      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is Ukraine Reports Three Deaths from Russian Strikes During New Year Ceasefire.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-09-11",
+      "last_seen_at": "2026-12-31",
+      "development_count": 60,
+      "latest_title": "Ukraine Reports Three Deaths from Russian Strikes During New Year Ceasefire",
+      "topic_label": "9/11 Victim Compensation",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
+    }
+  ]
+}

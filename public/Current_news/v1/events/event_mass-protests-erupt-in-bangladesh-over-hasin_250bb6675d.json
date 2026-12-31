@@ -15,7 +15,7 @@
     "summary": "Thousands of protesters took to the streets in Bangladesh as former Prime Minister Hasina announced her intention to return from exile. Despite facing a death warrant, Hasina remains undeterred, while the current government has dismissed her plans as mere political theatre.",
     "status": "active",
     "first_seen_at": "2026-12-26",
-    "last_seen_at": "2026-12-29",
+    "last_seen_at": "2026-12-31",
     "timeline": [
       {
         "development_id": "story_7406d025067c64b8",
@@ -524,6 +524,75 @@
         "first_seen_at": "2026-12-29",
         "last_seen_at": "2026-12-29",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_fd11d8996080c2df",
+        "daily_story_id": "story_fd11d8996080c2df",
+        "date": "2026-12-31",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Protests Erupt in Beirut as Hezbollah Supporters Block Roads",
+        "summary": "Supporters of Hezbollah have taken to the streets in Beirut, blocking major roads and setting fire to tyres and rubbish containers. The protests are in response to the Lebanese government's decision to prosecute members of the group accused of smuggling explosives. Tensions are escalating as demonstrators express their opposition to government actions aimed at disarming Hezbollah.",
+        "topic_label": "Hezbollah Protests",
+        "development_type": "policy",
+        "key_facts": [
+          "Hezbollah supporters blocked roads in Beirut.",
+          "Protests involved burning tyres and rubbish containers.",
+          "The protests are against government actions to prosecute Hezbollah members."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Africanews",
+          "Euronews"
+        ],
+        "source_urls": [
+          "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
+          "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo"
+        ],
+        "source_details": [
+          {
+            "title": "Hezbollah supporters block Beirut roads with burning tyres",
+            "source": "Euronews",
+            "link": "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown",
+            "source": "Africanews",
+            "link": "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo",
+            "source_bias": "center"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "protest"
+          ],
+          "shared_incident_anchors": [
+            "protest_erupt"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "demonstrator",
+            "erupt",
+            "protest"
+          ],
+          "shared_entities": [
+            "protest_erupt"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_aa1e03315d152fe0",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2026-12-31",
+        "last_seen_at": "2026-12-31",
+        "integrity_status": "trusted"
       }
     ],
     "incident_fingerprint": {
@@ -545,12 +614,12 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 7,
+      "public_development_count": 8,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Protests Erupt in Santiago Over Mapocho River Pollution",
-    "latest_summary": "Thousands of protesters gathered in Santiago, Chile, to demonstrate against Anglo American, accusing the company of polluting the Mapocho River through its copper mining operations. The demonstrators are calling for the closure of the mines and a cleanup of the river. Clashes with police were reported during the protests.",
+    "latest_title": "Protests Erupt in Beirut as Hezbollah Supporters Block Roads",
+    "latest_summary": "Supporters of Hezbollah have taken to the streets in Beirut, blocking major roads and setting fire to tyres and rubbish containers. The protests are in response to the Lebanese government's decision to prosecute members of the group accused of smuggling explosives. Tensions are escalating as demonstrators express their opposition to government actions aimed at disarming Hezbollah.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -561,29 +630,29 @@
       "milestone_development_ids": [
         "story_7406d025067c64b8",
         "story_3663428bf35985ce",
-        "story_aa866ecef11232fe",
-        "story_aa1e03315d152fe0"
+        "story_4239c2039829b8c1",
+        "story_fd11d8996080c2df"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-29",
-      "development_count": 7,
-      "coverage_packet_count": 7,
-      "date_count": 3,
-      "source_count": 15,
+      "summary_updated_at": "2026-12-31",
+      "development_count": 8,
+      "coverage_packet_count": 8,
+      "date_count": 4,
+      "source_count": 17,
       "independent_source_count": 9,
       "first_date": "2026-12-26",
-      "latest_date": "2026-12-29",
-      "latest_update_title": "Protests Erupt in Santiago Over Mapocho River Pollution",
-      "coverage_score": 0.92,
-      "recency_score": 0.875,
-      "rank_score": 0.894,
-      "context_summary": "Muninn first tracked this thread on 2026-12-26: Mass Protests Erupt in Bangladesh Over Hasina's Planned Return from Exile. The latest development is Protests Erupt in Santiago Over Mapocho River Pollution.",
-      "cta_label": "Explore 7 developments"
+      "latest_date": "2026-12-31",
+      "latest_update_title": "Protests Erupt in Beirut as Hezbollah Supporters Block Roads",
+      "coverage_score": 0.96,
+      "recency_score": 1.0,
+      "rank_score": 0.983,
+      "context_summary": "Muninn first tracked this thread on 2026-12-26: Mass Protests Erupt in Bangladesh Over Hasina's Planned Return from Exile. The latest development is Protests Erupt in Beirut as Hezbollah Supporters Block Roads.",
+      "cta_label": "Explore 8 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Thousands of protesters took to the streets in Bangladesh as former Prime Minister Hasina announced her intention to return from exile. A later development was Israeli Prime Minister Oversees Killing of Hezbollah Commander Amid Domestic Turmoil. Most recently, thousands of protesters gathered in Santiago, Chile, to demonstrate against Anglo American, accusing the company of polluting the Mapocho River through its copper mining operations.",
+      "summary": "Thousands of protesters took to the streets in Bangladesh as former Prime Minister Hasina announced her intention to return from exile. A later development was Violent Protests Erupt in Israel Against New Government Amid Warnings of Incitement. Most recently, supporters of Hezbollah have taken to the streets in Beirut, blocking major roads and setting fire to tyres and rubbish containers.",
       "key_developments": [
         {
           "development_id": "story_7406d025067c64b8",
@@ -596,14 +665,14 @@
           "title": "Violence Erupts in Israel's Anti-Government Protests, 100 Arrested and 31 Police Injured"
         },
         {
-          "development_id": "story_aa866ecef11232fe",
-          "date": "2026-12-27",
-          "title": "Violent Protests Erupt in Israel Against New Government Amid Warnings of Incitement"
+          "development_id": "story_4239c2039829b8c1",
+          "date": "2026-12-29",
+          "title": "Bangladesh Raises Concerns Over India's Role in Hasina's Return Attempt"
         },
         {
-          "development_id": "story_aa1e03315d152fe0",
-          "date": "2026-12-29",
-          "title": "Protests Erupt in Santiago Over Mapocho River Pollution"
+          "development_id": "story_fd11d8996080c2df",
+          "date": "2026-12-31",
+          "title": "Protests Erupt in Beirut as Hezbollah Supporters Block Roads"
         }
       ],
       "sources": [
@@ -696,9 +765,21 @@
           "source": "Africanews",
           "link": "http://www.africanews.com/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution",
           "source_bias": "center"
+        },
+        {
+          "title": "Hezbollah supporters block Beirut roads with burning tyres",
+          "source": "Euronews",
+          "link": "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown",
+          "source": "Africanews",
+          "link": "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo",
+          "source_bias": "center"
         }
       ],
-      "updated_at": "2026-12-29",
+      "updated_at": "2026-12-31",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
@@ -728,10 +809,15 @@
         "shared_entities": [
           "anti-government",
           "anti-government_protest",
+          "beirut",
+          "block_roads",
+          "hezbollah_supporter",
           "israel",
           "lebanon",
           "mass_protest",
           "protest_erupt",
+          "roads_supporter",
+          "supporter_block",
           "tel",
           "tel_aviv",
           "violent_protest"
@@ -741,7 +827,7 @@
         "event_id": "event_israeli-strikes-in-gaza-result-in-seven-deat_837b156199",
         "title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses",
         "relationship": "related_topic",
-        "confidence": 0.854,
+        "confidence": 0.855,
         "shared_entities": [
           "benjamin_netanyahu",
           "gadi_eisenkot",
@@ -755,7 +841,7 @@
         "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
         "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
         "relationship": "related_topic",
-        "confidence": 0.849,
+        "confidence": 0.847,
         "shared_entities": [
           "america",
           "benjamin_netanyahu",
@@ -897,10 +983,12 @@
     },
     "search_tokens": [
       "100",
+      "accused",
       "accusing",
       "across",
       "action",
       "addressed",
+      "aimed",
       "already",
       "america",
       "anglo",
@@ -915,8 +1003,11 @@
       "authorized",
       "aviv",
       "bangladesh",
+      "beirut",
       "benjamin",
       "bilateral",
+      "block",
+      "blocking",
       "called",
       "calling",
       "cannon",
@@ -928,16 +1019,19 @@
       "commander",
       "company",
       "concern",
+      "container",
       "continue",
       "copper",
       "crowd",
       "current",
       "death",
+      "decision",
       "democracy",
       "demonstrate",
       "demonstrator",
       "deploy",
       "despite",
+      "disarming",
       "dismissed",
       "distinguish",
       "domestic",
@@ -948,14 +1042,18 @@
       "escalate",
       "escalating",
       "exile",
+      "explosive",
+      "express",
       "expressed",
       "facilitated",
       "facing",
+      "fire",
       "firmly",
       "fueled",
       "gadi",
       "gathered",
       "grenade",
+      "group",
       "hasina",
       "hezbollah",
       "home",
@@ -971,12 +1069,14 @@
       "killing",
       "leadership",
       "leading",
+      "lebanese",
       "lebanon",
       "left",
       "legitimate",
       "mapocho",
       "mass",
       "meanwhile",
+      "member",
       "mere",
       "military",
       "mines",
@@ -986,6 +1086,7 @@
       "officer",
       "ongoing",
       "operation",
+      "opposition",
       "ousted",
       "oversee",
       "planned",
@@ -994,6 +1095,7 @@
       "polluting",
       "pollution",
       "prime",
+      "prosecute",
       "protest",
       "protester",
       "raise",
@@ -1005,20 +1107,27 @@
       "remain",
       "reported",
       "respond",
+      "response",
       "return",
       "river",
+      "roads",
       "role",
+      "rubbish",
       "santiago",
       "senior",
       "sentence",
       "sentiment",
+      "setting",
       "sheikh",
       "situation",
+      "smuggling",
       "strain",
       "street",
       "strong",
       "stun",
+      "supporter",
       "sustained",
+      "taken",
       "tense",
       "tension",
       "theatre",
@@ -1027,6 +1136,7 @@
       "through",
       "took",
       "turmoil",
+      "tyres",
       "uncertainty",
       "undeterred",
       "unrest",
@@ -1052,7 +1162,9 @@
       "aviv_escalate",
       "bangladesh",
       "bangladesh_raise",
+      "beirut",
       "benjamin_netanyahu",
+      "block_roads",
       "cannon_protest",
       "deploy_stun",
       "domestic_turmoil",
@@ -1063,12 +1175,14 @@
       "hasina_planned",
       "hasina_return",
       "hezbollah_commander",
+      "hezbollah_supporter",
       "incitement_thousand",
       "india",
       "india_role",
       "israel",
       "israel_anti-government",
       "israel_prime",
+      "lebanese",
       "lebanon",
       "mapocho_river",
       "mass_protest",
@@ -1080,10 +1194,12 @@
       "raise_concern",
       "return_attempt",
       "river_pollution",
+      "roads_supporter",
       "santiago",
       "santiago_chile",
       "sheikh_hasina",
       "stun_grenade",
+      "supporter_block",
       "tel",
       "tel_aviv",
       "turmoil_israel",
@@ -1091,7 +1207,7 @@
       "violent_protest",
       "water_cannon"
     ],
-    "search_text": "100 accusing across action addressed already america anglo anglo_america announce announced anti-arab anti-government anti-government_protest appearance approximately arrested attempt attempt_bangladesh authorized aviv aviv_escalate bangladesh bangladesh_raise benjamin benjamin_netanyahu bilateral called calling cannon cannon_protest chile claiming clashe cleanup closure commander company concern continue copper crowd current death democracy demonstrate demonstrator deploy deploy_stun despite dismissed distinguish domestic domestic_turmoil eisenkot emphasized erupt erupted escalate escalating exile exile_thousand expressed facilitated facing firmly fueled gadi gadi_eisenkot gathered grenade hasina hasina_planned hasina_return hezbollah hezbollah_commander home incitement incitement_thousand included india india_role individual injured injurie intensified intention israel israel_anti-government israel_prime killing leadership leading lebanon left legitimate mapocho mapocho_river mass mass_protest meanwhile mere military mines mining need netanyahu officer ongoing operation ousted oversee oversee_killing planned planned_return plans political polluting pollution pollution_thousand prime protest protest_arrested protest_erupt protester raise raise_concern rallie rallied recent region relation remain reported respond return return_attempt river river_pollution role santiago santiago_chile senior sentence sentiment sheikh sheikh_hasina situation strain street strong stun stun_grenade sustained tel tel_aviv tense tension theatre thousand threaten through took turmoil turmoil_israel uncertainty undeterred unrest until used violence violence_erupt violent violent_protest vowed vowing warned warning warrant water water_cannon while"
+    "search_text": "100 accused accusing across action addressed aimed already america anglo anglo_america announce announced anti-arab anti-government anti-government_protest appearance approximately arrested attempt attempt_bangladesh authorized aviv aviv_escalate bangladesh bangladesh_raise beirut benjamin benjamin_netanyahu bilateral block block_roads blocking called calling cannon cannon_protest chile claiming clashe cleanup closure commander company concern container continue copper crowd current death decision democracy demonstrate demonstrator deploy deploy_stun despite disarming dismissed distinguish domestic domestic_turmoil eisenkot emphasized erupt erupted escalate escalating exile exile_thousand explosive express expressed facilitated facing fire firmly fueled gadi gadi_eisenkot gathered grenade group hasina hasina_planned hasina_return hezbollah hezbollah_commander hezbollah_supporter home incitement incitement_thousand included india india_role individual injured injurie intensified intention israel israel_anti-government israel_prime killing leadership leading lebanese lebanon left legitimate mapocho mapocho_river mass mass_protest meanwhile member mere military mines mining need netanyahu officer ongoing operation opposition ousted oversee oversee_killing planned planned_return plans political polluting pollution pollution_thousand prime prosecute protest protest_arrested protest_erupt protester raise raise_concern rallie rallied recent region relation remain reported respond response return return_attempt river river_pollution roads roads_supporter role rubbish santiago santiago_chile senior sentence sentiment setting sheikh sheikh_hasina situation smuggling strain street strong stun stun_grenade supporter supporter_block sustained taken tel tel_aviv tense tension theatre thousand threaten through took turmoil turmoil_israel tyres uncertainty undeterred unrest until used violence violence_erupt violent violent_protest vowed vowing warned warning warrant water water_cannon while"
   },
   "related_events": [
     {
