@@ -15,7 +15,7 @@
     "summary": "On December 28, 2026, protests took place outside United States embassies in Rome and Berlin, where demonstrators expressed their opposition to American airstrikes on Cuba. These protests are part of a broader diplomatic crisis between the United States and Cuba.",
     "status": "active",
     "first_seen_at": "2026-12-28",
-    "last_seen_at": "2026-12-31",
+    "last_seen_at": "2027-01-01",
     "timeline": [
       {
         "development_id": "story_5c5b75cb5219f373",
@@ -614,6 +614,327 @@
         "first_seen_at": "2026-12-31",
         "last_seen_at": "2026-12-31",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_272c3c3de4241691",
+        "daily_story_id": "story_272c3c3de4241691",
+        "date": "2027-01-01",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Lebanon Reports Injuries Among Security Forces During Hezbollah Protests",
+        "summary": "The Lebanese Army reported that 24 security officers were injured during protests linked to Hezbollah. The unrest is part of an ongoing standoff between the government and the Iran-backed militia. Additionally, two individuals were arrested in connection with the protests in Beirut.",
+        "topic_label": "Hezbollah Protests",
+        "development_type": "policy",
+        "key_facts": [
+          "24 security officers injured",
+          "Protests linked to Hezbollah",
+          "Two arrests made in connection with the protests"
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "New York Times"
+        ],
+        "source_urls": [
+          "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+          "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss"
+        ],
+        "source_details": [
+          {
+            "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+            "source": "New York Times",
+            "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "protest"
+          ],
+          "shared_incident_anchors": [
+            "security"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "protest",
+            "security"
+          ],
+          "shared_entities": [
+            "security"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_e5328ee681ebbfb8",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2027-01-01",
+        "last_seen_at": "2027-01-01",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_55d1e31cd44a55d4",
+        "daily_story_id": "story_55d1e31cd44a55d4",
+        "date": "2027-01-01",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Raúl Castro Addresses Cuba's Resilience Following US Attack",
+        "summary": "Raúl Castro, a significant figure in Cuban politics, made his first public remarks since a recent US attack, expressing confidence that Cuba can 'overcome all obstacles.' Castro, who stepped down as president in 2018 and as Communist Party leader in 2021, continues to hold influence in the country. His comments come as Cuba commemorates the anniversary of the 1959 revolution on New Year's Day.",
+        "topic_label": "",
+        "development_type": "military_action",
+        "key_facts": [
+          "Raúl Castro made remarks about Cuba's resilience.",
+          "He expressed confidence in overcoming obstacles.",
+          "Castro remains influential despite stepping down from leadership roles."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "Euronews"
+        ],
+        "source_urls": [
+          "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+          "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss"
+        ],
+        "source_details": [
+          {
+            "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+            "source": "Euronews",
+            "link": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Cuba’s Castro makes first address since US attack",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "attack"
+          ],
+          "shared_incident_anchors": [
+            "cuba",
+            "cuban",
+            "us"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "attack",
+            "cuba",
+            "cuban",
+            "recent"
+          ],
+          "shared_entities": [
+            "cuba",
+            "cuban",
+            "us"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_2b84e6478999e36d",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2027-01-01",
+        "last_seen_at": "2027-01-01",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_b247c805fc4ff320",
+        "daily_story_id": "story_b247c805fc4ff320",
+        "date": "2027-01-01",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Iran to Host Regional Talks Amid Ongoing US-Iran Tensions",
+        "summary": "Iran's Foreign Ministry announced plans to host talks in Tehran with officials from Egypt, Pakistan, Qatar, Saudi Arabia, and Turkey. This comes as President Trump considers potential military strikes against Iran, although he stated that 'nothing imminent' is planned. The conflict has reached a stalemate following months of US and Israeli strikes on Iran.",
+        "topic_label": "Iran War",
+        "development_type": "military_action",
+        "key_facts": [
+          "Iran to host talks with regional powers in Tehran.",
+          "Participants include Egypt, Pakistan, Qatar, Saudi Arabia, and Turkey.",
+          "Trump is considering military strikes but claims nothing is imminent.",
+          "The conflict has been in a stalemate for ten months."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Channel NewsAsia",
+          "New York Times"
+        ],
+        "source_urls": [
+          "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+          "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091"
+        ],
+        "source_details": [
+          {
+            "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+            "source": "New York Times",
+            "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+            "source": "Channel NewsAsia",
+            "link": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
+            "source_bias": "center"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "strike"
+          ],
+          "shared_incident_anchors": [
+            "us"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "comes",
+            "military",
+            "potential",
+            "strike",
+            "trump"
+          ],
+          "shared_entities": [
+            "us"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_1084c1545751704c",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2027-01-01",
+        "last_seen_at": "2027-01-01",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_bf1bcfc2c7377bc0",
+        "daily_story_id": "story_bf1bcfc2c7377bc0",
+        "date": "2027-01-01",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Cuba Claims Bombed Drones Were for Defensive Purposes",
+        "summary": "Cuba's military confirmed that a bombed facility in Havana was developing air and naval drones, asserting that these drones were intended solely for defensive use. The military complex reportedly housed around 30 aerial and 50 naval drones, emphasizing that none were designed for offensive operations.",
+        "topic_label": "",
+        "development_type": "military_action",
+        "key_facts": [
+          "Cuba's military acknowledged the development of drones at a bombed facility.",
+          "The drones were claimed to be for defensive purposes only.",
+          "The facility housed approximately 30 aerial and 50 naval drones."
+        ],
+        "source_count": 4,
+        "sources": [
+          "BBC - World",
+          "CBS News",
+          "RTE News",
+          "The Hindu"
+        ],
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive",
+          "https://www.rte.ie/news/world/2027/0101/1604479-cuba-castro",
+          "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece"
+        ],
+        "source_details": [
+          {
+            "title": "Cuba says drones built at bombed military site were strictly for defense",
+            "source": "The Hindu",
+            "link": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Cuba says drones at military site bombed by US were defensive",
+            "source": "CBS News",
+            "link": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Cuba says drones bombed in US strikes were 'defensive'",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/world/2027/0101/1604479-cuba-castro",
+            "source_bias": "center"
+          },
+          {
+            "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+            "source": "BBC - World",
+            "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+            "source_bias": "center"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "explosion"
+          ],
+          "shared_incident_anchors": [
+            "drone"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "drone"
+          ],
+          "shared_entities": [
+            "drone"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_36d9a1b5d56729b7",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2027-01-01",
+        "last_seen_at": "2027-01-01",
+        "integrity_status": "trusted",
+        "revisions": [
+          {
+            "daily_story_id": "story_961a0863168a40a6",
+            "reported_at": "2027-01-01",
+            "update_kind": "factual_update",
+            "title": "Cuba Claims Bombed Drones Were for Defensive Purposes",
+            "summary": "Cuba's military confirmed that a bombed facility in Havana was developing air and naval drones, asserting that these drones were intended solely for defensive use. The military complex reportedly housed around 30 aerial and 50 naval drones, emphasizing that none were designed for offensive operations.",
+            "topic_label": "",
+            "key_facts": [
+              "Cuba's military acknowledged the development of drones at a bombed facility.",
+              "The drones were claimed to be for defensive purposes only.",
+              "The facility housed approximately 30 aerial and 50 naval drones."
+            ],
+            "source_urls": [
+              "https://www.rte.ie/news/world/2027/0101/1604479-cuba-castro",
+              "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+            ]
+          }
+        ],
+        "last_updated_at": "2027-01-01",
+        "merged_development_ids": [
+          "story_961a0863168a40a6"
+        ],
+        "revision_count": 1
       }
     ],
     "incident_fingerprint": {
@@ -635,12 +956,12 @@
       "method": "bounded_incident_fingerprint_v1"
     },
     "integrity": {
-      "public_development_count": 8,
+      "public_development_count": 12,
       "questionable_development_count": 0,
       "review_required": false
     },
-    "latest_title": "Trump Notifies Congress of Military Strikes in Cuba",
-    "latest_summary": "President Trump has formally notified Congress regarding military strikes on a naval shipyard in Havana, Cuba. He described the airstrikes as 'limited, measured, planned,' asserting that they were necessary to protect Americans and US interests. The notification emphasizes the action's alignment with national security responsibilities.",
+    "latest_title": "Cuba Claims Bombed Drones Were for Defensive Purposes",
+    "latest_summary": "Cuba's military confirmed that a bombed facility in Havana was developing air and naval drones, asserting that these drones were intended solely for defensive use. The military complex reportedly housed around 30 aerial and 50 naval drones, emphasizing that none were designed for offensive operations.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -650,30 +971,30 @@
       "display_title": "Demonstrations in Rome and Berlin Against US Airstrikes on Cuba Timeline",
       "milestone_development_ids": [
         "story_5c5b75cb5219f373",
-        "story_1265dc37bde3827b",
-        "story_36d9a1b5d56729b7",
-        "story_cb57b367b7fb7c7c"
+        "story_2b84e6478999e36d",
+        "story_cb57b367b7fb7c7c",
+        "story_bf1bcfc2c7377bc0"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2026-12-31",
-      "development_count": 8,
-      "coverage_packet_count": 8,
-      "date_count": 4,
-      "source_count": 19,
-      "independent_source_count": 15,
+      "summary_updated_at": "2027-01-01",
+      "development_count": 12,
+      "coverage_packet_count": 13,
+      "date_count": 5,
+      "source_count": 29,
+      "independent_source_count": 18,
       "first_date": "2026-12-28",
-      "latest_date": "2026-12-31",
-      "latest_update_title": "Trump Notifies Congress of Military Strikes in Cuba",
-      "coverage_score": 0.96,
+      "latest_date": "2027-01-01",
+      "latest_update_title": "Cuba Claims Bombed Drones Were for Defensive Purposes",
+      "coverage_score": 1.0,
       "recency_score": 1.0,
-      "rank_score": 0.983,
-      "context_summary": "Muninn first tracked this thread on 2026-12-28: Demonstrations in Rome and Berlin Against US Airstrikes on Cuba. The latest development is Trump Notifies Congress of Military Strikes in Cuba.",
-      "cta_label": "Explore 8 developments"
+      "rank_score": 1.0,
+      "context_summary": "Muninn first tracked this thread on 2026-12-28: Demonstrations in Rome and Berlin Against US Airstrikes on Cuba. The latest development is Cuba Claims Bombed Drones Were for Defensive Purposes.",
+      "cta_label": "Explore 12 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "On December 28, 2026, protests took place outside United States embassies in Rome and Berlin, where demonstrators expressed their opposition to American airstrikes on Cuba. A later development was Cuban President Rejects US Pressure Amid Tensions. Most recently, president Trump has formally notified Congress regarding military strikes on a naval shipyard in Havana, Cuba.",
+      "summary": "On December 28, 2026, protests took place outside United States embassies in Rome and Berlin, where demonstrators expressed their opposition to American airstrikes on Cuba. A later development was Iran Warns of Readiness Against Potential US Strikes. Most recently, cuba's military confirmed that a bombed facility in Havana was developing air and naval drones, asserting that these drones were intended solely for defensive use.",
       "key_developments": [
         {
           "development_id": "story_5c5b75cb5219f373",
@@ -681,19 +1002,19 @@
           "title": "Demonstrations in Rome and Berlin Against US Airstrikes on Cuba"
         },
         {
-          "development_id": "story_1265dc37bde3827b",
-          "date": "2026-12-29",
-          "title": "Cuba to Sever Diplomatic Ties with US After Military Strike"
-        },
-        {
-          "development_id": "story_36d9a1b5d56729b7",
-          "date": "2026-12-31",
-          "title": "Al Jazeera Cameraman Killed in Sudan Drone Strike"
+          "development_id": "story_2b84e6478999e36d",
+          "date": "2026-12-30",
+          "title": "Cuban President Rejects US Pressure Amid Tensions"
         },
         {
           "development_id": "story_cb57b367b7fb7c7c",
           "date": "2026-12-31",
           "title": "Trump Notifies Congress of Military Strikes in Cuba"
+        },
+        {
+          "development_id": "story_bf1bcfc2c7377bc0",
+          "date": "2027-01-01",
+          "title": "Cuba Claims Bombed Drones Were for Defensive Purposes"
         }
       ],
       "sources": [
@@ -810,9 +1131,69 @@
           "source": "PBS News",
           "link": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
           "source_bias": "lean-left"
+        },
+        {
+          "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+          "source": "Euronews",
+          "link": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Cuba’s Castro makes first address since US attack",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+          "source": "Channel NewsAsia",
+          "link": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
+          "source_bias": "center"
+        },
+        {
+          "title": "Cuba says drones built at bombed military site were strictly for defense",
+          "source": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Cuba says drones at military site bombed by US were defensive",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Cuba says drones bombed in US strikes were 'defensive'",
+          "source": "RTE News",
+          "link": "https://www.rte.ie/news/world/2027/0101/1604479-cuba-castro",
+          "source_bias": "center"
+        },
+        {
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "source": "BBC - World",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "source_bias": "center"
         }
       ],
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
@@ -828,9 +1209,31 @@
           "donald_trump",
           "iran",
           "iran_foreign",
+          "israel",
+          "saudi_arabia",
           "un",
           "united_nation",
           "us"
+        ]
+      },
+      {
+        "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+        "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+        "relationship": "related_topic",
+        "confidence": 0.95,
+        "shared_entities": [
+          "america",
+          "donald_trump",
+          "foreign_ministry",
+          "iran",
+          "iran_foreign",
+          "israel",
+          "saudi_arabia",
+          "tension_iran",
+          "un",
+          "united_nation",
+          "us",
+          "us-iran"
         ]
       },
       {
@@ -843,6 +1246,7 @@
           "cuba",
           "cuba._cuba",
           "cuba_drone",
+          "cuban",
           "diplomatic_ties",
           "donald_trump",
           "security_council",
@@ -851,25 +1255,10 @@
         ]
       },
       {
-        "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
-        "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-        "relationship": "related_topic",
-        "confidence": 0.946,
-        "shared_entities": [
-          "america",
-          "donald_trump",
-          "iran",
-          "iran_foreign",
-          "un",
-          "united_nation",
-          "us"
-        ]
-      },
-      {
         "event_id": "event_iran-s-araghchi-states-peace-talks-depend-on_4aa21a5242",
         "title": "Iran's Araghchi States Peace Talks Depend on US Actions",
         "relationship": "related_topic",
-        "confidence": 0.766,
+        "confidence": 0.786,
         "shared_entities": [
           "abbas_araghchi",
           "iran",
@@ -994,35 +1383,62 @@
       "provenance": "openai_web_search_source_grounded_event_overview_v1"
     },
     "search_tokens": [
+      "1959",
+      "2018",
+      "2021",
       "2026",
       "abbas",
       "accusation",
       "action",
+      "additionally",
+      "addresse",
+      "aerial",
       "airstrike",
       "alignment",
+      "although",
       "america",
+      "among",
+      "anniversary",
       "announced",
       "anti-imperialist",
+      "arabia",
       "araghchi",
+      "army",
+      "around",
+      "arrested",
       "asserted",
       "asserting",
       "attack",
       "az-canel",
+      "beirut",
       "berlin",
+      "bombed",
       "broader",
       "cameraman",
+      "castro",
       "citing",
       "claim",
       "clash",
       "colleague",
       "combat",
+      "come",
       "comes",
+      "commemorate",
+      "comment",
+      "communist",
+      "complex",
       "concern",
+      "confidence",
+      "confirmed",
+      "conflict",
       "congress",
+      "connection",
+      "consider",
       "considered",
       "considering",
       "constitutionality",
       "context",
+      "continue",
       "council",
       "crisi",
       "criticism",
@@ -1030,28 +1446,38 @@
       "cuban",
       "december",
       "declared",
+      "defensive",
       "demonstration",
       "demonstrator",
       "described",
+      "designed",
       "despite",
+      "developing",
       "diplomat",
       "diplomatic",
       "discussion",
       "dismissed",
       "donald",
       "doubt",
+      "down",
       "drone",
+      "egypt",
       "eltayib",
       "embassie",
       "emergency",
       "emphasize",
       "emphasized",
+      "emphasizing",
       "empire",
       "erupted",
       "escalation",
       "expert",
       "explosion",
       "expressed",
+      "expressing",
+      "facility",
+      "figure",
+      "first",
       "florida",
       "force",
       "foreign",
@@ -1060,32 +1486,51 @@
       "gedaref",
       "hassan",
       "havana",
+      "hezbollah",
+      "hold",
       "homeland",
+      "host",
       "hotel",
+      "housed",
       "immediate",
+      "imminent",
       "incident",
       "increase",
       "indicating",
+      "individual",
+      "influence",
+      "injured",
+      "injurie",
+      "intended",
       "intensified",
       "interest",
       "international",
       "iran",
+      "iran-backed",
+      "israel",
       "jazeera",
       "justified",
       "killed",
       "kneel",
       "leader",
+      "lebanese",
+      "lebanon",
       "lectured",
       "legal",
       "limited",
+      "linked",
       "loaded",
       "locked",
+      "made",
       "measured",
       "meeting",
       "miguel",
       "military",
+      "militia",
+      "ministry",
       "missile",
       "mocked",
+      "month",
       "multiple",
       "nation",
       "national",
@@ -1095,20 +1540,30 @@
       "need",
       "neutralize",
       "never",
+      "none",
+      "nothing",
       "notification",
       "notifie",
       "notified",
+      "obstacle",
       "occurred",
+      "offensive",
+      "officer",
       "oil",
       "ongoing",
       "operation",
       "opposition",
       "outside",
+      "overcome",
       "paid",
+      "pakistan",
       "pans",
       "part",
+      "party",
       "place",
       "planned",
+      "plans",
+      "politic",
       "pose",
       "posed",
       "potential",
@@ -1119,34 +1574,52 @@
       "prompted",
       "protect",
       "protest",
+      "public",
+      "purpose",
+      "qatar",
       "questioning",
       "raised",
       "range",
+      "reached",
       "reaching",
       "readiness",
       "recent",
       "regarding",
+      "regional",
       "reject",
       "rejected",
+      "remark",
       "remove",
       "renewed",
+      "reported",
+      "reportedly",
+      "resilience",
       "response",
       "responsibilitie",
+      "revolution",
       "rising",
       "rome",
+      "saudi",
       "security",
       "senior",
       "sentiment",
       "sever",
       "shipyard",
       "significant",
+      "since",
+      "solely",
       "staff",
+      "stalemate",
+      "standoff",
       "stated",
       "statement",
+      "stepped",
       "strike",
       "strong",
       "sudan",
+      "talks",
       "targeting",
+      "tehran",
       "tension",
       "there",
       "these",
@@ -1157,57 +1630,96 @@
       "torpedoe",
       "tribute",
       "trump",
+      "turkey",
       "united",
+      "unrest",
       "us",
+      "us-iran",
       "warned",
       "warning",
       "warns",
       "where",
       "which",
       "while",
+      "year",
       "york"
     ],
     "entities": [
       "abbas_araghchi",
+      "addresse_cuba",
       "america",
+      "among_security",
+      "beirut.",
+      "bombed_drone",
+      "castro_addresse",
+      "claim_bombed",
+      "communist_party",
       "concern_raised",
       "council_meeting",
       "cuba",
       "cuba._concern",
       "cuba._cuba",
       "cuba._these",
+      "cuba_claim",
       "cuba_drone",
+      "cuba_resilience",
+      "cuban",
       "cuban_diplomat",
+      "day._iran",
+      "defensive_purpose",
       "diplomat_clash",
       "diplomatic_ties",
       "donald_trump",
       "drone_program",
+      "egypt",
+      "egypt_pakistan",
       "eltayib_hassan",
+      "foreign_ministry",
       "gedaref",
       "gedaref_sudan.",
       "havana",
       "havana_cuba.",
+      "hezbollah.",
+      "hezbollah_protest",
+      "host",
+      "host_regional",
+      "injurie_among",
       "iran",
+      "iran._cuba",
       "iran_foreign",
       "iran_warns",
+      "israel",
       "jazeera_cameraman",
+      "lebanese_army",
       "military_response",
       "nation_security",
       "notifie_congress",
+      "ongoing_us-iran",
+      "pakistan_qatar",
+      "purpose_cuba",
+      "qatar_saudi",
+      "regional_talks",
       "response_expert",
       "rome",
+      "saudi_arabia",
       "security_council",
+      "security_force",
       "sever",
       "sever_diplomatic",
       "sudan",
       "sudan_drone",
+      "tehran",
       "tension_cuban",
+      "tension_iran",
       "trump_notifie",
       "un",
       "united_nation",
-      "us"
+      "us",
+      "us-iran",
+      "us-iran_tension",
+      "year_day."
     ],
-    "search_text": "2026 abbas abbas_araghchi accusation action airstrike alignment america announced anti-imperialist araghchi asserted asserting attack az-canel berlin broader cameraman citing claim clash colleague combat comes concern concern_raised congress considered considering constitutionality context council council_meeting crisi criticism cuba cuba._concern cuba._cuba cuba._these cuba_drone cuban cuban_diplomat december declared demonstration demonstrator described despite diplomat diplomat_clash diplomatic diplomatic_ties discussion dismissed donald donald_trump doubt drone drone_program eltayib eltayib_hassan embassie emergency emphasize emphasized empire erupted escalation expert explosion expressed florida force foreign formally further gedaref gedaref_sudan. hassan havana havana_cuba. homeland hotel immediate incident increase indicating intensified interest international iran iran_foreign iran_warns jazeera jazeera_cameraman justified killed kneel leader lectured legal limited loaded locked measured meeting miguel military military_response missile mocked multiple nation nation_security national nature naval necessary need neutralize never notification notifie notifie_congress notified occurred oil ongoing operation opposition outside paid pans part place planned pose posed potential pots pressure price program prompted protect protest questioning raised range reaching readiness recent regarding reject rejected remove renewed response response_expert responsibilitie rising rome security security_council senior sentiment sever sever_diplomatic shipyard significant staff stated statement strike strong sudan sudan_drone targeting tension tension_cuban there these they threat ties took torpedoe tribute trump trump_notifie un united united_nation us warned warning warns where which while york"
+    "search_text": "1959 2018 2021 2026 abbas abbas_araghchi accusation action additionally addresse addresse_cuba aerial airstrike alignment although america among among_security anniversary announced anti-imperialist arabia araghchi army around arrested asserted asserting attack az-canel beirut beirut. berlin bombed bombed_drone broader cameraman castro castro_addresse citing claim claim_bombed clash colleague combat come comes commemorate comment communist communist_party complex concern concern_raised confidence confirmed conflict congress connection consider considered considering constitutionality context continue council council_meeting crisi criticism cuba cuba._concern cuba._cuba cuba._these cuba_claim cuba_drone cuba_resilience cuban cuban_diplomat day._iran december declared defensive defensive_purpose demonstration demonstrator described designed despite developing diplomat diplomat_clash diplomatic diplomatic_ties discussion dismissed donald donald_trump doubt down drone drone_program egypt egypt_pakistan eltayib eltayib_hassan embassie emergency emphasize emphasized emphasizing empire erupted escalation expert explosion expressed expressing facility figure first florida force foreign foreign_ministry formally further gedaref gedaref_sudan. hassan havana havana_cuba. hezbollah hezbollah. hezbollah_protest hold homeland host host_regional hotel housed immediate imminent incident increase indicating individual influence injured injurie injurie_among intended intensified interest international iran iran-backed iran._cuba iran_foreign iran_warns israel jazeera jazeera_cameraman justified killed kneel leader lebanese lebanese_army lebanon lectured legal limited linked loaded locked made measured meeting miguel military military_response militia ministry missile mocked month multiple nation nation_security national nature naval necessary need neutralize never none nothing notification notifie notifie_congress notified obstacle occurred offensive officer oil ongoing ongoing_us-iran operation opposition outside overcome paid pakistan pakistan_qatar pans part party place planned plans politic pose posed potential pots pressure price program prompted protect protest public purpose purpose_cuba qatar qatar_saudi questioning raised range reached reaching readiness recent regarding regional regional_talks reject rejected remark remove renewed reported reportedly resilience response response_expert responsibilitie revolution rising rome saudi saudi_arabia security security_council security_force senior sentiment sever sever_diplomatic shipyard significant since solely staff stalemate standoff stated statement stepped strike strong sudan sudan_drone talks targeting tehran tension tension_cuban tension_iran there these they threat ties took torpedoe tribute trump trump_notifie turkey un united united_nation unrest us us-iran us-iran_tension warned warning warns where which while year year_day. york"
   },
   "related_events": [
     {
@@ -1218,7 +1730,7 @@
       "stage": "timeline",
       "stage_label": "Timeline",
       "first_seen_at": "2026-09-11",
-      "last_seen_at": "2026-12-31",
+      "last_seen_at": "2027-01-01",
       "development_count": 60,
       "latest_title": "Ukraine Reports Three Deaths from Russian Strikes During New Year Ceasefire",
       "topic_label": "9/11 Victim Compensation",
@@ -1243,40 +1755,6 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
-    },
-    {
-      "event_id": "event_us-launches-airstrikes-on-cuba-targeting-mil_6c382b3918",
-      "title": "US Launches Airstrikes on Cuba Targeting Military Facilities",
-      "summary": "Muninn first tracked this thread on 2026-12-28: US Military Strikes Target Cuba's Drone and Missile Program. The latest development is France and UK Diverge from US on Cuba Strikes at UN Security Council.",
-      "activity_status": "active",
-      "stage": "developing_event",
-      "stage_label": "Developing event",
-      "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-29",
-      "development_count": 6,
-      "latest_title": "France and UK Diverge from US on Cuba Strikes at UN Security Council",
-      "topic_label": "Cuba-US Relations",
-      "hero_image": {
-        "url": "/Current_news/generated/events/event_us-launches-airstrikes-on-cuba-targeting-mil_6c382b3918.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_us-launches-airstrikes-on-cuba-targeting-mil_6c382b3918.jpg",
-        "source": "Muninn AI illustration",
-        "author": "OpenAI GPT Image 2",
-        "license": "AI-generated content",
-        "image_role": "illustrative",
-        "image_role_label": "AI illustration",
-        "is_ai_generated": true,
-        "generation_model": "gpt-image-2",
-        "generation_quality": "low",
-        "safe_to_crop": true,
-        "allows_crop": true,
-        "focal_x": 0.5,
-        "focal_y": 0.48,
-        "focal_wide_x": 0.5,
-        "focal_wide_y": 0.48,
-        "focal_tall_x": 0.5,
-        "focal_tall_y": 0.48
-      },
-      "href": "/timeline.html?event=event_us-launches-airstrikes-on-cuba-targeting-mil_6c382b3918"
     },
     {
       "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
@@ -1311,6 +1789,40 @@
         "focal_tall_y": 0.48
       },
       "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
+    },
+    {
+      "event_id": "event_us-launches-airstrikes-on-cuba-targeting-mil_6c382b3918",
+      "title": "US Launches Airstrikes on Cuba Targeting Military Facilities",
+      "summary": "Muninn first tracked this thread on 2026-12-28: US Military Strikes Target Cuba's Drone and Missile Program. The latest development is France and UK Diverge from US on Cuba Strikes at UN Security Council.",
+      "activity_status": "active",
+      "stage": "developing_event",
+      "stage_label": "Developing event",
+      "first_seen_at": "2026-12-28",
+      "last_seen_at": "2026-12-29",
+      "development_count": 6,
+      "latest_title": "France and UK Diverge from US on Cuba Strikes at UN Security Council",
+      "topic_label": "Cuba-US Relations",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_us-launches-airstrikes-on-cuba-targeting-mil_6c382b3918.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_us-launches-airstrikes-on-cuba-targeting-mil_6c382b3918.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_us-launches-airstrikes-on-cuba-targeting-mil_6c382b3918"
     }
   ]
 }
