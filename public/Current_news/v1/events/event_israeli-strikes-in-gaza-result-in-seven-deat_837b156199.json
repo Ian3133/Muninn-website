@@ -15,7 +15,7 @@
     "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. The Gaza Health Ministry condemned the attacks, which occurred amid ongoing uncertainty regarding a disarmament deal with Hamas. Reports indicate that the strikes targeted warehouses near a hospital, which were believed to be storing medical supplies.",
     "status": "active",
     "first_seen_at": "2026-08-01",
-    "last_seen_at": "2027-01-01",
+    "last_seen_at": "2027-01-02",
     "timeline": [
       {
         "development_id": "story_8bc317b8bc17260f",
@@ -3327,15 +3327,383 @@
         "first_seen_at": "2027-01-01",
         "last_seen_at": "2027-01-01",
         "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_0bb66b339717714b",
+        "daily_story_id": "story_0bb66b339717714b",
+        "date": "2027-01-02",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Trump Commits to Ongoing Strikes Against Iran Until Military Goals Achieved",
+        "summary": "President Trump announced that the US will continue military strikes against Iran until all military objectives are met. He emphasized that the campaign aims to dismantle the threat posed by Iran and defined victory as preventing the country from acquiring nuclear weapons. This statement follows a recent wave of strikes conducted by the US and Israel against Iranian targets.",
+        "topic_label": "Iran Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "Trump stated the US will not leave Iran until military objectives are completed.",
+          "The military campaign aims to dismantle the threat from Iran.",
+          "Victory is defined as preventing Iran from obtaining nuclear weapons."
+        ],
+        "source_count": 3,
+        "sources": [
+          "CBS News",
+          "NBC News"
+        ],
+        "source_urls": [
+          "https://www.cbsnews.com/news/trump-iran-strikes-military-objectives",
+          "https://www.nbcnews.com/video/trump-says-u-s-not-leaving-iran-until-military-objective-complete-276191813935",
+          "https://www.cbsnews.com/video/trump-says-us-will-continue-striking-iran-until-all-military-objectives-are-completed"
+        ],
+        "source_details": [
+          {
+            "title": "Trump vows to strike Iran until military objectives 'completed'",
+            "source": "CBS News",
+            "link": "https://www.cbsnews.com/news/trump-iran-strikes-military-objectives",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Trump says US ‘not leaving’ Iran until military objective complete",
+            "source": "NBC News",
+            "link": "https://www.nbcnews.com/video/trump-says-u-s-not-leaving-iran-until-military-objective-complete-276191813935",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Trump says US will continue striking Iran 'until all military objectives are completed'",
+            "source": "CBS News",
+            "link": "https://www.cbsnews.com/video/trump-says-us-will-continue-striking-iran-until-all-military-objectives-are-completed",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "strike"
+          ],
+          "shared_incident_anchors": [
+            "israel",
+            "military"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "conducted",
+            "conflict",
+            "israel",
+            "military",
+            "strike",
+            "target",
+            "weapon"
+          ],
+          "shared_entities": [
+            "israel",
+            "military"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_12996b5ad1a9a590",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2027-01-02",
+        "last_seen_at": "2027-01-02",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_6da48341256f1ac8",
+        "daily_story_id": "story_6da48341256f1ac8",
+        "date": "2027-01-02",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Trump Justifies New Military Actions Against Iran Citing Chemical Weapons Threat",
+        "summary": "President Donald Trump has justified renewed military operations against Iran by alleging that Tehran is rapidly developing chemical weapons and has plans to deploy aerosolized fentanyl over large population centers. These claims were made during a statement on Friday, highlighting concerns over Iran's military capabilities.",
+        "topic_label": "Iran Conflict",
+        "development_type": "development",
+        "key_facts": [
+          "Trump cited threats from Iran regarding chemical weapons.",
+          "He mentioned plans for aerosolized fentanyl use in populated areas.",
+          "The statements were made in the context of justifying military actions."
+        ],
+        "source_count": 2,
+        "sources": [
+          "AP News",
+          "PBS News"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3?oc=5",
+          "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes"
+        ],
+        "source_details": [
+          {
+            "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+            "source": "AP News",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3?oc=5",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+            "source": "PBS News",
+            "link": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.72,
+        "match_evidence": {
+          "score": 0.72,
+          "matched_development_id": "story_0bb66b339717714b",
+          "shared_tokens": [
+            "conflict",
+            "iran",
+            "military",
+            "statement",
+            "threat",
+            "trump",
+            "weapon"
+          ],
+          "shared_entities": [
+            "iran"
+          ],
+          "source_url_match": false,
+          "topic_label_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2027-01-02",
+        "last_seen_at": "2027-01-02",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_70c5032629137c13",
+        "daily_story_id": "story_70c5032629137c13",
+        "date": "2027-01-02",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Democrats Prepare to Challenge Military Action in Iran Amid Republican Divisions",
+        "summary": "As Democrats prepare to take control of Congress, they are poised to challenge President Trump's military actions in Iran. The Republican Party is showing signs of division regarding support for renewed strikes against Iran, complicating the administration's military strategy.",
+        "topic_label": "Iran War",
+        "development_type": "military_action",
+        "key_facts": [
+          "Democrats are set to lead Congress and plan to limit military action in Iran.",
+          "Republican support for renewed strikes against Iran is becoming increasingly divided."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "NBC News"
+        ],
+        "source_urls": [
+          "https://www.nbcnews.com/video/how-much-power-do-democrats-have-to-stop-the-war-in-iran-276194885543",
+          "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss"
+        ],
+        "source_details": [
+          {
+            "title": "How much power do Democrats have to stop the war in Iran?",
+            "source": "NBC News",
+            "link": "https://www.nbcnews.com/video/how-much-power-do-democrats-have-to-stop-the-war-in-iran-276194885543",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "strike"
+          ],
+          "shared_incident_anchors": [
+            "military"
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "military",
+            "strike"
+          ],
+          "shared_entities": [
+            "military"
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_12996b5ad1a9a590",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2027-01-02",
+        "last_seen_at": "2027-01-02",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_a44ad2923f421d96",
+        "daily_story_id": "story_a44ad2923f421d96",
+        "date": "2027-01-02",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "Trump Announces Major Air Strikes Against Iran, Warns of Retaliation",
+        "summary": "US President Donald Trump confirmed that heavy air strikes have been launched against Iran, targeting the capital Tehran and other cities. The strikes are part of an expanded offensive aimed at significantly reducing Iran's military threat, involving a large concentration of US military assets. Trump has also issued a warning against any potential retaliation from Iran.",
+        "topic_label": "Iran Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "Heavy air strikes confirmed by Trump against Iran.",
+          "Strikes targeted Tehran and other cities.",
+          "The offensive aims to reduce Iran's military threat."
+        ],
+        "source_count": 2,
+        "sources": [
+          "Al Jazeera English",
+          "RTE News"
+        ],
+        "source_urls": [
+          "https://www.rte.ie/news/world/2027/0101/1604484-us-iran-israel",
+          "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss"
+        ],
+        "source_details": [
+          {
+            "title": "Trump confirms Iran strikes, warns against retaliation",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/world/2027/0101/1604484-us-iran-israel",
+            "source_bias": "center"
+          },
+          {
+            "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+            "source": "Al Jazeera English",
+            "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 0.9,
+        "match_evidence": {
+          "score": 0.9,
+          "method": "bounded_incident_fingerprint_v1",
+          "incident_types": [
+            "strike"
+          ],
+          "shared_incident_anchors": [
+            "iran",
+            "iran."
+          ],
+          "shared_incident_numbers": [],
+          "shared_tokens": [
+            "iran",
+            "military",
+            "strike",
+            "trump"
+          ],
+          "shared_entities": [
+            "iran",
+            "iran."
+          ],
+          "source_url_match": false,
+          "matched_development_id": "story_70c5032629137c13",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2027-01-02",
+        "last_seen_at": "2027-01-02",
+        "integrity_status": "trusted"
+      },
+      {
+        "development_id": "story_b0e4040038ad1ad1",
+        "daily_story_id": "story_b0e4040038ad1ad1",
+        "date": "2027-01-02",
+        "occurred_at": null,
+        "date_basis": "first_reported_by_muninn",
+        "title": "US Intelligence Agencies Report on Cuba Drone Capabilities Amid Ongoing Violence in Gaza",
+        "summary": "US intelligence agencies informed Congress that Cuba has been enhancing its drone capabilities but did not classify this as an imminent threat. Meanwhile, violence in Gaza continues, with reports indicating that Israeli strikes have resulted in at least 20 fatalities, including multiple members of a single family and a child. Protests in support of Gaza have also occurred in various cities.",
+        "topic_label": "Gaza Conflict",
+        "development_type": "military_action",
+        "key_facts": [
+          "US intelligence agencies reported Cuba's increased drone capabilities.",
+          "Cuba's drone threat was not deemed imminent.",
+          "Israeli strikes in Gaza killed at least 20 people, including a family of seven and a child."
+        ],
+        "source_count": 3,
+        "sources": [
+          "DW - English",
+          "PBS News",
+          "RTE News"
+        ],
+        "source_urls": [
+          "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent",
+          "https://www.rte.ie/news/middle-east/2027/0101/1604450-gaza-middle-east",
+          "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf"
+        ],
+        "source_details": [
+          {
+            "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+            "source": "PBS News",
+            "link": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent",
+            "source_bias": "lean-left"
+          },
+          {
+            "title": "At least 20 people killed after Israeli strikes in Gaza",
+            "source": "RTE News",
+            "link": "https://www.rte.ie/news/middle-east/2027/0101/1604450-gaza-middle-east",
+            "source_bias": "center"
+          },
+          {
+            "title": "Family killed as Israeli strikes on Gaza continue",
+            "source": "DW - English",
+            "link": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+            "source_bias": "lean-left"
+          }
+        ],
+        "confidence": 1.0,
+        "match_evidence": {
+          "score": 1.0,
+          "matched_development_id": "story_6f6a1d09701f422f",
+          "shared_tokens": [
+            "conflict",
+            "continue",
+            "family",
+            "gaza",
+            "including",
+            "israel",
+            "killed",
+            "least",
+            "member",
+            "ongoing",
+            "seven",
+            "strike"
+          ],
+          "shared_entities": [
+            "gaza",
+            "israel"
+          ],
+          "source_url_match": true,
+          "method": "deterministic_event_match_v2",
+          "threshold": 0.38
+        },
+        "verification": {
+          "provider": "deterministic_source_grounded_event_match_v1",
+          "date_basis": "The exact occurrence time was not extracted; date is when Muninn first reported this development."
+        },
+        "first_seen_at": "2027-01-02",
+        "last_seen_at": "2027-01-02",
+        "integrity_status": "trusted"
       }
     ],
     "integrity": {
-      "public_development_count": 37,
+      "public_development_count": 42,
       "questionable_development_count": 1,
       "review_required": true
     },
-    "latest_title": "Israeli Strikes in Gaza Result in Significant Casualties at Start of 2027",
-    "latest_summary": "Israeli airstrikes in Gaza on January 1, 2027, have reportedly killed at least 14 to 20 Palestinians, including children and members of the same family. This marks one of the deadliest days since the new Israeli government took office. The strikes have raised concerns as the death toll in Gaza continues to rise amid ongoing military operations.",
+    "latest_title": "US Intelligence Agencies Report on Cuba Drone Capabilities Amid Ongoing Violence in Gaza",
+    "latest_summary": "US intelligence agencies informed Congress that Cuba has been enhancing its drone capabilities but did not classify this as an imminent threat. Meanwhile, violence in Gaza continues, with reports indicating that Israeli strikes have resulted in at least 20 fatalities, including multiple members of a single family and a child. Protests in support of Gaza have also occurred in various cities.",
     "presentation": {
       "has_context": true,
       "has_full_timeline": true,
@@ -3345,30 +3713,30 @@
       "display_title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses Timeline",
       "milestone_development_ids": [
         "story_8bc317b8bc17260f",
-        "story_00e0c24440db28ce",
-        "story_37b87d09fb62fb16",
-        "story_6f6a1d09701f422f"
+        "story_a5c968a54c08b970",
+        "story_6f2a4e917d70b2f9",
+        "story_b0e4040038ad1ad1"
       ],
       "summary_available": true,
       "summary_label": "Read the story so far",
-      "summary_updated_at": "2027-01-01",
-      "development_count": 37,
-      "coverage_packet_count": 46,
-      "date_count": 34,
-      "source_count": 124,
-      "independent_source_count": 28,
+      "summary_updated_at": "2027-01-02",
+      "development_count": 42,
+      "coverage_packet_count": 51,
+      "date_count": 35,
+      "source_count": 134,
+      "independent_source_count": 29,
       "first_date": "2026-08-01",
-      "latest_date": "2027-01-01",
-      "latest_update_title": "Israeli Strikes in Gaza Result in Significant Casualties at Start of 2027",
+      "latest_date": "2027-01-02",
+      "latest_update_title": "US Intelligence Agencies Report on Cuba Drone Capabilities Amid Ongoing Violence in Gaza",
       "coverage_score": 1.0,
       "recency_score": 1.0,
       "rank_score": 1.0,
-      "context_summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is Israeli Strikes in Gaza Result in Significant Casualties at Start of 2027.",
-      "cta_label": "Explore 37 developments"
+      "context_summary": "Muninn first tracked this thread on 2026-08-01: Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses. The latest development is US Intelligence Agencies Report on Cuba Drone Capabilities Amid Ongoing Violence in Gaza.",
+      "cta_label": "Explore 42 developments"
     },
     "event_summary": {
       "available": true,
-      "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. A later development was Israeli Airstrike Kills Senior Hamas Commander Linked to October 7 Attack. Most recently, israeli airstrikes in Gaza on January 1, 2027, have reportedly killed at least 14 to 20 Palestinians, including children and members of the same family.",
+      "summary": "Israeli military strikes in Gaza have resulted in the deaths of seven individuals and the destruction of medical supply warehouses. A later development was Israeli Tanks Cross Gaza Ceasefire Line, Causing New Displacement. Most recently, uS intelligence agencies informed Congress that Cuba has been enhancing its drone capabilities but did not classify this as an imminent threat.",
       "key_developments": [
         {
           "development_id": "story_8bc317b8bc17260f",
@@ -3376,19 +3744,19 @@
           "title": "Israeli Strikes in Gaza Result in Seven Deaths and Destruction of Medical Warehouses"
         },
         {
-          "development_id": "story_00e0c24440db28ce",
-          "date": "2026-09-24",
-          "title": "Gaza Conditions Deteriorate Ahead of Netanyahu's UN Address"
+          "development_id": "story_a5c968a54c08b970",
+          "date": "2026-09-29",
+          "title": "Israeli Airstrikes Target Hamas Commander, Resulting in Multiple Deaths"
         },
         {
-          "development_id": "story_37b87d09fb62fb16",
-          "date": "2026-11-28",
-          "title": "Doctors Without Borders Criticizes Israeli Airstrike That Killed Two Staff in Gaza"
+          "development_id": "story_6f2a4e917d70b2f9",
+          "date": "2026-12-21",
+          "title": "Israeli Shells Strike UN Warehouse in Gaza, Resulting in Three Deaths"
         },
         {
-          "development_id": "story_6f6a1d09701f422f",
-          "date": "2027-01-01",
-          "title": "Israeli Strikes in Gaza Result in Significant Casualties at Start of 2027"
+          "development_id": "story_b0e4040038ad1ad1",
+          "date": "2027-01-02",
+          "title": "US Intelligence Agencies Report on Cuba Drone Capabilities Amid Ongoing Violence in Gaza"
         }
       ],
       "sources": [
@@ -4135,46 +4503,118 @@
           "source": "RTE News",
           "link": "https://www.rte.ie/news/middle-east/2027/0101/1604450-gaza-middle-east",
           "source_bias": "center"
+        },
+        {
+          "title": "Trump vows to strike Iran until military objectives 'completed'",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/trump-iran-strikes-military-objectives",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Trump says US ‘not leaving’ Iran until military objective complete",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/video/trump-says-u-s-not-leaving-iran-until-military-objective-complete-276191813935",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Trump says US will continue striking Iran 'until all military objectives are completed'",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/video/trump-says-us-will-continue-striking-iran-until-all-military-objectives-are-completed",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3?oc=5",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+          "source": "PBS News",
+          "link": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "How much power do Democrats have to stop the war in Iran?",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/video/how-much-power-do-democrats-have-to-stop-the-war-in-iran-276194885543",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "Trump confirms Iran strikes, warns against retaliation",
+          "source": "RTE News",
+          "link": "https://www.rte.ie/news/world/2027/0101/1604484-us-iran-israel",
+          "source_bias": "center"
+        },
+        {
+          "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+          "source": "Al Jazeera English",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+          "source_bias": "lean-left"
+        },
+        {
+          "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+          "source": "PBS News",
+          "link": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent",
+          "source_bias": "lean-left"
         }
       ],
-      "updated_at": "2027-01-01",
+      "updated_at": "2027-01-02",
       "provenance": "source_grounded_event_memory"
     },
     "event_stage": "timeline",
     "related_events": [
       {
-        "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
-        "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
         "relationship": "related_topic",
         "confidence": 0.95,
         "shared_entities": [
-          "benjamin_netanyahu",
-          "eight",
-          "eu",
-          "four",
+          "donald_trump",
           "general_assembly",
+          "iran",
           "israel",
           "israel_prime",
           "middle",
-          "middle_east.",
-          "nation_general",
-          "netanyahu_urges",
-          "october.",
-          "ongoing",
-          "seven",
-          "three",
           "un",
           "united",
-          "united_nation"
+          "united_nation",
+          "us"
+        ]
+      },
+      {
+        "event_id": "event_demonstrations-in-rome-and-berlin-against-us_073d811133",
+        "title": "Demonstrations in Rome and Berlin Against US Airstrikes on Cuba",
+        "relationship": "related_topic",
+        "confidence": 0.95,
+        "shared_entities": [
+          "cuba_drone",
+          "donald_trump",
+          "gadi_eisenkot.",
+          "iran",
+          "iran_warns",
+          "israel",
+          "israel_prime",
+          "middle",
+          "un",
+          "united_nation",
+          "us"
         ]
       },
       {
         "event_id": "event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593",
         "title": "Gadi Eisenkot Emerges as Frontrunner to Form Israeli Government",
         "relationship": "related_topic",
-        "confidence": 0.922,
+        "confidence": 0.95,
         "shared_entities": [
           "benjamin_netanyahu",
+          "donald_trump",
           "gadi_eisenkot",
           "gadi_eisenkot.",
           "gaza",
@@ -4185,33 +4625,36 @@
         ]
       },
       {
-        "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
-        "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+        "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+        "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
         "relationship": "related_topic",
-        "confidence": 0.921,
+        "confidence": 0.95,
         "shared_entities": [
+          "benjamin_netanyahu",
+          "chemical_weapon",
+          "donald_trump",
+          "eight",
+          "eu",
+          "four",
           "general_assembly",
+          "iran",
+          "iran.",
           "israel",
           "israel_prime",
           "middle",
+          "middle_east.",
+          "military_action",
+          "nation_general",
+          "netanyahu_urges",
+          "october.",
+          "ongoing",
+          "republican_party",
+          "seven",
+          "three",
           "un",
           "united",
-          "united_nation"
-        ]
-      },
-      {
-        "event_id": "event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea",
-        "title": "Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse",
-        "relationship": "related_topic",
-        "confidence": 0.914,
-        "shared_entities": [
-          "claim_lives",
-          "four",
-          "humanitarian_crisi",
-          "pm",
-          "significant",
-          "un",
-          "united_nation"
+          "united_nation",
+          "us"
         ]
       }
     ],
@@ -4239,88 +4682,74 @@
       "available": true,
       "title": "About Gaza Conflict",
       "subject": "Gaza Conflict",
-      "summary": "The Gaza conflict refers here to the armed hostilities that began after Hamas and other Palestinian armed groups attacked southern Israel on 7 October 2023, killing people and taking hostages, followed by Israel's large-scale military campaign in the Gaza Strip. The fighting has involved Israeli forces, Hamas and other Palestinian armed groups, while also producing a sustained humanitarian emergency and international legal and diplomatic scrutiny.",
+      "summary": "The Gaza conflict refers here to the armed conflict that began on 7 October 2023, when Palestinian armed groups led by Hamas attacked communities and military sites in Israel and took hostages, followed by Israel’s large-scale military campaign in the Gaza Strip. It has combined hostilities between Israel and Palestinian armed groups with a major humanitarian crisis, diplomatic ceasefire efforts, and continuing international-law proceedings.",
       "facts": [
         {
-          "label": "Start and setting",
-          "value": "The current war began on 7 October 2023 with attacks from Gaza into southern Israel; Israel then declared war and began intensive operations in the Gaza Strip. Gaza is a densely populated Palestinian territory on the Mediterranean coast bordering Israel and Egypt.",
+          "label": "Start",
+          "value": "The current war began on 7 October 2023; Israel declared a state of war and began strikes in Gaza the following day.",
           "source_ids": [
             "o1",
             "o2"
           ]
         },
         {
-          "label": "Principal parties",
-          "value": "The principal belligerents are Israel and Hamas, including Hamas's armed wing, alongside other Palestinian armed groups. The conflict has also directly affected Israeli and Palestinian civilians, hostages, displaced people, and humanitarian personnel.",
+          "label": "Location",
+          "value": "The principal battlefield is the Gaza Strip, a densely populated Palestinian territory bordering Israel and Egypt; the conflict has also involved attacks and security operations in Israel.",
           "source_ids": [
             "o3",
+            "o1"
+          ]
+        },
+        {
+          "label": "Main belligerents",
+          "value": "The hostilities involve Israel and Palestinian armed groups operating from Gaza, including Hamas; civilians in both Israel and Gaza have been affected by attacks, displacement, and restrictions on humanitarian access.",
+          "source_ids": [
+            "o1",
+            "o2"
+          ]
+        },
+        {
+          "label": "Ceasefire diplomacy",
+          "value": "UN Security Council Resolution 2735, adopted on 10 June 2024, backed a proposed three-phase arrangement involving a ceasefire, hostage releases, exchanges of Palestinian prisoners, humanitarian assistance, and eventual withdrawal of Israeli forces from Gaza under its terms.",
+          "source_ids": [
             "o4"
-          ]
-        },
-        {
-          "label": "Humanitarian dimension",
-          "value": "Hostilities, restrictions on access and repeated displacement have made humanitarian assistance, medical care, shelter, food, water and fuel central issues in Gaza; the UN Security Council's resolution 2720 requested a humanitarian and reconstruction coordinator and called for aid to be allowed, facilitated and enabled at scale.",
-          "source_ids": [
-            "o2",
-            "o5"
-          ]
-        },
-        {
-          "label": "International legal proceedings",
-          "value": "The International Court of Justice is hearing South Africa's case alleging violations of the Genocide Convention in Gaza and has indicated provisional measures; these measures are not a final ruling on the merits. Separately, the International Criminal Court's Palestine investigation covers alleged Rome Statute crimes since 13 June 2014 in Gaza, the West Bank and East Jerusalem.",
-          "source_ids": [
-            "o6"
           ]
         }
       ],
-      "scope_note": "The selected Muninn timeline follows a limited set of Gaza-related developments in August and September 2026, particularly strikes, ceasefire and disarmament diplomacy, and investigations; it does not attempt to provide a complete record of the war, its humanitarian impact, or all legal and political developments.",
+      "scope_note": "The selected Muninn timeline tracks a limited set of reported developments from 1 August through 14 September 2026, rather than providing a complete record of military operations, casualties, negotiations, humanitarian conditions, or legal proceedings in the wider conflict.",
       "sources": [
         {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://www.un.org/unispal/en/document/statement-by-the-humanitarian-coordinator-for-the-occupied-palestinian-territory-lynn-hastings-on-the-hostilities-between-palestinian-armed-groups-in-the-gaza-strip-and-israel",
+          "title": "Unocha",
+          "publisher": "Unocha",
+          "url": "https://www.unocha.org/publications/report/occupied-palestinian-territory/escalation-gaza-strip-and-israel-flash-update-1-1800-7-october-2023",
           "source_type": "reporting",
           "id": "o1"
         },
         {
           "title": "UN",
           "publisher": "UN",
-          "url": "https://www.un.org/unispal/en/document/security-council-2023-round-up-war-in-gaza-un-press-release-9jan-2024",
+          "url": "https://www.un.org/unispal/en/document/statement-by-the-humanitarian-coordinator-for-the-occupied-palestinian-territory-lynn-hastings-on-the-hostilities-between-palestinian-armed-groups-in-the-gaza-strip-and-israel",
           "source_type": "reporting",
           "id": "o2"
         },
         {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://www.un.org/unispal/en/document/coi-report-a-hrc-56-26-27may24",
+          "title": "Unocha",
+          "publisher": "Unocha",
+          "url": "https://www.unocha.org/publications/report/occupied-palestinian-territory/hostilities-gaza-and-israel-flash-appeal-occupied-palestinian-territory-version-1-12-october-2023",
           "source_type": "reporting",
           "id": "o3"
         },
         {
           "title": "UN",
           "publisher": "UN",
-          "url": "https://www.un.org/unispal/en/document/secretary-generals-message-marking-three-years-since-the-attacks-of-7-october-2023",
+          "url": "https://mandates.un.org/mandate/S/RES/2735%282024%29",
           "source_type": "reporting",
           "id": "o4"
-        },
-        {
-          "title": "UN",
-          "publisher": "UN",
-          "url": "https://www.un.org/unispal/en/document/icj-advisory-opinion-22oct2025",
-          "source_type": "reporting",
-          "id": "o5"
-        },
-        {
-          "title": "Icc Cpi",
-          "publisher": "Icc Cpi",
-          "url": "https://www.icc-cpi.int/victims/state-palestine",
-          "source_type": "primary",
-          "id": "o6"
         }
       ],
       "publisher_count": 2,
-      "generated_at": "2026-12-26T18:04:09.203778+00:00",
-      "expires_at": "2027-01-02T18:04:09.203778+00:00",
+      "generated_at": "2027-01-02T18:56:39.934765+00:00",
+      "expires_at": "2027-01-09T18:56:39.934765+00:00",
       "model": "gpt-5.6-terra",
       "provenance": "openai_web_search_source_grounded_event_overview_v1"
     },
@@ -4340,6 +4769,8 @@
       "accusation",
       "accuse",
       "accused",
+      "achieved",
+      "acquiring",
       "across",
       "action",
       "activist",
@@ -4350,13 +4781,17 @@
       "addressed",
       "addressing",
       "adds",
+      "administration",
       "admission",
       "adopt",
+      "aerosolized",
+      "agencie",
       "agency",
       "agreement",
       "ahead",
       "aid",
       "aimed",
+      "aims",
       "airstrike",
       "al-beik",
       "al-din",
@@ -4366,10 +4801,13 @@
       "al-tahta",
       "allegation",
       "alleged",
+      "alleging",
       "already",
       "also",
       "alumni",
       "among",
+      "announce",
+      "announced",
       "announcement",
       "another",
       "area",
@@ -4378,6 +4816,7 @@
       "around",
       "artillery",
       "assembly",
+      "asset",
       "associated",
       "attack",
       "attacked",
@@ -4396,21 +4835,29 @@
       "broader",
       "building",
       "camp",
+      "campaign",
       "camps",
+      "capabilitie",
+      "capital",
       "carrying",
       "casualtie",
       "catastrophic",
       "causing",
       "ceasefire",
+      "center",
       "central",
       "challenge",
+      "chemical",
       "chief",
       "child",
       "children",
+      "citie",
+      "citing",
       "civil",
       "civilian",
       "claim",
       "claiming",
+      "classify",
       "clinic",
       "coincide",
       "collapse",
@@ -4418,10 +4865,13 @@
       "comes",
       "commander",
       "commence",
+      "commit",
       "communicated",
       "community",
       "complete",
       "complex",
+      "complicating",
+      "concentration",
       "concern",
       "concert",
       "condemned",
@@ -4429,10 +4879,12 @@
       "conducted",
       "confirmed",
       "conflict",
+      "congress",
       "consequence",
       "constructive",
       "continue",
       "continued",
+      "control",
       "controversy",
       "council",
       "coward",
@@ -4442,6 +4894,7 @@
       "criticize",
       "cross",
       "crossed",
+      "cuba",
       "damage",
       "damaged",
       "damoush",
@@ -4455,7 +4908,10 @@
       "defence",
       "defended",
       "defense",
+      "defined",
       "delegate",
+      "democrat",
+      "deploy",
       "deployed",
       "describe",
       "described",
@@ -4464,10 +4920,12 @@
       "destruction",
       "deteriorate",
       "devastating",
+      "developing",
       "dire",
       "disarmament",
       "discuss",
       "discusse",
+      "dismantle",
       "dismantled",
       "dismissed",
       "displaced",
@@ -4475,11 +4933,13 @@
       "disproportionate",
       "disregard",
       "distributing",
+      "division",
       "doctor",
       "domestic",
       "donald",
       "dozen",
       "drawn",
+      "drone",
       "early",
       "east",
       "eastern",
@@ -4491,6 +4951,7 @@
       "emphasi",
       "emphasized",
       "engineer",
+      "enhancing",
       "envoy",
       "erupt",
       "escalated",
@@ -4501,6 +4962,7 @@
       "exacerbated",
       "exacerbating",
       "executive",
+      "expanded",
       "expected",
       "expressed",
       "faced",
@@ -4508,6 +4970,7 @@
       "familie",
       "family",
       "fatalitie",
+      "fentanyl",
       "fheidat",
       "fifth",
       "figure",
@@ -4525,12 +4988,14 @@
       "four",
       "four-year-old",
       "fragile",
+      "friday",
       "gadi",
       "garnering",
       "gaza",
       "general",
       "genocide",
       "girl",
+      "goals",
       "gradual",
       "ground",
       "group",
@@ -4555,6 +5020,7 @@
       "humanitarian",
       "identified",
       "ignoring",
+      "imminent",
       "impact",
       "inadequate",
       "incident",
@@ -4565,28 +5031,36 @@
       "indicating",
       "individual",
       "infestation",
+      "informed",
       "infrastructure",
       "initiate",
       "initiated",
       "injure",
       "injured",
       "injurie",
+      "intelligence",
       "intended",
       "international",
       "investigation",
       "involved",
+      "involving",
+      "iran",
       "israel",
       "israel-hama",
       "issa",
+      "issued",
       "january",
       "jerusalem",
       "june",
+      "justifie",
+      "justified",
       "khan",
       "kill",
       "killed",
       "killing",
       "kills",
       "labeling",
+      "large",
       "last",
       "launche",
       "launched",
@@ -4609,8 +5083,10 @@
       "lost",
       "machinery",
       "macklemore",
+      "made",
       "many",
       "marks",
+      "meanwhile",
       "medic",
       "medical",
       "member",
@@ -4647,10 +5123,13 @@
       "northern",
       "noted",
       "november",
+      "nuclear",
       "numerou",
       "nuseirat",
+      "objective",
       "occurred",
       "october",
+      "offensive",
       "office",
       "officer",
       "ongoing",
@@ -4663,6 +5142,7 @@
       "overcrowded",
       "palestinian",
       "part",
+      "party",
       "pattern",
       "peace",
       "perilou",
@@ -4670,10 +5150,16 @@
       "person",
       "pest",
       "planning",
+      "plans",
       "played",
+      "poised",
       "political",
+      "population",
+      "posed",
       "poses",
+      "potential",
       "prepare",
+      "preventing",
       "previou",
       "previously",
       "prime",
@@ -4687,9 +5173,12 @@
       "raised",
       "raising",
       "rajab",
+      "rapidly",
       "rawan",
       "reache",
       "reached",
+      "recent",
+      "reducing",
       "reflect",
       "regarding",
       "region",
@@ -4697,11 +5186,13 @@
       "reiterated",
       "remain",
       "remove",
+      "renewed",
       "replacing",
       "reported",
       "reportedly",
       "reporting",
       "representative",
+      "republican",
       "rescue",
       "rescuer",
       "response",
@@ -4709,6 +5200,7 @@
       "result",
       "resulted",
       "resulting",
+      "retaliation",
       "rise",
       "role",
       "same",
@@ -4735,7 +5227,10 @@
       "showing",
       "signed",
       "significant",
+      "significantly",
+      "signs",
       "since",
+      "single",
       "site",
       "sites",
       "situation",
@@ -4752,6 +5247,7 @@
       "statement",
       "stipulate",
       "storing",
+      "strategy",
       "strike",
       "strip",
       "stronger",
@@ -4765,18 +5261,21 @@
       "supply",
       "support",
       "surrounding",
+      "take",
       "talks",
       "tanks",
       "target",
       "targeted",
       "targeting",
       "teenage",
+      "tehran",
       "tense",
       "tension",
       "tent",
       "territorie",
       "territory",
       "terrorist",
+      "these",
       "they",
       "threat",
       "three",
@@ -4795,11 +5294,13 @@
       "united",
       "university",
       "unjustifiable",
+      "until",
       "urged",
       "urges",
       "variou",
       "vehicle",
       "very",
+      "victory",
       "violation",
       "violence",
       "voice",
@@ -4807,7 +5308,9 @@
       "walkout",
       "war",
       "warehouse",
+      "warning",
       "warns",
+      "wave",
       "weapon",
       "west",
       "which",
@@ -4857,7 +5360,11 @@
       "ceasefire_tension",
       "central",
       "central_gaza",
+      "challenge",
+      "challenge_military",
+      "chemical_weapon",
       "child_israel",
+      "citing_chemical",
       "civil_defence.",
       "claim_life",
       "claim_lives",
@@ -4870,14 +5377,18 @@
       "criminal_investigation",
       "crisi_gaza",
       "cross_gaza",
+      "cuba_drone",
       "death",
       "delegate_who",
+      "democrat_prepare",
       "deteriorate_ahead",
       "disarmament_deal",
       "discusse_gaza",
       "displacement_israel",
       "doctor_without",
+      "donald_trump",
       "donald_trump.",
+      "drone_capabilitie",
       "east._israel",
       "eight",
       "eisenkot._gaza",
@@ -4910,6 +5421,7 @@
       "gaza_strip",
       "gaza_strip.",
       "general_assembly",
+      "goals_achieved",
       "ground_operation",
       "gunfire_claim",
       "hamas_accuse",
@@ -4933,6 +5445,12 @@
       "including_hamas",
       "initiate_ground",
       "injure_other",
+      "intelligence_agencie",
+      "iran",
+      "iran.",
+      "iran_citing",
+      "iran_until",
+      "iran_warns",
       "israel",
       "israel-hama",
       "israel_airstrike",
@@ -4964,7 +5482,9 @@
       "medical_warehouse",
       "middle",
       "middle_east.",
+      "military_action",
       "military_chief",
+      "military_goals",
       "military_target",
       "missing_person",
       "mohammad_ali",
@@ -5003,6 +5523,8 @@
       "protest_erupt",
       "regional_consequence",
       "remove_memorial",
+      "republican_division",
+      "republican_party",
       "samir_abu",
       "senior_hamas",
       "senior_hezbollah",
@@ -5019,14 +5541,19 @@
       "target_hamas",
       "three",
       "toll_reache",
+      "trump_commit",
+      "trump_justifie",
       "un",
       "united",
       "united_nation",
+      "until_military",
       "urges_ceasefire",
+      "us",
       "voice_concern",
       "walked_out",
       "warehouse_israel",
       "weapon_shipment",
+      "weapon_threat",
       "while_palestinian",
       "who_walked",
       "without_border",
@@ -5035,24 +5562,24 @@
       "year-old_girl",
       "yellow_line"
     ],
-    "search_text": "000 10-year-old 2023 2024 2025 2027 72-year-old 830 abu_issa abu_nahel abu_youni accusation accuse accuse_israel accused across action activist additional additionally address addresse addresse_gaza addressed addressing adds admission adopt agency agreement ahead aid aid_vehicle aimed airstrike airstrike_target al-beik al-din al-duyuk al-hawa al-marnakh al-tahta ali_damoush ali_sharaf allegation alleged alleged_hezbollah already also alumni among announcement another area areas army around artillery assembly associated attack attacked august authoritie began beirut beirut_israel believed benjamin benjamin_netanyahu bilal bilal_abu birzeit birzeit_university blatant board border border_msf both broader building building_collapse camp camp_condition camps carrying casualtie casualtie_including catastrophic causing ceasefire ceasefire_line ceasefire_tension central central_gaza challenge chief child child_israel children civil civil_defence. civilian claim claim_life claim_lives claiming clinic coincide collapse collapsed comes commander commander_killing commander_linked commander_near commander_resulting commence communicated community complete complex concern concert condemned condition condition_deteriorate condition_israel conducted confirmed conflict consequence constructive continue continued controversy council coward criminal criminal_investigation crisi crisi_gaza criticism criticize cross cross_gaza crossed damage damaged damoush dangerou dead deadliest deal death deceased dedicated defence defended defense delegate delegate_who deployed describe described describing despite destruction deteriorate deteriorate_ahead devastating dire disarmament disarmament_deal discuss discusse discusse_gaza dismantled dismissed displaced displacement displacement_israel disproportionate disregard distributing doctor doctor_without domestic donald donald_trump. dozen drawn early east east._israel eastern effort eight eisenkot eisenkot._gaza eliminate emergency emphasi emphasized engineer engineer_injure envoy envoy_discusse erupt erupt_outside escalated escalation established eu european european_union event exacerbated exacerbating executive expected expressed faced fadda fadda_mohammed familie family family_israel fatalitie fheidat fifth figure fire fired first five five-year-old flee focus follow food food_aid force force_remove found four four-year-old fragile gadi gadi_eisenkot gadi_eisenkot. garnering gaza gaza. gaza._israel gaza_ceasefire gaza_claim gaza_condition gaza_disarmament gaza_doctor gaza_health gaza_hospital gaza_including gaza_israel gaza_result gaza_resulting gaza_strip gaza_strip. general general_assembly genocide girl gradual ground ground_operation group gunfire gunfire_claim halting hamas hamas-led hamas-run hamas_accuse hamas_commander hamas_disarmament hamas_engineer hamas_leader head health health_ministry health_ministry. health_organization. heavy hezbollah hezbollah._hezbollah hezbollah_commander hezbollah_warns hezbollah_weapon high highlight highlighting hind hind_rajab hindered his_speech horrific hospital hospital_claim housed however humanitarian humanitarian_crisi identified ignoring ignoring_gaza impact inadequate incident including including_children including_hamas increased incursion indicate indicating individual infestation infrastructure initiate initiate_ground initiated injure injure_other injured injurie intended international investigation involved israel israel-hama israel_airstrike israel_force israel_gunfire israel_initiate israel_launche israel_military israel_prime israel_settler israel_shell israel_tanks israel_voice issa issa_hezbollah january jerusalem jerusalem._they june june._however khan khan_youni kill killed killing killing_hezbollah killing_military kills labeling last launche launche_criminal launched lead leader leader_killing leadership leading least lebanese lebanon lebanon._gaza left life like line line_causing linked lives lives_including living local long lost machinery macklemore macklemore_controversy many marks medic medical medical_complex medical_warehouse member memorial middle middle_east. milestone militant military military_chief military_target million ministry missing missing_person mladenov mohammad mohammad_ali mohammed mohammed_fheidat month moral mount mount_lebanon msf multi-storey multiple multiple_casualtie multiple_fatalitie multiple_palestinian naeem naeem_abu nafez nafez_sbeih nahel named nasser nasser_medical nation nation_general near near_beirut nearly necessary neighborhood netanyahu netanyahu_urges night nikolay nikolay_mladenov nine northern noted november numerou nuseirat occurred october october. october._several october_israel office officer ongoing ongoing_humanitarian ongoing_violence only operation organization organization._israel other outside overall overcrowded palestinian palestinian_civil palestinian_health palestinian_woman palestinians._familie part pattern peace peace_envoy perilou persisted person pest planning played pm political poses prepare previou previously prime production promised promoted proposed protest protest_erupt protested question raised raising rajab rawan reache reached reflect regarding region regional regional_consequence reiterated remain remove remove_memorial replacing reported reportedly reporting representative rescue rescuer response restriction result resulted resulting rise role same samir samir_abu sanitation sapling sbeih security senior senior_hamas senior_hezbollah separate september settler seven several sharaf sheeran sheeran_addresse shell shelter sheltering shifa shifa_hospital shipment shot should showing signed significant significant_casualtie since site sites situation soldier some southern specifically speech speech_israel spending staff stance start stated statement stipulate storing strike strip strip._peace stronger structure student such suffered suffering suggest supplie supply support surrounding talks tanks tanks_cross target target_alleged target_hamas targeted targeting teenage tense tension tent territorie territory terrorist they threat three time toll toll_reache took total treacherou troop truce trump tuesday un uncertainty under union united united_nation university unjustifiable urged urges urges_ceasefire variou vehicle very violation violence voice voice_concern walked walked_out walkout war warehouse warehouse_israel warns weapon weapon_shipment west which while while_palestinian who_walked wing withdrawal without without_border woman women worker working worsen worsen_camp would wounded year year-old year-old_girl years yellow yellow_line youni"
+    "search_text": "000 10-year-old 2023 2024 2025 2027 72-year-old 830 abu_issa abu_nahel abu_youni accusation accuse accuse_israel accused achieved acquiring across action activist additional additionally address addresse addresse_gaza addressed addressing adds administration admission adopt aerosolized agencie agency agreement ahead aid aid_vehicle aimed aims airstrike airstrike_target al-beik al-din al-duyuk al-hawa al-marnakh al-tahta ali_damoush ali_sharaf allegation alleged alleged_hezbollah alleging already also alumni among announce announced announcement another area areas army around artillery assembly asset associated attack attacked august authoritie began beirut beirut_israel believed benjamin benjamin_netanyahu bilal bilal_abu birzeit birzeit_university blatant board border border_msf both broader building building_collapse camp camp_condition campaign camps capabilitie capital carrying casualtie casualtie_including catastrophic causing ceasefire ceasefire_line ceasefire_tension center central central_gaza challenge challenge_military chemical chemical_weapon chief child child_israel children citie citing citing_chemical civil civil_defence. civilian claim claim_life claim_lives claiming classify clinic coincide collapse collapsed comes commander commander_killing commander_linked commander_near commander_resulting commence commit communicated community complete complex complicating concentration concern concert condemned condition condition_deteriorate condition_israel conducted confirmed conflict congress consequence constructive continue continued control controversy council coward criminal criminal_investigation crisi crisi_gaza criticism criticize cross cross_gaza crossed cuba cuba_drone damage damaged damoush dangerou dead deadliest deal death deceased dedicated defence defended defense defined delegate delegate_who democrat democrat_prepare deploy deployed describe described describing despite destruction deteriorate deteriorate_ahead devastating developing dire disarmament disarmament_deal discuss discusse discusse_gaza dismantle dismantled dismissed displaced displacement displacement_israel disproportionate disregard distributing division doctor doctor_without domestic donald donald_trump donald_trump. dozen drawn drone drone_capabilitie early east east._israel eastern effort eight eisenkot eisenkot._gaza eliminate emergency emphasi emphasized engineer engineer_injure enhancing envoy envoy_discusse erupt erupt_outside escalated escalation established eu european european_union event exacerbated exacerbating executive expanded expected expressed faced fadda fadda_mohammed familie family family_israel fatalitie fentanyl fheidat fifth figure fire fired first five five-year-old flee focus follow food food_aid force force_remove found four four-year-old fragile friday gadi gadi_eisenkot gadi_eisenkot. garnering gaza gaza. gaza._israel gaza_ceasefire gaza_claim gaza_condition gaza_disarmament gaza_doctor gaza_health gaza_hospital gaza_including gaza_israel gaza_result gaza_resulting gaza_strip gaza_strip. general general_assembly genocide girl goals goals_achieved gradual ground ground_operation group gunfire gunfire_claim halting hamas hamas-led hamas-run hamas_accuse hamas_commander hamas_disarmament hamas_engineer hamas_leader head health health_ministry health_ministry. health_organization. heavy hezbollah hezbollah._hezbollah hezbollah_commander hezbollah_warns hezbollah_weapon high highlight highlighting hind hind_rajab hindered his_speech horrific hospital hospital_claim housed however humanitarian humanitarian_crisi identified ignoring ignoring_gaza imminent impact inadequate incident including including_children including_hamas increased incursion indicate indicating individual infestation informed infrastructure initiate initiate_ground initiated injure injure_other injured injurie intelligence intelligence_agencie intended international investigation involved involving iran iran. iran_citing iran_until iran_warns israel israel-hama israel_airstrike israel_force israel_gunfire israel_initiate israel_launche israel_military israel_prime israel_settler israel_shell israel_tanks israel_voice issa issa_hezbollah issued january jerusalem jerusalem._they june june._however justifie justified khan khan_youni kill killed killing killing_hezbollah killing_military kills labeling large last launche launche_criminal launched lead leader leader_killing leadership leading least lebanese lebanon lebanon._gaza left life like line line_causing linked lives lives_including living local long lost machinery macklemore macklemore_controversy made many marks meanwhile medic medical medical_complex medical_warehouse member memorial middle middle_east. milestone militant military military_action military_chief military_goals military_target million ministry missing missing_person mladenov mohammad mohammad_ali mohammed mohammed_fheidat month moral mount mount_lebanon msf multi-storey multiple multiple_casualtie multiple_fatalitie multiple_palestinian naeem naeem_abu nafez nafez_sbeih nahel named nasser nasser_medical nation nation_general near near_beirut nearly necessary neighborhood netanyahu netanyahu_urges night nikolay nikolay_mladenov nine northern noted november nuclear numerou nuseirat objective occurred october october. october._several october_israel offensive office officer ongoing ongoing_humanitarian ongoing_violence only operation organization organization._israel other outside overall overcrowded palestinian palestinian_civil palestinian_health palestinian_woman palestinians._familie part party pattern peace peace_envoy perilou persisted person pest planning plans played pm poised political population posed poses potential prepare preventing previou previously prime production promised promoted proposed protest protest_erupt protested question raised raising rajab rapidly rawan reache reached recent reducing reflect regarding region regional regional_consequence reiterated remain remove remove_memorial renewed replacing reported reportedly reporting representative republican republican_division republican_party rescue rescuer response restriction result resulted resulting retaliation rise role same samir samir_abu sanitation sapling sbeih security senior senior_hamas senior_hezbollah separate september settler seven several sharaf sheeran sheeran_addresse shell shelter sheltering shifa shifa_hospital shipment shot should showing signed significant significant_casualtie significantly signs since single site sites situation soldier some southern specifically speech speech_israel spending staff stance start stated statement stipulate storing strategy strike strip strip._peace stronger structure student such suffered suffering suggest supplie supply support surrounding take talks tanks tanks_cross target target_alleged target_hamas targeted targeting teenage tehran tense tension tent territorie territory terrorist these they threat three time toll toll_reache took total treacherou troop truce trump trump_commit trump_justifie tuesday un uncertainty under union united united_nation university unjustifiable until until_military urged urges urges_ceasefire us variou vehicle very victory violation violence voice voice_concern walked walked_out walkout war warehouse warehouse_israel warning warns wave weapon weapon_shipment weapon_threat west which while while_palestinian who_walked wing withdrawal without without_border woman women worker working worsen worsen_camp would wounded year year-old year-old_girl years yellow yellow_line youni"
   },
   "related_events": [
     {
-      "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
-      "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
-      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Attack During Christmas Ceasefire Kills Two Amid Accusations.",
+      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
+      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
+      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is Ukraine Reports Three Deaths from Russian Strikes During New Year Ceasefire.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
-      "first_seen_at": "2026-07-22",
-      "last_seen_at": "2026-12-25",
-      "development_count": 173,
-      "latest_title": "Russian Attack During Christmas Ceasefire Kills Two Amid Accusations",
-      "topic_label": "Iran War",
+      "first_seen_at": "2026-09-11",
+      "last_seen_at": "2027-01-02",
+      "development_count": 60,
+      "latest_title": "Ukraine Reports Three Deaths from Russian Strikes During New Year Ceasefire",
+      "topic_label": "9/11 Victim Compensation",
       "hero_image": {
-        "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
         "source": "Muninn AI illustration",
         "author": "OpenAI GPT Image 2",
         "license": "AI-generated content",
@@ -5070,7 +5597,41 @@
         "focal_tall_x": 0.5,
         "focal_tall_y": 0.48
       },
-      "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
+      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
+    },
+    {
+      "event_id": "event_demonstrations-in-rome-and-berlin-against-us_073d811133",
+      "title": "Demonstrations in Rome and Berlin Against US Airstrikes on Cuba",
+      "summary": "Muninn first tracked this thread on 2026-12-28: Demonstrations in Rome and Berlin Against US Airstrikes on Cuba. The latest development is Iran Faces Rising Death Toll After US-Israeli Strikes.",
+      "activity_status": "active",
+      "stage": "timeline",
+      "stage_label": "Timeline",
+      "first_seen_at": "2026-12-28",
+      "last_seen_at": "2027-01-02",
+      "development_count": 19,
+      "latest_title": "Iran Faces Rising Death Toll After US-Israeli Strikes",
+      "topic_label": "US-Cuba Relations",
+      "hero_image": {
+        "url": "/Current_news/generated/events/event_demonstrations-in-rome-and-berlin-against-us_073d811133.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_demonstrations-in-rome-and-berlin-against-us_073d811133.jpg",
+        "source": "Muninn AI illustration",
+        "author": "OpenAI GPT Image 2",
+        "license": "AI-generated content",
+        "image_role": "illustrative",
+        "image_role_label": "AI illustration",
+        "is_ai_generated": true,
+        "generation_model": "gpt-image-2",
+        "generation_quality": "low",
+        "safe_to_crop": true,
+        "allows_crop": true,
+        "focal_x": 0.5,
+        "focal_y": 0.48,
+        "focal_wide_x": 0.5,
+        "focal_wide_y": 0.48,
+        "focal_tall_x": 0.5,
+        "focal_tall_y": 0.48
+      },
+      "href": "/timeline.html?event=event_demonstrations-in-rome-and-berlin-against-us_073d811133"
     },
     {
       "event_id": "event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593",
@@ -5107,20 +5668,20 @@
       "href": "/timeline.html?event=event_gadi-eisenkot-emerges-as-frontrunner-to-form_9ff7f8e593"
     },
     {
-      "event_id": "event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b",
-      "title": "Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims",
-      "summary": "Muninn first tracked this thread on 2026-09-11: Brother of NYPD Officer Who Died from 9/11-Related Cancer Advocates for Victims. The latest development is Ukraine Reports Three Deaths from Russian Strikes During New Year Ceasefire.",
+      "event_id": "event_trump-issues-threats-against-iranian-infrast_ab8030eed4",
+      "title": "Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions",
+      "summary": "Muninn first tracked this thread on 2026-07-22: Trump Issues Threats Against Iranian Infrastructure Amid Strait of Hormuz Tensions. The latest development is Russian Attack During Christmas Ceasefire Kills Two Amid Accusations.",
       "activity_status": "active",
       "stage": "timeline",
       "stage_label": "Timeline",
-      "first_seen_at": "2026-09-11",
-      "last_seen_at": "2027-01-01",
-      "development_count": 60,
-      "latest_title": "Ukraine Reports Three Deaths from Russian Strikes During New Year Ceasefire",
-      "topic_label": "9/11 Victim Compensation",
+      "first_seen_at": "2026-07-22",
+      "last_seen_at": "2026-12-25",
+      "development_count": 173,
+      "latest_title": "Russian Attack During Christmas Ceasefire Kills Two Amid Accusations",
+      "topic_label": "Iran War",
       "hero_image": {
-        "url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b.jpg",
+        "url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
+        "thumbnail_url": "/Current_news/generated/events/event_trump-issues-threats-against-iranian-infrast_ab8030eed4.jpg",
         "source": "Muninn AI illustration",
         "author": "OpenAI GPT Image 2",
         "license": "AI-generated content",
@@ -5138,41 +5699,7 @@
         "focal_tall_x": 0.5,
         "focal_tall_y": 0.48
       },
-      "href": "/timeline.html?event=event_brother-of-nypd-officer-who-died-from-9-11-r_d8e7b9299b"
-    },
-    {
-      "event_id": "event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea",
-      "title": "Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse",
-      "summary": "Muninn first tracked this thread on 2026-07-25: Ukrainian Drone Strike Causes Major Fire at Saint Petersburg Warehouse. The latest development is Two Women Killed in Riyadh by Debris from Intercepted Missile.",
-      "activity_status": "active",
-      "stage": "timeline",
-      "stage_label": "Timeline",
-      "first_seen_at": "2026-07-25",
-      "last_seen_at": "2026-12-26",
-      "development_count": 41,
-      "latest_title": "Two Women Killed in Riyadh by Debris from Intercepted Missile",
-      "topic_label": "Russia-Ukraine War",
-      "hero_image": {
-        "url": "/Current_news/generated/events/event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea.jpg",
-        "thumbnail_url": "/Current_news/generated/events/event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea.jpg",
-        "source": "Muninn AI illustration",
-        "author": "OpenAI GPT Image 2",
-        "license": "AI-generated content",
-        "image_role": "illustrative",
-        "image_role_label": "AI illustration",
-        "is_ai_generated": true,
-        "generation_model": "gpt-image-2",
-        "generation_quality": "low",
-        "safe_to_crop": true,
-        "allows_crop": true,
-        "focal_x": 0.5,
-        "focal_y": 0.48,
-        "focal_wide_x": 0.5,
-        "focal_wide_y": 0.48,
-        "focal_tall_x": 0.5,
-        "focal_tall_y": 0.48
-      },
-      "href": "/timeline.html?event=event_ukrainian-drone-strike-causes-major-fire-at_bdc5e65aea"
+      "href": "/timeline.html?event=event_trump-issues-threats-against-iranian-infrast_ab8030eed4"
     }
   ]
 }
